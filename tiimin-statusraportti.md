@@ -16,6 +16,7 @@
 |Kommunikaatio toimeksiantajalle|||||
 
 ## Projektidokumentaatio
+
 |Osa-alue|Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuu henkilö|
 |Salassapitosopimus|||||
 |Esiprojektisuunnitelma|||||
