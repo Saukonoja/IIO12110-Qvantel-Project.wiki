@@ -9,7 +9,7 @@
 # Katselmoinnit
 
 | Osa-alue | Tarkennus | Hyväksytty pvm | Hyväksynyt | Vastuu henkilö |
-|----|----|----|
+|----|----|----|----|----|
 | Työskentelytilat | 322 B | | | |
 | Työkalut ja koneet | | | | |
 | Versionhallinta + lähdekoodi | | | | |
@@ -19,7 +19,7 @@
 ## Projektidokumentaatio
 
 | Osa-alue | Tarkennus | Hyväksytty pvm | Hyväksynyt | Vastuu henkilö |
-|----|----|----|
+|----|----|----|----|----|
 | Salassapitosopimus | | | | |
 | Esiprojektisuunnitelma | | | | |
 | Projektisuunnitelma | | | | |
