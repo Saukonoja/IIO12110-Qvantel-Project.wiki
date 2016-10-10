@@ -8,26 +8,26 @@
 
 # Katselmoinnit
 
-|Osa-alue|Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuu henkilö|
-|Työskentelytilat|322 B||||
-|Työkalut ja koneet|||||
-|Versionhallinta + lähdekoodi|||||
-|Tehtävien hallinta|||||
-|Kommunikaatio toimeksiantajalle|||||
+| Osa-alue | Tarkennus | Hyväksytty pvm | Hyväksynyt | Vastuu henkilö |
+| Työskentelytilat | 322 B | | | |
+| Työkalut ja koneet | | | | |
+| Versionhallinta + lähdekoodi | | | | |
+| Tehtävien hallinta | | | | |
+| Kommunikaatio toimeksiantajalle | | | | |
 
 ## Projektidokumentaatio
 
-|Osa-alue|Tarkennus|Hyväksytty pvm|Hyväksynyt|Vastuu henkilö|
-|Salassapitosopimus|||||
-|Esiprojektisuunnitelma|||||
-|Projektisuunnitelma|||||
-|Esivaatimusmäärittely|||||
-|Vaatimusmäärittely|||||
-|Testaussuunnitelma|||||
-|Julkaisusuunnitelma|||||
-|Lähdekoodi|||||
-|Tekninen dokumentaatio|||||
-|Käyttöohje|||||
-|Oppimispäiväkirja|||||
+| Osa-alue | Tarkennus | Hyväksytty pvm | Hyväksynyt | Vastuu henkilö |
+| Salassapitosopimus | | | | |
+| Esiprojektisuunnitelma | | | | |
+| Projektisuunnitelma | | | | |
+| Esivaatimusmäärittely | | | | |
+| Vaatimusmäärittely | | | | |
+| Testaussuunnitelma | | | | |
+| Julkaisusuunnitelma | | | | |
+| Lähdekoodi | | | | |
+| Tekninen dokumentaatio | | | | |
+| Käyttöohje | | | | |
+| Oppimispäiväkirja | | | | |
 
 
