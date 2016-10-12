@@ -11,5 +11,12 @@
 
 ### Pirkko 16-vuotias opiskelija
 - Omistaa tunnukset verkkokauppaan
-- Pirkon kirjautuessa sääntökone tunnistaa Pirkon iän ja kohdistaa tiettyjä tarjouksia hänelle
+-Pirkko kirajutuu verkkokauppaan omilla tunnuksillaan
+-sääntökone tunnistaa Pirkon iän ja kohdistaa Pirko ikään ja sukupuoleen sopivia tuotekategorioita hänelle
+
+### Matti 30-vuotias verkkokaupanylläpitäjä
+- Ylläpitää verkkokaupan
+- Matti haluaa lisätä kauppaansa hakukoneen
+- Kun uusi palikka on lisätty Robot Framework potkaisee regressiotestauksen päälle ja testaa kokonaisuuden toiminnan
+- ilmoittaa virheistä tai virheettömyydestä Matille
 
