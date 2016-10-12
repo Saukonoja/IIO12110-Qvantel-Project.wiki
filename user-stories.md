@@ -11,8 +11,8 @@
 
 ### Pirkko 16-vuotias opiskelija
 - Omistaa tunnukset verkkokauppaan
--Pirkko kirajutuu verkkokauppaan omilla tunnuksillaan
--sääntökone tunnistaa Pirkon iän ja kohdistaa Pirko ikään ja sukupuoleen sopivia tuotekategorioita hänelle
+- Pirkko kirajutuu verkkokauppaan omilla tunnuksillaan
+- sääntökone tunnistaa Pirkon iän ja kohdistaa Pirko ikään ja sukupuoleen sopivia tuotekategorioita hänelle
 
 ### Matti 30-vuotias verkkokaupanylläpitäjä
 - Ylläpitää verkkokaupan
