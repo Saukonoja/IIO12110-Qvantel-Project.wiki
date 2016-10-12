@@ -30,7 +30,7 @@ Toteutusympäristö ja dokumenttien hallinta ovat vielä auki.
 | Projektisopimus| | | | |
 | Esiprojektisuunnitelma | | | | |
 | Projektisuunnitelma | | | | |
-| [Esivaatimusmäärittely] (Vaatimusmäärittely) | | | | |
+| [Esivaatimusmäärittely] (Esivaatimusmäärittely) | | | | |
 | Vaatimusmäärittely | | | | |
 | Testaussuunnitelma | | | | |
 | Julkaisusuunnitelma | | | | |
