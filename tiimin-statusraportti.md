@@ -1,10 +1,15 @@
 # Tiimin yleistilanne
 
 ## Edistymisiä
+Projektiryhmä kokoontui ensimmäistä kertaa tekemään töitä yhdessä 12.10
+
+Ryhmä sai kirjoitettua esiprojektisopimuksen, esivaatimusmäärittelyn ja ensimmäiset user storyt. 
 
 ## Ongelmia
+Toteutusympäristö ja dokumenttien hallinta ovat vielä auki.
 
 ## Esteitä
+-
 
 # Katselmoinnit
 
@@ -25,7 +30,7 @@
 | Projektisopimus| | | | |
 | Esiprojektisuunnitelma | | | | |
 | Projektisuunnitelma | | | | |
-| Esivaatimusmäärittely | | | | |
+| [Esivaatimusmäärittely] (Vaatimusmäärittely) | | | | |
 | Vaatimusmäärittely | | | | |
 | Testaussuunnitelma | | | | |
 | Julkaisusuunnitelma | | | | |
