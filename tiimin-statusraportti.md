@@ -21,6 +21,7 @@
 | Osa-alue | Tarkennus | Hyväksytty pvm | Hyväksynyt | Vastuu henkilö |
 |----|----|----|----|----|
 | Salassapitosopimus | Ei | | | |
+| Esiprojektisopimus| | | | |
 | Projektisopimus| | | | |
 | Esiprojektisuunnitelma | | | | |
 | Projektisuunnitelma | | | | |
