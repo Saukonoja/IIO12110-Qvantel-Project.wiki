@@ -11,7 +11,7 @@
 | Osa-alue | Tarkennus | Hyväksytty pvm | Hyväksynyt | Vastuu henkilö |
 |----|----|----|----|----|
 | Työskentelytilat | 322 B | | | |
-| Työkalut ja koneet | | | | |
+| Työkalut ja koneet | 5 | | | |
 | Versionhallinta + lähdekoodi | | | | |
 | Tehtävien hallinta | | | | |
 | Kommunikaatio toimeksiantajalle | | | | |
