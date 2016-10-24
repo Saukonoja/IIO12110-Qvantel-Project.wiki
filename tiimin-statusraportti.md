@@ -1,12 +1,10 @@
-# Tiimin yleistilanne
+# Tiimin yleistilanne (Päivitetty 24.10.2016 klo 14.30)
 
 ## Edistymisiä
-Projektiryhmä kokoontui ensimmäistä kertaa tekemään töitä yhdessä 12.10
-
-Ryhmä sai kirjoitettua esiprojektisopimuksen, esivaatimusmäärittelyn ja ensimmäiset user storyt. 
+Heikkiin otettu yhteyttä tapaamista koskien.
 
 ## Ongelmia
-Toteutusympäristö ja dokumenttien hallinta ovat vielä auki.
+-
 
 ## Esteitä
 -
@@ -40,3 +38,17 @@ Toteutusympäristö ja dokumenttien hallinta ovat vielä auki.
 | Oppimispäiväkirja | | | | |
 
 
+## Vanhat
+
+### Vko 42
+
+#### Edistymisiä
+Projektiryhmä kokoontui ensimmäistä kertaa tekemään töitä yhdessä 12.10
+
+Ryhmä sai kirjoitettua esiprojektisopimuksen, esivaatimusmäärittelyn ja ensimmäiset user storyt. 
+
+#### Ongelmia
+Toteutusympäristö ja dokumenttien hallinta ovat vielä auki.
+
+#### Esteitä
+-
