@@ -1,4 +1,6 @@
-# Tiimin yleistilanne (Päivitetty 24.10.2016 klo 14.30)
+# Tiimin yleistilanne 
+
+(Päivitetty 24.10.2016 klo 14.30)
 
 ## Edistymisiä
 Heikkiin otettu yhteyttä tapaamista koskien.
