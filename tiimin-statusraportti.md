@@ -1,9 +1,9 @@
 # Tiimin yleistilanne 
 
-Päivitetty ma 24.10.2016 klo 14.30
+Päivitetty su 30.10.2016 klo 22.00
 
 ## Edistymisiä
-Heikkiin otettu yhteyttä tapaamista koskien.
+Heikin kanssa sovittu ensimmäinen tapaaminen ke 2.11. Koskien kehitysympäristön määrittelyä sekä esivaatimusmäärittelyä.
 
 ## Ongelmia
 -
@@ -42,6 +42,15 @@ Heikkiin otettu yhteyttä tapaamista koskien.
 
 ## Vanhat
 
+### Vko 43
+
+#### Edistymisiä
+Heikkiin otettu yhteyttä tapaamista koskien.
+
+#### Ongelmia
+
+#### Esteitä
+
 ### Vko 42
 
 #### Edistymisiä
@@ -53,4 +62,5 @@ Ryhmä sai kirjoitettua esiprojektisopimuksen, esivaatimusmäärittelyn ja ensim
 Toteutusympäristö ja dokumenttien hallinta ovat vielä auki.
 
 #### Esteitä
--
+
+
