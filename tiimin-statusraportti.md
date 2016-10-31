@@ -1,9 +1,10 @@
 # Tiimin yleistilanne 
 
-Päivitetty su 30.10.2016 klo 22.00
+Päivitetty ma 31.10.2016 klo 12.00
 
 ## Edistymisiä
-Heikin kanssa sovittu ensimmäinen tapaaminen ke 2.11. Koskien kehitysympäristön määrittelyä sekä esivaatimusmäärittelyä.
+Heikin kanssa sovittu ensimmäinen tapaaminen ke 2.11. Koskien kehitysympäristön määrittelyä sekä esivaatimusmäärittelyä. 
+Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarkemmin keskiviikon tapaamisessa.
 
 ## Ongelmia
 -
