@@ -8,7 +8,7 @@ Esiprojektisopimus allekirjoitettu, projektisopimus, projektisuunnitelma, vaatim
 Asiakkaan kanssa tavattu ja keskusteltu jatkosta.
 
 ## Ongelmia
--
+Rajhoitus JIRA/Confluencelle näillä näkymin omasta taskusta.
 
 ## Esteitä
 -
