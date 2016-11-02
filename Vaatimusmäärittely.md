@@ -24,3 +24,8 @@ Janne Hakala
 
 ## Aikataulu
 
+# Sidosryhmät ja asiakkaat
+
+## Sidosryhmät
+
+## Asiakkaat
