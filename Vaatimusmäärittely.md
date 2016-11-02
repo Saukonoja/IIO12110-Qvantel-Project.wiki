@@ -23,7 +23,7 @@ Janne Hakala
 ## Tilaaja
 Qvantel Business Solutions Oy
 ## Aikataulu
-Ensitapaaminen || 5.10.2016 Klo 14
+| Ensitapaaminen | 5.10.2016 Klo 14 |
 # Sidosryhmät ja asiakkaat
 
 ## Sidosryhmät
