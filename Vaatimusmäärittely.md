@@ -32,5 +32,6 @@ Qvantel Business Solutions Oy
 ## Sidosryhmät
 * Qvantel Business Solutions Oy
 * Jyvaskylan Ammattikorkeakoulu
+
 ## Asiakasprofiilit
 [User stories](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/user-stories)
