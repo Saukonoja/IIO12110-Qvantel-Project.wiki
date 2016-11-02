@@ -6,19 +6,21 @@ Tämä esisopimus kuvaa Jyväskylän ammattikorkeakoulun (myöhemmin JAMK) ja Qv
 
 JAMK projektiryhmän jäsenet: 
 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-Janne Hakala	    
 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-Mikko Huuhka
+Janne Hakala:	    
 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _    
-Timo Saukonoja 	   
 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-Aleksi Tommila
+Mikko Huuhka:
+
+  
+Timo Saukonoja: 	   
+
+
+Aleksi Tommila:                  
+***
+
 
 Qvantelin edustaja:
 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
 Heikki Paananen
