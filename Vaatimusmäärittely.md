@@ -19,6 +19,8 @@ julkinen
 [Esivaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Esivaatimusm%C3%A4%C3%A4rittely)
 ## Tilaaja
 Qvantel Business Solutions Oy
+Heikki Paananen
+
 ## Aikataulu
 | Tapaaminen | Aika |
 |:----:|:----:|
