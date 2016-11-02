@@ -1,1 +1,11 @@
-asd
+## Dokumentin versio
+0.1
+
+## Materiaalinen luokittelu
+julkinen
+
+## Oikeudet
+Aleksi Tommila
+Mikko Huuhka
+Timo Saukonoja
+Janne Hakala
