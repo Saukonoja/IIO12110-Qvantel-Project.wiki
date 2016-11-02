@@ -16,7 +16,9 @@ julkinen
 # Johdatus
 
 ## Lyhyt tuotekuvaus
-[Esivaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Esivaatimusm%C3%A4%C3%A4rittely)
+lorem ipsum
+* [Esivaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Esivaatimusm%C3%A4%C3%A4rittely)
+* [User stories](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/user-stories)
 ## Tilaaja
 **Qvantel Business Solutions Oy**
 
@@ -34,4 +36,3 @@ Heikki Paananen
 * Jyvaskylan Ammattikorkeakoulu
 
 ## Asiakasprofiilit
-[User stories](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/user-stories)
