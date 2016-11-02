@@ -32,7 +32,7 @@ Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarke
 | Esiprojektisuunnitelma | | | | |
 | Projektisuunnitelma | | | | |
 | [Esivaatimusmäärittely] (Esivaatimusmäärittely) | | | | |
-| Vaatimusmäärittely | | | | |
+| [Vaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Vaatimusm%C3%A4%C3%A4rittely) | | | | |
 | Testaussuunnitelma | | | | |
 | Julkaisusuunnitelma | | | | |
 | Lähdekoodi | | | | |
