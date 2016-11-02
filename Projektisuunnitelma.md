@@ -1,8 +1,12 @@
 
 ## 1 Projektin ja lopputuotteen kuvaus
 
+Tämä dokumentti on osana Jyväskylän ammattikorkeakoulun IIO12110-ohjelmistoprojektikurssia. Tämä dokumentti kuvaa projektin taustat, tavoitteet, tehtävät, resurssit ja organisaation.
+
 
 ## 1.1 Tausta ja lähtökohdat
+
+
 
 
 ## 1.2 Tavoitteet ja tehtävät
