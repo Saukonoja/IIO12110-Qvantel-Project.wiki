@@ -21,7 +21,7 @@ Janne Hakala
 ## Lyhyt tuotekuvaus
 
 ## Tilaaja
-
+Qvantel Business Solutions Oy
 ## Aikataulu
 
 # Sidosryhmät ja asiakkaat
