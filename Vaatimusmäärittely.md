@@ -5,7 +5,7 @@
 julkinen
 
 ## Oikeudet
-Aleksi Tommila
-Mikko Huuhka
-Timo Saukonoja
-Janne Hakala
+* Aleksi Tommila
+* Mikko Huuhka
+* Timo Saukonoja
+* Janne Hakala
