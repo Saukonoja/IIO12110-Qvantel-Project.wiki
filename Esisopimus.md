@@ -16,11 +16,10 @@ Mikko Huuhka:
 Timo Saukonoja: 	   
 
 
-Aleksi Tommila:                  
-***
+Aleksi Tommila:
 
 
 Qvantelin edustaja:
 
 
-Heikki Paananen
+Heikki Paananen:
