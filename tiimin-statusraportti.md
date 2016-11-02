@@ -1,10 +1,11 @@
 # Tiimin yleistilanne 
 
-Päivitetty ma 31.10.2016 klo 12.00
+Päivitetty ke 2.11.2016 klo 16.00
 
 ## Edistymisiä
-Heikin kanssa sovittu ensimmäinen tapaaminen ke 2.11. Koskien kehitysympäristön määrittelyä sekä esivaatimusmäärittelyä. 
-Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarkemmin keskiviikon tapaamisessa.
+Esiprojektisopimus allekirjoitettu, projektisopimus, projektisuunnitelma, vaatimusmäärittely ja riskienhallintasuunnitelma aloitettu.
+
+Asiakkaan kanssa tavattu ja keskusteltu jatkosta.
 
 ## Ongelmia
 -
@@ -42,6 +43,18 @@ Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarke
 
 
 ## Vanhat
+
+###vko 44
+### Edistymisiä
+Heikin kanssa sovittu ensimmäinen tapaaminen ke 2.11. Koskien kehitysympäristön määrittelyä sekä esivaatimusmäärittelyä. 
+Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarkemmin keskiviikon tapaamisessa.
+
+### Ongelmia
+-
+
+### Esteitä
+-
+
 
 ### Vko 43
 
