@@ -1,0 +1,72 @@
+
+## 1 Projektin ja lopputuotteen kuvaus
+
+
+## 1.1 Tausta ja lähtökohdat
+
+
+## 1.2 Tavoitteet ja tehtävät
+
+
+## 1.3 Rajaus ja liittymät
+
+
+## 1.4 Oikeudet
+
+
+## 1.5 Termit ja määritelmät
+
+
+# 2. Projektiorganisaatio
+
+## 2.1 Organisaation esittely
+
+
+## 2.2 Vastuut ja päätöksentekoprosessi
+
+# 3. Projektin ajalliset tavoitteet	
+
+## 3.1 Osittaminen ja vaiheistus
+
+# 4. Laadunvarmistus
+
+
+## 4.1 Väli- ja lopputulosten hyväksymismenettely
+
+## 4.2 Muutosten hallinta
+
+
+## 4.3 Dokumentointi
+
+
+## 4.4 Riskien hallinta
+
+
+## 4.5 Katselmointikäytäntö
+
+
+## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
+
+
+##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
+
+
+## 4.8 Projektin keskeyttämiskriteerit
+
+
+# 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
+
+# 6. Projektin päättyminen
+
+## 6.1 Lopputuotteen luovutus, käyttöönotto
+
+## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
+
+
+## 6.3 Projektin virallinen päättäminen
+
+
+## 6.4 Lopetustilaisuus
+
+
+## 6.5 Projektin loppuraportti
