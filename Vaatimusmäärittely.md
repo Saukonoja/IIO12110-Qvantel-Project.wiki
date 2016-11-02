@@ -28,4 +28,4 @@ Janne Hakala
 
 ## Sidosryhmät
 
-## Asiakkaat
+## Asiakkaa
