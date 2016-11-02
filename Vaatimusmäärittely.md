@@ -28,4 +28,5 @@ Janne Hakala
 
 ## Sidosryhmät
 
-## Asiakkaa
+## Asiakkaat
+[User stories](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/user-stories)
