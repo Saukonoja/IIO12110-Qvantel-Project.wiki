@@ -27,6 +27,6 @@ Qvantel Business Solutions Oy
 # Sidosryhmät ja asiakkaat
 
 ## Sidosryhmät
-
+Qvantel JAMK ja Me
 ## Asiakkaat
 [User stories](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/user-stories)
