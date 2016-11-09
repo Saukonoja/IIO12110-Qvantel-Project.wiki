@@ -1,16 +1,16 @@
 | ID | Kuvaus | Seuraukset | Vakavuus | Vastuu | Menettely |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Group member prevented from working | Project will be delayed | V3 | Whole group | Inform group leader, and Narsu/Matti and client if needed. Check [Communication plan](communication-plan) |
-| RIS02 | Requirements analysis if insufficient | End result will not be as wanted | V1 | Group leader | Client meeting and defining requirements analysis ASAP |
-| RIS03 | Client meeting can't be arranged | Client's needs will be unclear -> insufficient end result | V2 | Group leader and Narsu/Matti | Contact Narsu/Matti/client |
-| RIS04 | Heroku-service won't work on a necessary level | End users might suffer | V5 | Narsu | Contact Narsu |
-| RIS05 | Estimated workloads are surpassed greatly | Project will be delayed | V3 | Whole group | Prioritizing, increasing resources, on severe cases trimming out features |
-| RIS06 | Computers in the workspace break | Project might be delayed | V4 | IT support | Contact IT support, continue working at home |
+| RIS01 | Ryhmän jäsen kieltäytyy työskentelemästä tai katoaa | Projektin tuotos viivästyy | V3 | Projektiryhmä | Projektipäällikölle, projektin ohjaajalle ja asiakkaalle ilmoittaminen |
+| RIS02 | Vaatimusmäärittely on tehty väärin | Lopputulos ei ole haluttu | V1 | Projektiryhmä | Asiakkaan kanssa tapaaminen mahdollisimman nopeasti |
+| RIS03 | Asiakastapaamista ei saada sovittua | Asiakkaan tarpeita ei välttämättä pystytä täyttämään | V2 | Projektiryhmä | Yhteydessä vastuu henkilöön / asiakkaaseen |
+| RIS04 | Teknologioiden pystyttäminen ei onnistu | Haluttuun lopputulokseen ei tulla pääsemään | V2 | Projektiryhmä | Yhteydessä vastuuhenkilöön / asiakkaaseen |
+| RIS05 | Suunniteltujen työtehtävien toteuttaminen vie enemmän aikaa | Projektin toteutus tulee viivästymään | V2 | Projektiryhmä | Priorisointi, tärkeimmät vaatimukset toteutetaan loppuun |
+| RIS06 | Kehitykseen tarkoitetut tietokoneet eivät toimi | Projekti voi viivästyä | V4 | IT-tuki | Yhteydessä IT-tukeen ja mahdollisesti työskentely kotoa käsin |
 
-| Severity | Description | Notes |
-|:----:|:----:|:----:|
-| V1 | Vakava ongelma | | 
-| V2 | | | 
-| V3 | | | 
-| V4 | | | 
-| V5 | Ei haitaksi, mutta tarkkailun alla | | 
+| Vakavuus| Kuvaus|
+|:----:|:----:|
+| V1 | Vakava ongelma |
+| V2 | |
+| V3 | | 
+| V4 | | 
+| V5 | Ei haitaksi, mutta tarkkailun alla | 
