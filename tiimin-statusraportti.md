@@ -60,7 +60,7 @@ Asiakkaan kanssa tavattu ja keskusteltu jatkosta.
 Rajhoitus JIRA/Confluencelle näillä näkymin omasta taskusta.
 
 ### Esteitä
--
+- ei
 
 ### vko 44
 ### Edistymisiä
@@ -71,7 +71,7 @@ Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarke
 -
 
 ### Esteitä
--
+- ei
 
 
 ### Vko 43
@@ -80,9 +80,9 @@ Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarke
 Heikkiin otettu yhteyttä tapaamista koskien.
 
 #### Ongelmia
--
+- ei
 #### Esteitä
--
+- ei
 ### Vko 42
 
 #### Edistymisiä
@@ -94,5 +94,5 @@ Ryhmä sai kirjoitettua esiprojektisopimuksen, esivaatimusmäärittelyn ja ensim
 Toteutusympäristö ja dokumenttien hallinta ovat vielä auki.
 
 #### Esteitä
--
+- ei
 
