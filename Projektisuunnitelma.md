@@ -6,10 +6,12 @@ Tämä dokumentti on osana Jyväskylän ammattikorkeakoulun IIO12110-ohjelmistop
 
 ## 1.1 Tausta ja lähtökohdat
 
-
+Projekti kuuluu Jyväskylän Ammattikorkeakoulun IT-instituutin opintojakson IIO12110 toteutukseen. Projektin aihe oli valittavissa useiden eri toimeksiantajien tarjoamista vaihtoehdoista. Projekti toteutetaan Qvantel Business Solutions Oy:n toimeksiantona.
 
 
 ## 1.2 Tavoitteet ja tehtävät
+
+Projektin tavoitteena on toteuttaa CMS pohjainen web-sivu, joka käyttää sisällön tuottamiseen sääntökonetta ja NoSQL-tietokantaan kerättävää dataa käyttäjän kiinnostuksenkohteista. Tavoitteena on myös testata tämänkaltaisen konseptin ymmärrettävyyttä insinööriopiskelijoilla.
 
 
 ## 1.3 Rajaus ja liittymät
@@ -17,14 +19,18 @@ Tämä dokumentti on osana Jyväskylän ammattikorkeakoulun IIO12110-ohjelmistop
 
 ## 1.4 Oikeudet
 
+Kaikki oikeudet projektiin ja sen tuotoksiin kuuluvat Qvantel Business Solutions Oy:lle. 
+Jyväskylän ammattikorkakoulu ja projektiryhmän jäsenet voivat käyttää Qvantel Business Solutions Oy:n rajaamaa materiaalia referenssinään.
+
 
 ## 1.5 Termit ja määritelmät
-
+Projektiryhmä myöhemmin Ryhmä. Qvantel Business Solutions Oy myöhemmin Toimeksiantaja. Jyväskylän Ammattikorkeakoulun IT-instituutti Myöhemmin IT.
 
 # 2. Projektiorganisaatio
 
 ## 2.1 Organisaation esittely
 
+Projektiryhmä koostuu neljästä kolmannen vuoden opiskelijasta.
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
