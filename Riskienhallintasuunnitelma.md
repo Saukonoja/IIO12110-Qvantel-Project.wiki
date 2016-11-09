@@ -5,7 +5,7 @@
 | RISKI 3 | Asiakastapaamista ei saada sovittua | Asiakkaan tarpeita ei välttämättä pystytä täyttämään | V2 | Projektiryhmä | Yhteydessä vastuu henkilöön / asiakkaaseen |
 | RISKI 4 | Teknologioiden pystyttäminen ei onnistu | Haluttuun lopputulokseen ei tulla pääsemään | V2 | Projektiryhmä | Yhteydessä vastuuhenkilöön / asiakkaaseen |
 | RISKI 5 | Suunniteltujen työtehtävien toteuttaminen vie enemmän aikaa | Projektin toteutus tulee viivästymään | V2 | Projektiryhmä | Priorisointi, tärkeimmät vaatimukset toteutetaan loppuun |
-| RIS06 | Kehitykseen tarkoitetut tietokoneet eivät toimi | Projekti voi viivästyä | V4 | IT-tuki | Yhteydessä IT-tukeen ja mahdollisesti työskentely kotoa käsin |
+| RISKI6 | Kehitykseen tarkoitetut tietokoneet eivät toimi | Projekti voi viivästyä | V4 | IT-tuki | Yhteydessä IT-tukeen ja mahdollisesti työskentely kotoa käsin |
 
 | Vakavuus| Kuvaus|
 |:----:|:----:|
