@@ -1,7 +1,7 @@
 | ID | Kuvaus | Seuraukset | Vakavuus | Vastuu | Menettely |
 |:----|:----|:----|:----|:----|:----|
 | RISKI1 | Vaatimusmäärittely on tehty väärin | Lopputulos ei ole haluttu | V1 | Projektiryhmä | Asiakkaan kanssa tapaaminen mahdollisimman nopeasti |
-| RISKI2 | Asiakastapaamista ei saada sovittua | Asiakkaan tarpeita ei välttämättä pystytä täyttämään | V2 | Projektiryhmä | Yhteydessä vastuuhenkilöön / asiakkaaseen |
+| RISKI2 | Asiakastapaamista ei saada sovittua | Projektin toteutus viivästyy | V2 | Projektiryhmä | Yhteydessä vastuuhenkilöön / asiakkaaseen |
 | RISKI3 | Teknologioiden pystyttäminen ei onnistu | Haluttuun lopputulokseen ei tulla pääsemään | V2 | Projektiryhmä | Yhteydessä vastuuhenkilöön / asiakkaaseen |
 | RISKI4 | Suunniteltujen työtehtävien toteuttaminen vie enemmän aikaa | Projektin toteutus tulee viivästymään | V2 | Projektiryhmä | Priorisointi, tärkeimmät vaatimukset toteutetaan loppuun |
 | RISKI5 | Ryhmän jäsen kieltäytyy työskentelemästä tai katoaa | Projektin tuotos viivästyy | V3 | Projektiryhmä | Projektipäällikölle, projektin ohjaajalle ja asiakkaalle ilmoittaminen |
