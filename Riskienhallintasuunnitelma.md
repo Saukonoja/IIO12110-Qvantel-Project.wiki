@@ -2,7 +2,7 @@
 |:----|:----|:----|:----|:----|:----|
 | RISKI1 | Ryhmän jäsen kieltäytyy työskentelemästä tai katoaa | Projektin tuotos viivästyy | V3 | Projektiryhmä | Projektipäällikölle, projektin ohjaajalle ja asiakkaalle ilmoittaminen |
 | RISKI2 | Vaatimusmäärittely on tehty väärin | Lopputulos ei ole haluttu | V1 | Projektiryhmä | Asiakkaan kanssa tapaaminen mahdollisimman nopeasti |
-| RISKI3 | Asiakastapaamista ei saada sovittua | Asiakkaan tarpeita ei välttämättä pystytä täyttämään | V2 | Projektiryhmä | Yhteydessä vastuu henkilöön / asiakkaaseen |
+| RISKI3 | Asiakastapaamista ei saada sovittua | Asiakkaan tarpeita ei välttämättä pystytä täyttämään | V2 | Projektiryhmä | Yhteydessä vastuuhenkilöön / asiakkaaseen |
 | RISKI4 | Teknologioiden pystyttäminen ei onnistu | Haluttuun lopputulokseen ei tulla pääsemään | V2 | Projektiryhmä | Yhteydessä vastuuhenkilöön / asiakkaaseen |
 | RISKI5 | Suunniteltujen työtehtävien toteuttaminen vie enemmän aikaa | Projektin toteutus tulee viivästymään | V2 | Projektiryhmä | Priorisointi, tärkeimmät vaatimukset toteutetaan loppuun |
 | RISKI6 | Kehitykseen tarkoitetut tietokoneet eivät toimi | Projekti voi viivästyä | V4 | IT-tuki | Yhteydessä IT-tukeen ja mahdollisesti työskentely kotoa käsin |
