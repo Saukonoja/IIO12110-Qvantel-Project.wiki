@@ -1,6 +1,6 @@
 # Tiimin yleistilanne 
 
-Päivitetty ke 2.11.2016 klo 16.00
+Päivitetty ke 9.11.2016 klo 16.00
 
 |Tekijä|In progress|Pvm|
 |---|---|---|
