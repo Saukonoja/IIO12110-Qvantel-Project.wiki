@@ -17,7 +17,7 @@ Projektisopimus allekirjoutusta vaille valmis. Jira ja Confluence trial käytös
 Rajhoitus JIRA/Confluencelle näillä näkymin omasta taskusta.
 
 ## Esteitä
--
+ei
 
 # Katselmoinnit
 
@@ -60,7 +60,7 @@ Asiakkaan kanssa tavattu ja keskusteltu jatkosta.
 Rajhoitus JIRA/Confluencelle näillä näkymin omasta taskusta.
 
 ### Esteitä
-- ei
+ ei
 
 ### vko 44
 ### Edistymisiä
@@ -68,10 +68,10 @@ Heikin kanssa sovittu ensimmäinen tapaaminen ke 2.11. Koskien kehitysympärist�
 Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarkemmin keskiviikon tapaamisessa.
 
 ### Ongelmia
--
+ ei
 
 ### Esteitä
-- ei
+ ei
 
 
 ### Vko 43
@@ -80,9 +80,9 @@ Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarke
 Heikkiin otettu yhteyttä tapaamista koskien.
 
 #### Ongelmia
-- ei
+ ei
 #### Esteitä
-- ei
+ ei
 ### Vko 42
 
 #### Edistymisiä
@@ -94,5 +94,5 @@ Ryhmä sai kirjoitettua esiprojektisopimuksen, esivaatimusmäärittelyn ja ensim
 Toteutusympäristö ja dokumenttien hallinta ovat vielä auki.
 
 #### Esteitä
-- ei
+ ei
 
