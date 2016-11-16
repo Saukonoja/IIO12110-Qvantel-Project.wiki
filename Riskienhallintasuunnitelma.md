@@ -6,6 +6,7 @@
 | RISKI4 | Suunniteltujen työtehtävien toteuttaminen vie enemmän aikaa | Projektin toteutus tulee viivästymään | V2 | Projektiryhmä | Priorisointi, tärkeimmät vaatimukset toteutetaan loppuun |
 | RISKI5 | Ryhmän jäsen kieltäytyy työskentelemästä tai katoaa | Projektin tuotos viivästyy | V3 | Projektiryhmä | Projektipäällikölle, projektin ohjaajalle ja asiakkaalle ilmoittaminen |
 | RISKI6 | Kehitykseen tarkoitetut tietokoneet eivät toimi | Projekti voi viivästyä | V4 | IT-tuki | Yhteydessä IT-tukeen ja mahdollisesti työskentely kotoa käsin |
+| RISKI7 | Tapaturma projektiryhmäläiselle | Projekti viivästyy | V2 | Projektiryhmä, Asiakas, Narsu | Asiakkaan kanssa neuvottelu, miten edetään |
 
 | Vakavuus| Kuvaus|
 |:----:|:----:|
