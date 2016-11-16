@@ -40,4 +40,4 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 12.10.2016 | 1,5 h | Esisopimus, alustava vaatimusmäärittely, user stooreja, tilojen katsastus |
 | 2.11.2016 | 2 h | Use caset |
 | 2.11.2016 | 1 h | Toinen tapaaminen toimeksiantajan kanssa ja esisopimusken allekirjoitus |
-|9.11.2016| 3h|	Jiran ja Confluencen käyttöönotto, sopimuksen hyväksytys Narsulla, projektin esittely pasille, use casejen valmistelu, atlassianin education planien tutkiminen|
+|9.11.2016| 3.5h|	Jiran ja Confluencen käyttöönotto, sopimuksen hyväksytys Narsulla, projektin esittely pasille, use casejen valmistelu, atlassianin education planien tutkiminen|
