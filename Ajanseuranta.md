@@ -1,6 +1,6 @@
 # Ajanseuranta
 
-Tarkempi ajanseuranta tehdään [toggl.com](toggl.com) palvelua käyttäen. Tätä sivua päivitetään togglin pohjalta aika-ajoin. 
+Tarkempi ajanseuranta tehdään [www.toggl.com](www.toggl.com) palvelua käyttäen. Tätä sivua päivitetään togglin pohjalta aika-ajoin. 
 
 
 ## Janne
