@@ -52,11 +52,17 @@ Projektiryhmä koostuu neljästä kolmannen vuoden opiskelijasta.
 ## 4.4 Riskien hallinta
 
 
+
 ## 4.5 Katselmointikäytäntö
 
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
+Projektiin kuuluvat täydentävät suunitelmat:
+
+[Viestintäsuunnitelma](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Viestint%C3%A4suunnitelma)
+
+[Riskienhallintasuunnitelma](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Riskienhallintasuunnitelma)
 
 ##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
