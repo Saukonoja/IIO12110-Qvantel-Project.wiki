@@ -30,7 +30,7 @@ Pääkanava viestinnälle on Slack -kanava sekä erikseen sovitut tapaamiset, jo
 
 #	Viestintä asiakkaan kanssa
 
-Viestintä projektiryhmän asiakkaan edustajan kanssa tapahtuu omassa Slack -ryhmässä. Slack -kanavalla sovitaan tulevista tapaamisista asiakkaan kanssa. Tapaamisissa voidaan tarkastella tähän mennessä tehtyjä asioita sekä keskustella tulevista tapahtumista.
+Viestintä projektiryhmän asiakkaan edustajan kanssa tapahtuu omassa Slack -ryhmässä. Slack -kanavalla sovitaan tulevista tapaamisista asiakkaan kanssa. Tapaamisissa voidaan tarkastella tähän mennessä tehtyjä asioita sekä keskustella tulevista tapahtumista. Tapaamisissa projektiryhmä voi esitellä asikkaalle tähän mennessä saatua tuotosta ja näin ollen saada palautetta, että ollaanko menossa oikeaan suuntaan.
 
 
 #	Viestinnän tarkkailu
