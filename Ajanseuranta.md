@@ -1,5 +1,7 @@
 # Ajanseuranta
 
+Tarkempi ajanseuranta tehdään [toggl.com](toggl.com) palvelua käyttäen. Tätä sivua päivitetään togglin pohjalta aika-ajoin. 
+
 
 ## Janne
 
