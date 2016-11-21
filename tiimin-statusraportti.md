@@ -1,23 +1,23 @@
 # Tiimin yleistilanne 
 
-Päivitetty ke 9.11.2016 klo 16.00
-
-|Tekijä|In progress|Pvm|
-|---|---|---|
-|Janne Hakala|Viestintäsuunnitelma|9.11|
-|Mikko Huuhka|Atlassian järjestelmien käyttöönotto|9.11|
-|Timo Saukonoja|Projektisuunnitelma|9.11|
-|Aleksi Tommila|Atlassian järjestelmien käyttöönotto|9.11| 
-
+Päivitetty ke 21.11.2016 klo 14.00
 
 ## Edistymisiä
-Projektisopimus allekirjoutusta vaille valmis. Jira ja Confluence trial käytössä. 
+Jiran canban boardia täytetty, dokumentteja lisätty confluenceen. Vaatimusmäärittelyn, riskienhallintasuunnitelman ja viestintäsuunnitelmaa saatu eteenpäin. 
 
 ## Ongelmia
-Rajhoitus JIRA/Confluencelle näillä näkymin omasta taskusta.
+Ensimmäinen hajautettu etätyöyritys. Joko kaikki eivät tehneet töitä tai eivät loganneet tunteja toggleen sovitusti.
 
 ## Esteitä
 ei
+
+
+|Tekijä|In progress|Pvm|
+|---|---|---|
+|Janne Hakala|Viestintäsuunnitelma|15.11|
+|Mikko Huuhka|Vaatimusmäärittely|20.11|
+|Timo Saukonoja|Projektisuunnitelma|15.11|
+|Aleksi Tommila| Jiran ja Confluencen täyttö|15.11| 
 
 # Katselmoinnit
 
@@ -49,6 +49,25 @@ ei
 
 
 ## Vanhat
+
+### vko 46
+
+|Tekijä|In progress|Pvm|
+|---|---|---|
+|Janne Hakala|Viestintäsuunnitelma|9.11|
+|Mikko Huuhka|Atlassian järjestelmien käyttöönotto|9.11|
+|Timo Saukonoja|Projektisuunnitelma|9.11|
+|Aleksi Tommila|Atlassian järjestelmien käyttöönotto|9.11| 
+
+
+## Edistymisiä
+Projektisopimus allekirjoutusta vaille valmis. Jira ja Confluence trial käytössä. 
+
+## Ongelmia
+Rajhoitus JIRA/Confluencelle näillä näkymin omasta taskusta.
+
+## Esteitä
+ei
 
 ### vko 45
 ### Edistymisiä
