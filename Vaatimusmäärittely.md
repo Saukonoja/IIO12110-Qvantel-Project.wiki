@@ -11,9 +11,6 @@ julkinen
 * Timo Saukonoja
 * Janne Hakala
 
-# Sisällysluettelo
-
-
 # Johdatus
 
 ## Esittely
