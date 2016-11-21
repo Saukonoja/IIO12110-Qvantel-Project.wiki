@@ -17,7 +17,7 @@ julkinen
 # Johdatus
 
 ## Esittely
-
+Asiakkaamme Qvantel Solutions Oy antoi meille tehtäväksi rakentaa verkkopohjainen sovellus, joka pystyy tutkimaan verkkosivulla vierailevan käyttäjän käyttäytymistä verkkosivulla. Sovellus pystyy analysoimalla tietoa jota käyttäjä sovellukselle antaa, että mitä asioita se laukaisee. Tämä voi tarkoittaa esimerkiksi alennusten antamista tuotteesta jota käyttäjä on katsellut jo jonkin aikaa.
 ## Teknologiat
 * Drupal Content management system
 * Apache Cassandra database
@@ -26,6 +26,9 @@ julkinen
 ## Toiminnalliset vaatimukset
 * Toimiva Cassandra-tietokanta, sisältöä pystytään lisäämään tietokantaan.
 * Sivuston tulee sisältää toimiva tilakone, joka laukaisee tapahtumia viitaten tietokannasta saatuihin käyttäjän tietoihin.
+
+## Asiakasprofiilit
+
 
 ## Lyhyt tuotekuvaus
 lorem ipsum
