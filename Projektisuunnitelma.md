@@ -48,6 +48,9 @@ Päätöksenteko suoritetaan demokraattisesti äänestämällä. Äänten olless
 # 3. Projektin ajalliset tavoitteet	
 
 ## 3.1 Osittaminen ja vaiheistus
+Projekti ositetaan kolmeksi isommaksi etapiksi(milestone) joihin jokaiseen kuluu x määrä sprinttejä.
+Etappi 0
+Tarvittavat dokumentit valmiina. Drupal ja sillä tehty verkkokauppa pystyssä. Cassandra pystyssä ja sille on suunniteltu tarvittavat taulut. Robot framework pystyssä ja muutamia tarvittavia testejä valmiina.
 
 # 4. Laadunvarmistus
 
