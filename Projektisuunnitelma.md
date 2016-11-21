@@ -34,6 +34,17 @@ Projektiryhmä koostuu neljästä kolmannen vuoden opiskelijasta.
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
+- Janne Hakala vastaa Drupalilla tehdyn sivuston ulkoasusta ja sisällön tuottamisesta 
+Cassandra-kannasta ulospäin suuntautuvan rajapinnan avulla.
+
+- Mikko Huuhka vastaa Drupal-järjestelmän käyttöönotosta ja avustaa rajapintojen tekemisessä Drupalin päässä.
+
+- Timo Saukonoja vastaa Cassandra-kannan pystytyksestä ja käyttöönotosta ja sivuston dataa keräävän rajapinnan tekemisestä Cassandran päässä.
+
+- Aleksi Tommila vastaa projektin johtamiseen liittyvistä toimista, kuten yhteydenpidosta johtoryhmään ja tehtävien jaosta. Aleksi vastaa myös testauksesta Robot frameworkin avulla.
+
+Päätöksenteko suoritetaan demokraattisesti äänestämällä. Äänten ollessa tasan Aleksi Tommilan ääni ratkaisee.
+
 # 3. Projektin ajalliset tavoitteet	
 
 ## 3.1 Osittaminen ja vaiheistus
