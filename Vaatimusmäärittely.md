@@ -16,6 +16,16 @@ julkinen
 
 # Johdatus
 
+## Esittely
+
+## Teknologiat
+* Drupal Content management system
+* Apache Cassandra database
+* Cloud service ?
+
+## Toiminnalliset vaatimukset
+* 
+
 ## Lyhyt tuotekuvaus
 lorem ipsum
 * [Esivaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Esivaatimusm%C3%A4%C3%A4rittely)
