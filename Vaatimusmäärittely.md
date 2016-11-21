@@ -24,7 +24,8 @@ julkinen
 * Cloud service ?
 
 ## Toiminnalliset vaatimukset
-* 
+* Toimiva Cassandra-tietokanta, sisältöä pystytään lisäämään tietokantaan.
+* Sivuston tulee sisältää toimiva tilakone, joka laukaisee tapahtumia viitaten tietokannasta saatuihin käyttäjän tietoihin.
 
 ## Lyhyt tuotekuvaus
 lorem ipsum
