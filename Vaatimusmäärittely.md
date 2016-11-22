@@ -15,6 +15,9 @@ julkinen
 
 ## Esittely
 Asiakkaamme Qvantel Solutions Oy antoi meille tehtäväksi rakentaa verkkopohjainen sovellus, joka pystyy tutkimaan verkkosivulla vierailevan käyttäjän käyttäytymistä verkkosivulla. Sovellus pystyy analysoimalla tietoa jota käyttäjä sovellukselle antaa, että mitä asioita se laukaisee. Tämä voi tarkoittaa esimerkiksi alennusten antamista tuotteesta jota käyttäjä on katsellut jo jonkin aikaa. Sovellukselle pitää myös olla tehty testausautomaatio, joka varmistaa että sovellus toimii oikein kaiken aikaa.
+
+Valmistumisaika??
+
 ## Teknologiat
 * Drupal Content management system
 * Apache Cassandra database
@@ -47,4 +50,3 @@ Heikki Paananen
 * Qvantel Business Solutions Oy
 * Jyvaskylan Ammattikorkeakoulu
 
-## Asiakasprofiilit
