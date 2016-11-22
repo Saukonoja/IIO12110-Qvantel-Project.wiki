@@ -44,13 +44,13 @@ Heikki Paananen
 |:----:|:----:|
 | Esitapaaminen | 5.10.2016 Klo 14 |
 | Tarkentava tapaaminen | 2.11.2016 Klo 15.30 |
-| Tiimi tapaaminen | 9.11.2016 |
-| Tiimi tapaaminen | 16.11.2016 |
+| Tiimi tapaaminen | 9.11.2016 Klo 10.00 |
+| Tiimi tapaaminen | 16.11.2016 Klo 10.00 |
 | Tiimi tapaaminen | 23.11.2016 Klo 10.00 |
-| Tarkistus tapaaminen Pasi Mannisen kanssa | 14.30? |
-| Tiimi tapaaminen | 30.11.2016 |
-| Tiimi tapaaminen | 7.12.2016|
-| Tiimi tapaaminen | 14.12.2016|
+| Tarkistus tapaaminen Pasi Mannisen kanssa | 23.11.2016 Klo 14.30? |
+| Tiimi tapaaminen | 30.11.2016  Klo 10.00 |
+| Tiimi tapaaminen | 7.12.2016 Klo 10.00 |
+| Tiimi tapaaminen | 14.12.2016 Klo 10.00 |
 # Sidosryhmät ja asiakkaat
 
 ## Sidosryhmät
