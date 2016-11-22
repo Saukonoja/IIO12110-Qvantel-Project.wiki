@@ -28,7 +28,7 @@ Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitu
 * Sivuston tulee sisältää toimiva tilakone, joka laukaisee tapahtumia viitaten tietokannasta saatuihin käyttäjän tietoihin.
 
 ## Asiakasprofiilit
-
+Katsotaan yhdessä keskiviikkona???
 
 ## Lyhyt tuotekuvaus
 * [Esivaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Esivaatimusm%C3%A4%C3%A4rittely)
