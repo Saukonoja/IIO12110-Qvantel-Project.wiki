@@ -59,7 +59,10 @@ Sovellusta ei varsinaisesti kuormiteta ollenkaan, paitsi sitä tehdessä ja test
 * Palvelimien suorituskyky on vakaa
 * Ohjelman toimivuus varmistetaan robot framework testausautomaatiolla, ja testit menevät läpi
 
-
+## Esimerkkejä toiminnoista
+* Käyttäjä katselee verkkokaupasta farkkuja. Tilakone huomaa millaisia housuja käyttäjä on katsellut, ja antaa käyttäjälle ilmoituksen samantyylisistä housuista jotka ovat alennuksessa.
+* Käyttäjä kirjautuu verkkokauppaan sisään, ja on maksanut palvelusta saadakseen premium-palvelua. Tilakone tunnistaa käyttäjän, ja antaa kaikista tuotteista 10% alennuksen.
+* Käyttäjä on kirjautunut palveluun, ja valinnut ammatikseen palomies. Tilakone tunnistaa tapahtuman, ja antaa tämän tuotekategorian tuotteita.
 ## Tilaaja
 **Qvantel Business Solutions Oy**
 
