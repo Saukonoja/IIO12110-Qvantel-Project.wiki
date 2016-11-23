@@ -15,7 +15,8 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 16.11.2016 | 2,5 h | Riskienhallintasuunnitelma, viestintäsuunnitelma, projektisuunnitelma |
 | 23.11.2016 | 1,5 h | Pilvipalveluiden vertailu, viestintäsuunnitelma ja riskienhallintasuunnitelman siirtäminen Confluenceen |
 | 23.11.2016 | 1,5 h | Projektisuunnitelma |
-|kokonaistunnit|13,5 h|
+| 23.11.2016 | 3 h | tapaaminen pasin ja narsun kanssa, julkaisusuunnitelma, projektisuunnitelma|
+|kokonaistunnit|16,5 h|
 
 ## Mikko
 
@@ -42,7 +43,9 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 16.11.2016 | 2 h | Projektisuunnitelma |
 | 23.11.2016 | 1 h | Drupal kokeilu |
 | 23.11.2016 | 1 h | Pilvipalveluiden vertailu |
-|kokonaistunnit|13 h|
+| 23.11.2016 | 2 h | Julkaisusuunnitelma |
+| 23.11.2016 | 2 h | Projektisuunnitelma |
+|kokonaistunnit|17 h|
 
 
 
