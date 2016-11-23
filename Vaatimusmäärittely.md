@@ -36,9 +36,10 @@ Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitu
 * 2 eri Cassandra kantaa kahdella eri palvelimella palvelunlaadun takaamiseksi
 * Erillinen palvelin jossa pyörivät Drupal CMS , Robot Framework sekä Jenkins, 2/4Gb RAMIA
 
-## Saavutettavuus ja Ylläpidettävyys
-
+## Saavutettavuus, Ylläpidettävyys ja Turvallisuus
 Jotta voidaan varmistaa tietokannan toimivuus kaiken aikaa, pitää meillä olla data tallennettu useampaan paikkaan. Cassandra tietokanta toimii multi-node cluster periaattella, joka käytännössä tarkoittaa sitä että Sovelluksen data on tallennettu useammalle palvelimelle, jotka yhdessä valvovat että data on sama jokaisessa tietokannassa. Yhden tietokannan mennessä nurin, tallentaa toinen tietokanta datan itseensä, ja kaatuneen tietokannan tullessa takaisin toimintakuntoon, tallentaa se muuttuneen ja lisätyn datan toisesta tietokannasta omaansa.
+
+Sivuston toimintaa valvoo robotframework, joka on automatisoitu testaamaan sivusto 2 kertaa päivässä. Sivuston ollessa alhaalla, tai virheen sattuessa, lähettää ohjelma meille sähköpostia. Tällöin voidaan reagoida mahdollisiin virhetilanteisiin mahdollisimman nopeasti.
 
 
 ## Toiminnaliset vaatimukset
