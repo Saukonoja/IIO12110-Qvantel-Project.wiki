@@ -87,9 +87,9 @@ Johtoryhmä katselmoi haluamansa dokumentit ja tulokset erikseen sovittavien tap
 
 Projektiin kuuluvat täydentävät suunitelmat:
 
-[Viestintäsuunnitelma](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Viestint%C3%A4suunnitelma)
+[Viestintäsuunnitelma](Viestintäsuunnitelma)
 
-[Riskienhallintasuunnitelma](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Riskienhallintasuunnitelma)
+[Riskienhallintasuunnitelma](Riskienhallintasuunnitelma)
 
 ##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
