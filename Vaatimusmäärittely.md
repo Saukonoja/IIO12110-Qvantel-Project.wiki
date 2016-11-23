@@ -70,7 +70,6 @@ Sovelluksen kuormitus on vähäistä. Vain silloin kuin sovellusta testataan rob
 
 
 ## Aikataulu
-Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meillä ei ole vielä tietoa miten kullakin ryhmän jäsenellä ensivuoden puolella on koulua.
 
 | Tapaaminen | Aika |
 |:----:|:----:|
