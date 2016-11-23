@@ -1,5 +1,5 @@
 
-## 1 Projektin kuvaus
+## 1 Johdanto
 
 Tämä dokumentti on osana Jyväskylän ammattikorkeakoulun IIO12110-ohjelmistoprojektikurssia. Tämä dokumentti kuvaa projektin taustat, tavoitteet, tehtävät, resurssit ja organisaation.
 
