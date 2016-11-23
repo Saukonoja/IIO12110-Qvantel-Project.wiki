@@ -52,8 +52,6 @@ ei
 
 ### vko 46
 
-# Tiimin yleistilanne 
-
 Päivitetty ke 21.11.2016 klo 14.00
 
 ## Edistymisiä
