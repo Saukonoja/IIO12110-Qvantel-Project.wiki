@@ -95,6 +95,11 @@ Projektiin kuuluvat täydentävät suunitelmat:
 
 [Riskienhallintasuunnitelma](Riskienhallintasuunnitelma)
 
+Testaussuunnitelma
+
+Julkaisusuunnitelma
+
+
 ##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
 Kaikki suunnitelmat tarkistetaan ja tarvittaessa päivitetään 9.1.2017 ja uudestaan 1.2.2017
