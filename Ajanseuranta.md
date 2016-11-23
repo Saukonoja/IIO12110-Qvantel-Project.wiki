@@ -12,6 +12,9 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 2.11.2016 | 2 h |  Projektisuunnitelma |
 | 2.11.2016 | 1 h | Toinen tapaaminen toimeksiantajan kanssa ja esisopimusken allekirjoitus |
 | 9.11.2016 | 2,5 h | Riskienhallintasuunnitelma, viestintäsuunnitelma |
+| 16.11.2016 | 2,5 h | Riskienhallintasuunnitelma, viestintäsuunnitelma, projektisuunnitelma |
+| 23.11.2016 | 1,5 h | Pilvipalveluiden vertailu, viestintäsuunnitelma ja riskienhallintasuunnitelman siirtäminen Confluenceen |
+| 23.11.2016 |  h | Projektisuunnitelma |
 
 ## Mikko
 
