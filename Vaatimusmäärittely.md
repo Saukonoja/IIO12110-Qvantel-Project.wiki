@@ -30,11 +30,15 @@ Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitu
 * Robot Framework
 
 ## Laitevaatimukset
-* Sovellus rakennetaan halvimmalle mahdolliselle pilvialustalle
+* Sovellus rakennetaan asiakkaan hyväksymälle pilvialustalle
 * Käyttöjärjestelmänä kaikissa palvelimissa toimii Ubuntu 16.04
 * Cassandra tietokantojen minimi muistivaatimuksena 4Gb
 * 2 eri Cassandra kantaa kahdella eri palvelimella palvelunlaadun takaamiseksi
 * Erillinen palvelin jossa pyörivät Drupal CMS , Robot Framework sekä Jenkins, 2/4Gb RAMIA
+
+## Saavutettavuus ja Ylläpidettävyys
+
+Jotta voidaan varmistaa tietokannan toimivuus kaiken aikaa, pitää meillä olla data tallennettu useampaan paikkaan. Cassandra tietokanta toimii multi-node cluster periaattella, joka käytännössä tarkoittaa sitä että Sovelluksen data on tallennettu useammalle palvelimelle, jotka yhdessä valvovat että data on sama jokaisessa tietokannassa. Yhden tietokannan mennessä nurin, tallentaa toinen tietokanta datan itseensä, ja kaatuneen tietokannan tullessa takaisin toimintakuntoon, tallentaa se muuttuneen ja lisätyn datan toisesta tietokannasta omaansa.
 
 
 ## Toiminnaliset vaatimukset
@@ -71,6 +75,9 @@ Heikki Paananen
 | Tiimi tapaaminen | 30.11.2016  Klo 10.00 |
 | Tiimi tapaaminen | 7.12.2016 Klo 10.00 |
 | Tiimi tapaaminen | 14.12.2016 Klo 10.00 |
+| Dokumentaatio ja suunnitelma valmis| 21.12.2016 |
+| Toteutuksen aloitus | 9.12.2017 |
+| Projekti valmis| 1.3.2017 |
 
 # Sidosryhmät ja asiakkaat
 Tuote ei varsinaisesti mene asiakaskäyttöön, vaan se toimii oppimateriaalina.
