@@ -22,7 +22,7 @@ Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitu
 * Drupal Content management system
 * Apache Cassandra database
 * Ubuntu 16.04 Palvelimia 3 kappaletta
-* Jenkins
+* Jenkins Automation server
 * Robot Framework
 
 ## Toiminnalliset vaatimukset
