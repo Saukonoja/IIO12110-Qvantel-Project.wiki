@@ -14,8 +14,8 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 9.11.2016 | 2,5 h | Riskienhallintasuunnitelma, viestintäsuunnitelma |
 | 16.11.2016 | 2,5 h | Riskienhallintasuunnitelma, viestintäsuunnitelma, projektisuunnitelma |
 | 23.11.2016 | 1,5 h | Pilvipalveluiden vertailu, viestintäsuunnitelma ja riskienhallintasuunnitelman siirtäminen Confluenceen |
-| 23.11.2016 |  h | Projektisuunnitelma |
-|kokonaistunnit|12 h|
+| 23.11.2016 | 1,5 h | Projektisuunnitelma |
+|kokonaistunnit|13,5 h|
 
 ## Mikko
 
