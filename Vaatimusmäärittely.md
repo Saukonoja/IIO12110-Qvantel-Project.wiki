@@ -21,16 +21,19 @@ Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitu
 ## Teknologiat
 * Drupal Content management system
 * Apache Cassandra database
-* Ubuntu 16.04 Palvelimia 3 kappaletta
+* Ubuntu 16.04 Palvelin cassandra tietokannalle
+* Ubuntu 16.04 Varmistuspalvelin toiselle tietokannalle
+* Ubuntu 16.04 Palvelin johon tulee testausautomaatio, jenkins ja Drupal
 * Jenkins Automation server
 * Robot Framework
 
-## Toiminnalliset vaatimukset
-* Toimiva Cassandra-tietokanta, sisältöä pystytään lisäämään tietokantaan.
+## Ei toiminnalliset vaatimukset
 * Sivuston tulee sisältää toimiva tilakone, joka laukaisee tapahtumia viitaten tietokannasta saatuihin käyttäjän tietoihin.
-
-## Asiakasprofiilit
-Katsotaan yhdessä keskiviikkona???
+* Toimiva automatisoitu testiautomaatio
+* Tietokannat pysyvät jatkuvasti päällä
+* Ohjelman toimivuus varmistetaan robot framework testausautomaatiolla, ja testit menevät läpi
+* 
+* 
 
 ## Lyhyt tuotekuvaus
 * [Esivaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Esivaatimusm%C3%A4%C3%A4rittely)
