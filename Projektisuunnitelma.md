@@ -31,7 +31,7 @@ Projektiryhmä myöhemmin Ryhmä. Qvantel Business Solutions Oy myöhemmin Toime
 
 ## 2.1 Organisaation esittely
 
-Projektiryhmä koostuu neljästä kolmannen vuoden opiskelijasta.
+Projektiryhmä koostuu neljästä kolmannen vuoden opiskelijasta, jotka suorittavat IIO12110-opintojaksoa. Ryhmän jäsenet ovat Janne Hakala, Mikko Huuhka, Timo Saukonoja, Aleksi Tommila.     
 
 ## 2.2 Vastuut ja päätöksentekoprosessi
 
