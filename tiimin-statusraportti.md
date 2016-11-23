@@ -1,12 +1,12 @@
 # Tiimin yleistilanne 
 
-Päivitetty ke 21.11.2016 klo 14.00
+Päivitetty ke 23.11.2016 klo 16.07
 
 ## Edistymisiä
-Jiran canban boardia täytetty, dokumentteja lisätty confluenceen. Vaatimusmäärittelyn, riskienhallintasuunnitelman ja viestintäsuunnitelmaa saatu eteenpäin. 
+Projektisuunnitelma, vaatimusmäärittely ja alustava julkaisusuunnitelma saatu valmiiksi. Kilpailutettu pilvipalveluiden tarjoajia ja lontaktoitu asiakasta liittyen rahoitukseen ja seuraavan tapaamisen ajankohtaan. Tavattu Pasi ja Narsu ja saatu palautetta. Jiraa ja Confluencea viety eteenpäin. Tehty alustavia tutkimuksia Drupalin asentamisesta. 
 
 ## Ongelmia
-Ensimmäinen hajautettu etätyöyritys. Joko kaikki eivät tehneet töitä tai eivät loganneet tunteja toggleen sovitusti.
+Atlassian palveluiden maksutapa luottokortilla, ei toimi verified by visa. 
 
 ## Esteitä
 ei
@@ -14,10 +14,10 @@ ei
 
 |Tekijä|In progress|Pvm|
 |---|---|---|
-|Janne Hakala|Viestintäsuunnitelma|15.11|
-|Mikko Huuhka|Vaatimusmäärittely|20.11|
-|Timo Saukonoja|Projektisuunnitelma|15.11|
-|Aleksi Tommila| Jiran ja Confluencen täyttö|15.11| 
+|Janne Hakala|Pilvipalveluiden kilpailutus, tapaaminen pasin kanssa, julkaisusuunnitelma, projektisuunnitelma, drupalin testiasentelua|23.11|
+|Mikko Huuhka|Vaatimusmäärittely, pilvipalveluiden kilpailutus, tapaaminen pasin kanssa, julkaisusuunnitelma, projektisuunnitelma|23.11|
+|Timo Saukonoja|Projektisuunnitelma, Drupalin testiasentelua, vaatimusmäärittely, pilvipalveluiden kilpailutus, tapaaminen pasin kanssa, julkaisusuunnitelma|23.11|
+|Aleksi Tommila| Jiran ja Confluencen täyttö, projektisuunnitelma, vaatimusmäärittely, pilvipalveluiden kilpailutus, tapaaminen pasin kanssa, asiakkaan kontaktointi, julkaisusuunnitelma|23.11| 
 
 # Katselmoinnit
 
@@ -49,6 +49,21 @@ ei
 
 
 ## Vanhat
+
+### vko 46
+
+# Tiimin yleistilanne 
+
+Päivitetty ke 21.11.2016 klo 14.00
+
+## Edistymisiä
+Jiran canban boardia täytetty, dokumentteja lisätty confluenceen.  Riskienhallintasuunnitelma ja viestintäsuunnitelma tehty ja vaatimusmäärittelyä ja projektisuunnitelmaa saatu eteenpäin.
+
+## Ongelmia
+Ensimmäinen hajautettu etätyöyritys. Joko kaikki eivät tehneet töitä tai eivät loganneet tunteja toggleen sovitusti.
+
+## Esteitä
+ei
 
 ### vko 45
 
