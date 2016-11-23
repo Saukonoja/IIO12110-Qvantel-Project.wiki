@@ -11,7 +11,7 @@ Projekti kuuluu Jyväskylän Ammattikorkeakoulun IT-instituutin opintojakson IIO
 
 ## 1.2 Tavoitteet ja tehtävät
 
-Projektin tavoitteena on toteuttaa CMS pohjainen web-sivu, joka käyttää sisällön tuottamiseen sääntökonetta ja NoSQL-tietokantaan kerättävää dataa käyttäjän kiinnostuksenkohteista. Tavoitteena on myös testata sivua Robot Frameworkin avulla. Tavoitteena on myös testata tämänkaltaisen konseptin ymmärrettävyyttä insinööriopiskelijoilla.
+Projektin tavoitteena on toteuttaa CMS pohjainen web-sivu, joka käyttää sisällön tuottamiseen sääntökonetta ja NoSQL-tietokantaan kerättävää dataa käyttäjän kiinnostuksenkohteista. Tavoitteena on myös automatisoida sivun testaus Robot Frameworkin avulla. Tavoitteena on myös testata tämänkaltaisen konseptin ymmärrettävyyttä insinööriopiskelijoilla.
 
 
 ## 1.3 Rajaus ja liittymät
