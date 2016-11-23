@@ -107,6 +107,7 @@ Kaikki suunnitelmat tarkistetaan ja tarvittaessa päivitetään 9.1.2017 ja uude
 ## 4.8 Projektin keskeyttämiskriteerit
 
 Projekti keskeytetään mikäli 3/4 Ryhmän jäsenistä ovat kykenemättömiä jatkamaan projektin toteutusta.
+Prjoektin keskeyttämisestä tulee **AINA** keskustella johtoryhmän kanssa.
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
 
