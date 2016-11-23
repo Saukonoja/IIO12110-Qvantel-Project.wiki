@@ -26,8 +26,8 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 2.11.2016 | 2 h |  Vaatimusmäärittely |
 | 2.11.2016 | 1 h | Toinen tapaaminen toimeksiantajan kanssa ja esisopimusken allekirjoitus |
 | 16.11.2016 | 30min | Jiran tunnusten luonti |
-| 23.11.2016 | 1,5h | Vaatimusmäärittely |
-|kokonaistunnit|7,5 h|
+| 23.11.2016 | 6h | Vaatimusmäärittely, Julkaisusuunnitelma, Tapaaminen Pasin ja Narsun kanssa, Projektisuunnitelma |
+|kokonaistunnit|12 h|
 
 ## Timo
 
