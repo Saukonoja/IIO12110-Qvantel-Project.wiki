@@ -62,6 +62,8 @@ Sivuston toimintaa valvoo robotframework, joka on automatisoitu testaamaan sivus
 Heikki Paananen
 
 ## Aikataulu
+Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meillä ei ole vielä tietoa miten kullakin ryhmän jäsenellä ensivuoden puolella koulua.
+
 | Tapaaminen | Aika |
 |:----:|:----:|
 | Esitapaaminen | 5.10.2016 Klo 14 |
