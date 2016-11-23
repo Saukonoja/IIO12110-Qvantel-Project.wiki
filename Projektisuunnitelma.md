@@ -121,7 +121,7 @@ Projekti päättyy 17.3.2017 mennessä.
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
-Projektin päättyessä Ryhmä luovuttaa kaiken projektiin liittyvän materiaalin Toimeksiantajalle.
+Projektin päättyessä Ryhmä luovuttaa kaiken projektiin liittyvän materiaalin Toimeksiantajalle, Toimeksiantajan näin halutessa.
 
 ## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
 
