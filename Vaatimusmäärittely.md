@@ -64,9 +64,9 @@ Sovelluksen kuormitus on vähäistä. Vain silloin kuin sovellusta testataan rob
 * Ohjelman toimivuus varmistetaan robot framework testausautomaatiolla, ja testit menevät läpi
 
 ## Esimerkkejä toiminnoista
-* Käyttäjä katselee verkkokaupasta farkkuja. Tilakone huomaa millaisia housuja käyttäjä on katsellut, ja antaa käyttäjälle ilmoituksen samantyylisistä housuista jotka ovat alennuksessa.
-* Käyttäjä kirjautuu verkkokauppaan sisään, ja on maksanut palvelusta saadakseen premium-palvelua. Tilakone tunnistaa käyttäjän, ja antaa kaikista tuotteista 10% alennuksen.
-* Käyttäjä on kirjautunut palveluun, ja valinnut ammatikseen palomies. Tilakone tunnistaa käyttäjän ammatin, ja tarjoaa tämän tuotekategorian tuotteita.
+* Käyttäjä katselee verkkokaupasta farkkuja. Sääntökone huomaa millaisia housuja käyttäjä on katsellut, ja antaa käyttäjälle ilmoituksen samantyylisistä housuista jotka ovat alennuksessa.
+* Käyttäjä kirjautuu verkkokauppaan sisään, ja on maksanut palvelusta saadakseen premium-palvelua. Sääntökone tunnistaa käyttäjän, ja antaa kaikista tuotteista 10% alennuksen.
+* Käyttäjä on kirjautunut palveluun, ja valinnut ammatikseen palomies. Sääntökone tunnistaa käyttäjän ammatin, ja tarjoaa tämän tuotekategorian tuotteita.
 
 
 ## Aikataulu
@@ -84,8 +84,9 @@ Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meill
 | Tiimi tapaaminen | 7.12.2016 Klo 10.00 |
 | Tiimi tapaaminen | 14.12.2016 Klo 10.00 |
 | Dokumentaatio ja suunnitelma valmis | 21.12.2016 |
-| Toteutuksen aloitus Sprint 1 | 9-11.1.2017 |
-| Sprint 2| 16.1.2017 -18.1.2017|
+| Sprint 0 - Toteutuksen alustus, virtuaalikoneet, ohjelmistot yms.. | 2.1.2017 - 8.1.2017 |
+| Sprint 1 - Toteutuksen aloitus| 9-11.1.2017 |
+| Sprint 2 - | 16.1.2017 -18.1.2017|
 | Sprint 3| 23.1.2017 - 25.1.2017|
 | Sprint 4| 30.1.2017 - 1.2.2017 |
 | Sprint 5| 8.2.2017 - 10.2.2017|
