@@ -21,7 +21,9 @@ Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitu
 ## Teknologiat
 * Drupal Content management system
 * Apache Cassandra database
-* Cloud service ?
+* Ubuntu 16.04 Palvelimia 3 kappaletta
+* Jenkins
+* Robot Framework
 
 ## Toiminnalliset vaatimukset
 * Toimiva Cassandra-tietokanta, sisältöä pystytään lisäämään tietokantaan.
