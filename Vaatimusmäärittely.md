@@ -62,7 +62,7 @@ Sivuston toimintaa valvoo robotframework, joka on automatisoitu testaamaan sivus
 Heikki Paananen
 
 ## Aikataulu
-Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meillä ei ole vielä tietoa miten kullakin ryhmän jäsenellä ensivuoden puolella koulua.
+Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meillä ei ole vielä tietoa miten kullakin ryhmän jäsenellä ensivuoden puolella on koulua.
 
 | Tapaaminen | Aika |
 |:----:|:----:|
@@ -75,7 +75,7 @@ Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meill
 | Tiimi tapaaminen | 30.11.2016  Klo 10.00 |
 | Tiimi tapaaminen | 7.12.2016 Klo 10.00 |
 | Tiimi tapaaminen | 14.12.2016 Klo 10.00 |
-| Dokumentaatio ja suunnitelma valmis| 21.12.2016 |
+| Dokumentaatio ja suunnitelma valmis | 21.12.2016 |
 | Toteutuksen aloitus | 9.1.2017 |
 | Projekti valmis| 1.3.2017 |
 
