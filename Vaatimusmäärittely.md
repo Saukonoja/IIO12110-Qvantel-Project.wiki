@@ -55,9 +55,6 @@ Sivuston toimintaa valvoo robotframework, joka on automatisoitu testaamaan sivus
 * Palvelimien suorituskyky on vakaa
 * Ohjelman toimivuus varmistetaan robot framework testausautomaatiolla, ja testit menevät läpi
 
-## Lyhyt tuotekuvaus
-* [Esivaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Esivaatimusm%C3%A4%C3%A4rittely)
-* [User stories](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/user-stories)
 
 ## Tilaaja
 **Qvantel Business Solutions Oy**
