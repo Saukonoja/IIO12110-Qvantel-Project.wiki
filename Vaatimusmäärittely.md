@@ -84,14 +84,14 @@ Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meill
 | Tiimi tapaaminen | 7.12.2016 Klo 10.00 |
 | Tiimi tapaaminen | 14.12.2016 Klo 10.00 |
 | Dokumentaatio ja suunnitelma valmis | 21.12.2016 |
-| Sprint 0 - Toteutuksen alustus, virtuaalikoneet, ohjelmistot yms.. | 2.1.2017 - 8.1.2017 |
-| Sprint 1 - Verkkokauppa pystyyn, cassandra ja dummy data, Robot framework | 9-11.1.2017 |
-| Sprint 2 - Cassandra datankäsittely | 16.1.2017 -18.1.2017|
-| Sprint 3 - RuleEngine early version | 23.1.2017 - 25.1.2017|
-| Sprint 4 - Datan generoituminen verkkosivulle tietokannasta| 30.1.2017 - 1.2.2017 |
-| Sprint 5 - Robot Framework ajastetut testaukset | 8.2.2017 - 10.2.2017|
-| Sprint 6 - | 17.2.2017 - 19.2.2017|
-| Sprint 7 - Lopullinen viimeistely | 26.2.2017 - 28.2.2017|
+| Sprint 0 -  | 2.1.2017 - 8.1.2017 |
+| Sprint 1 -  | 9-11.1.2017 |
+| Sprint 2 -  | 16.1.2017 -18.1.2017|
+| Sprint 3 -  | 23.1.2017 - 25.1.2017|
+| Sprint 4 -  | 30.1.2017 - 1.2.2017 |
+| Sprint 5 -  | 8.2.2017 - 10.2.2017|
+| Sprint 6 -  | 17.2.2017 - 19.2.2017|
+| Sprint 7 -  | 26.2.2017 - 28.2.2017|
 | Projekti valmis| 1.3.2017 |
 
 # Sidosryhmät ja asiakkaat
