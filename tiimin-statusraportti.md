@@ -33,17 +33,15 @@ ei
 
 | Osa-alue | Tarkennus | Hyväksytty pvm | Hyväksynyt | Vastuu henkilö |
 |----|----|----|----|----|
-| Salassapitosopimus | Ei | | | |
-| Esiprojektisopimus| | | | |
-| Projektisopimus| | | | |
-| Esiprojektisuunnitelma | | | | |
-| Projektisuunnitelma | | | | |
-| [Esivaatimusmäärittely] (Esivaatimusmäärittely) | | | | |
-| [Vaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Vaatimusm%C3%A4%C3%A4rittely) | | | | |
-| [Viestintäsuunnitelma] (Viestintäsuunnitelma) | | | | |
-| [Riskienhallintasuunnitelma] (Riskienhallintasuunnitelma) | | | | |
+| Salassapitosopimus | Ei tarvita | | | |
+| Esiprojektisopimus| Ei julkinen | | | |
+| Projektisopimus|Ei julkinen | | | |
+| Projektisuunnitelma |työn alla | | | |
+| [Esivaatimusmäärittely] (Esivaatimusmäärittely) | valmis| | | |
+| [Vaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Vaatimusm%C3%A4%C3%A4rittely) |työn alla | | | |
+| [Viestintäsuunnitelma] (Viestintäsuunnitelma) |valmis | | | |
+| [Riskienhallintasuunnitelma] (Riskienhallintasuunnitelma) |valmis | | | |
 | Testaussuunnitelma | | | | |
-| Julkaisusuunnitelma | | | | |
 | Lähdekoodi | | | | |
 | Tekninen dokumentaatio | | | | |
 | Käyttöohje | | | | |
