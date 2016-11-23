@@ -90,6 +90,6 @@ Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meill
 # Sidosryhmät ja asiakkaat
 Tuote ei varsinaisesti mene asiakaskäyttöön, vaan se toimii oppimateriaalina.
 ## Sidosryhmät
-* Qvantel Business Solutions Oy
-* Jyvaskylan Ammattikorkeakoulu
+* Qvantel Business Solutions Oyn edustaja Heikki Paananen ja Sami Dadu
+* Jyväskylän Ammattikorkeakoulun edustajat Marko Rintamäki ja Pasi Manninen
 
