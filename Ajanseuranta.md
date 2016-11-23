@@ -21,6 +21,8 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 12.10.2016 | 1,5 h | Esisopimus, alustava vaatimusmäärittely, user stooreja, tilojen katsastus |
 | 2.11.2016 | 2 h |  Vaatimusmäärittely |
 | 2.11.2016 | 1 h | Toinen tapaaminen toimeksiantajan kanssa ja esisopimusken allekirjoitus |
+| 16.11.2016 | 30min | Jiran tunnusten luonti |
+| 23.11.2016 | 1,5h | Vaatimusmäärittely |
 
 ## Timo
 
