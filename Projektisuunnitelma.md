@@ -16,6 +16,7 @@ Projektin tavoitteena on toteuttaa CMS pohjainen web-sivu, joka käyttää sisä
 
 ## 1.3 Rajaus ja liittymät
 
+CMS palveluksi rajataan Drupal, NoSQL kannaksi Cassandra. Palvelu on oltava julkaistavissa pilveen.
 
 ## 1.4 Oikeudet
 
@@ -93,23 +94,38 @@ Projektiin kuuluvat täydentävät suunitelmat:
 
 ##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
 
+Kaikki suunnitelmat tarkistetaan ja tarvittaessa päivitetään 9.1.2017 ja uudestaan 1.2.2017
 
 ## 4.8 Projektin keskeyttämiskriteerit
 
+Projekti keskeytetään mikäli 3/4 Ryhmän jäsenistä ovat kykenemättömiä jatkamaan projektin toteutusta.
 
 # 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
 
+[Viestintäsuunnitelma](Viestintäsuunnitelma)
+
+Toimeksiantaja seuraa projektin etenemistä erikseen sovittavien tapaamisten avulla.
+
 # 6. Projektin päättyminen
+
+Projekti päättyy 17.3.2017 mennessä. 
 
 ## 6.1 Lopputuotteen luovutus, käyttöönotto
 
+Projektin päättyessä Ryhmä luovuttaa kaiken projektiin liittyvän materiaalin Toimeksiantajalle.
+
 ## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
 
+Projektin aineisto taltioidaan Githubiin ja mahdollisuuksien mukaan Atlassianin Confluence palveluun. Aineistoa ei erikseen arkistoida ja se säilyy niin kauan kun Github on olemassa.
 
 ## 6.3 Projektin virallinen päättäminen
 
+Projekti päättyy virallisesti 17.3.2016.
 
 ## 6.4 Lopetustilaisuus
 
+Lopetustilaisuudesta sovitaan erikseen.
 
 ## 6.5 Projektin loppuraportti
+
+Ryhmä tuottaa projektista loppuraportin maaliskuun 2017 loppuun mennessä.
