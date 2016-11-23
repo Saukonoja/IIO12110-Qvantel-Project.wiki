@@ -11,6 +11,11 @@ julkinen
 * Timo Saukonoja
 * Janne Hakala
 
+## Tilaaja
+**Qvantel Business Solutions Oy**
+
+Heikki Paananen
+
 # Johdatus
 
 ## Esittely
@@ -63,10 +68,6 @@ Sovelluksen kuormitus on vähäistä. Vain silloin kuin sovellusta testataan rob
 * Käyttäjä kirjautuu verkkokauppaan sisään, ja on maksanut palvelusta saadakseen premium-palvelua. Tilakone tunnistaa käyttäjän, ja antaa kaikista tuotteista 10% alennuksen.
 * Käyttäjä on kirjautunut palveluun, ja valinnut ammatikseen palomies. Tilakone tunnistaa käyttäjän ammatin, ja tarjoaa tämän tuotekategorian tuotteita.
 
-## Tilaaja
-**Qvantel Business Solutions Oy**
-
-Heikki Paananen
 
 ## Aikataulu
 Ensi vuoden mahdollista tapaamisaikataulua on mahdoton sanoa vielä, koska meillä ei ole vielä tietoa miten kullakin ryhmän jäsenellä ensivuoden puolella on koulua.
