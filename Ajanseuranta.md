@@ -39,7 +39,8 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 9.11.2016 | 0,5 h | Status wikin päivittely |
 | 16.11.2016 | 2 h | Projektisuunnitelma |
 | 23.11.2016 | 1 h | Drupal kokeilu |
-| 16.11.2016 | 1 h | Pilvipalveluiden vertailu |
+| 23.11.2016 | 1 h | Pilvipalveluiden vertailu |
+
 
 
 ## Aleksi
