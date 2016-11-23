@@ -50,7 +50,7 @@ ei
 
 ## Vanhat
 
-### vko 46
+### vko 45
 
 |Tekijä|In progress|Pvm|
 |---|---|---|
@@ -69,7 +69,7 @@ Rajhoitus JIRA/Confluencelle näillä näkymin omasta taskusta.
 ## Esteitä
 ei
 
-### vko 45
+### vko 44
 ### Edistymisiä
 Esiprojektisopimus allekirjoitettu, projektisopimus, projektisuunnitelma, vaatimusmäärittely ja riskienhallintasuunnitelma aloitettu.
 
@@ -81,7 +81,7 @@ Rajhoitus JIRA/Confluencelle näillä näkymin omasta taskusta.
 ### Esteitä
  ei
 
-### vko 44
+### vko 43
 ### Edistymisiä
 Heikin kanssa sovittu ensimmäinen tapaaminen ke 2.11. Koskien kehitysympäristön määrittelyä sekä esivaatimusmäärittelyä. 
 Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarkemmin keskiviikon tapaamisessa.
@@ -93,7 +93,7 @@ Esisopimus on allekirjoutusta vaille valmis. Projektisopimuksesta sovitaan tarke
  ei
 
 
-### Vko 43
+### Vko 42
 
 #### Edistymisiä
 Heikkiin otettu yhteyttä tapaamista koskien.
@@ -102,7 +102,7 @@ Heikkiin otettu yhteyttä tapaamista koskien.
  ei
 #### Esteitä
  ei
-### Vko 42
+### Vko 41
 
 #### Edistymisiä
 Projektiryhmä kokoontui ensimmäistä kertaa tekemään töitä yhdessä 12.10
