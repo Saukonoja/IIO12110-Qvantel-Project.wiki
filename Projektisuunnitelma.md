@@ -120,7 +120,7 @@ Projektin aineisto taltioidaan Githubiin ja mahdollisuuksien mukaan Atlassianin 
 
 ## 6.3 Projektin virallinen päättäminen
 
-Projekti päättyy virallisesti 17.3.2016.
+Projekti päättyy virallisesti maaliskuun 2017 loppuun mennessä.
 
 ## 6.4 Lopetustilaisuus
 
