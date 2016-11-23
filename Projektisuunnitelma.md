@@ -51,13 +51,16 @@ Päätöksenteko suoritetaan demokraattisesti äänestämällä. Äänten olless
 ## 3.1 Osittaminen ja vaiheistus
 Projekti ositetaan kolmeksi isommaksi etapiksi(milestone) joihin jokaiseen kuluu x määrä sprinttejä.
 
- - Etappi 0
+ - **Etappi 0**
+
 Tarvittavat dokumentit valmiina. Drupal ja sillä tehty verkkokauppa pystyssä. Cassandra pystyssä ja sille on suunniteltu tarvittavat taulut. Robot framework pystyssä ja muutamia tarvittavia testejä valmiina.
 
-- Etappi 1
+- **Etappi 1**
+
 Drupal sivusto pystyy tuottamaan dataa Cassandra kantaan. Drupal sivusto generoi mainoksia kannasta tulevan datan perusteella. Robot Framework testaa mainosten näkyvyyttä yms. muuta tarpeellista.
 
-- Etappi 2
+- **Etappi 2**
+
 Drupal sivusto tuottaa käyttäjäkohtaista dataa Cassandra kantaan. Sivustolle tuotetaan käyttäjäkohtaisia mainoksia sääntökoneen avulla. Sivusto testataan täysin Robot Frameworkilla.
 
 # 4. Laadunvarmistus
