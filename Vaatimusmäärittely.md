@@ -56,7 +56,7 @@ Heikki Paananen
 | Tiimi tapaaminen | 7.12.2016 Klo 10.00 |
 | Tiimi tapaaminen | 14.12.2016 Klo 10.00 |
 # Sidosryhmät ja asiakkaat
-
+Tuote ei varsinaisesti mene asiakaskäyttöön, vaan se toimii oppimateriaalina.
 ## Sidosryhmät
 * Qvantel Business Solutions Oy
 * Jyvaskylan Ammattikorkeakoulu
