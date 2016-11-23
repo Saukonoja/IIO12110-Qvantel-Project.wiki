@@ -49,26 +49,39 @@ Päätöksenteko suoritetaan demokraattisesti äänestämällä. Äänten olless
 
 ## 3.1 Osittaminen ja vaiheistus
 Projekti ositetaan kolmeksi isommaksi etapiksi(milestone) joihin jokaiseen kuluu x määrä sprinttejä.
-Etappi 0
+
+ - Etappi 0
 Tarvittavat dokumentit valmiina. Drupal ja sillä tehty verkkokauppa pystyssä. Cassandra pystyssä ja sille on suunniteltu tarvittavat taulut. Robot framework pystyssä ja muutamia tarvittavia testejä valmiina.
+
+- Etappi 1
+Drupal sivusto pystyy tuottamaan dataa Cassandra kantaan. Drupal sivusto generoi mainoksia kannasta tulevan datan perusteella. Robot Framework testaa mainosten näkyvyyttä yms. muuta tarpeellista.
+
+- Etappi 2
+Drupal sivusto tuottaa käyttäjäkohtaista dataa Cassandra kantaan. Sivustolle tuotetaan käyttäjäkohtaisia mainoksia sääntökoneen avulla. Sivusto testataan täysin Robot Frameworkilla.
 
 # 4. Laadunvarmistus
 
+Toimeksiantajan edustaja seuraa Ryhmän edistymistä erikseen sovittavien tapaamisten avulla. Tapaamisten aikana ohjataan, neuvotaan ja annetaan palautetta tarpeen mukaan.
 
 ## 4.1 Väli- ja lopputulosten hyväksymismenettely
 
+Toimeksiantaja hyväksyy väli- ja lopputulokset erikseen sovittavien tapaamisten aikana.
+
 ## 4.2 Muutosten hallinta
 
+Projektin tavoitteisiin tai toteutukseen liittyvistä muutoksista sovitaan erikseen sovittavien tapaamisten aikana.
 
 ## 4.3 Dokumentointi
 
+Ryhmä vastaa teknisestä dokumentoinnista oman vastuualueensa osalta. 
 
 ## 4.4 Riskien hallinta
 
-
+[Riskienhallintasuunnitelma](Riskienhallintasuunnitelma)
 
 ## 4.5 Katselmointikäytäntö
 
+Johtoryhmä katselmoi haluamansa dokumentit ja tulokset erikseen sovittavien tapaamisten aikana.
 
 ## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
 
