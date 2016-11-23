@@ -42,8 +42,7 @@ Jotta voidaan varmistaa tietokannan toimivuus kaiken aikaa, pitää meillä olla
 Sivuston toimintaa valvoo robotframework, joka on automatisoitu testaamaan sivusto 2 kertaa päivässä. Sivuston ollessa alhaalla, tai virheen sattuessa, lähettää ohjelma meille sähköpostia. Tällöin voidaan reagoida mahdollisiin virhetilanteisiin mahdollisimman nopeasti.
 
 ## Kuormitus ja Operointi
-Sovellusta ei varsinaisesti kuormiteta ollenkaan, paitsi sitä tehdessä ja testatessa.
-
+Sovelluksen kuormitus on vähäistä. Vain silloin kuin sovellusta testataan robot frameworkilla tai kun sovellusta kehitetään ja kokeillaan uusia ominaisuuksia.
 
 
 ## Toiminnaliset vaatimukset
