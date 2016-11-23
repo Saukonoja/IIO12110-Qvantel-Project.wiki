@@ -15,6 +15,7 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 16.11.2016 | 2,5 h | Riskienhallintasuunnitelma, viestintäsuunnitelma, projektisuunnitelma |
 | 23.11.2016 | 1,5 h | Pilvipalveluiden vertailu, viestintäsuunnitelma ja riskienhallintasuunnitelman siirtäminen Confluenceen |
 | 23.11.2016 |  h | Projektisuunnitelma |
+|kokonaistunnit|12 h|
 
 ## Mikko
 
@@ -26,6 +27,7 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 2.11.2016 | 1 h | Toinen tapaaminen toimeksiantajan kanssa ja esisopimusken allekirjoitus |
 | 16.11.2016 | 30min | Jiran tunnusten luonti |
 | 23.11.2016 | 1,5h | Vaatimusmäärittely |
+|kokonaistunnit|7,5 h|
 
 ## Timo
 
@@ -40,6 +42,7 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 16.11.2016 | 2 h | Projektisuunnitelma |
 | 23.11.2016 | 1 h | Drupal kokeilu |
 | 23.11.2016 | 1 h | Pilvipalveluiden vertailu |
+|kokonaistunnit|13 h|
 
 
 
@@ -51,5 +54,6 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 12.10.2016 | 1,5 h | Esisopimus, alustava vaatimusmäärittely, user stooreja, tilojen katsastus |
 | 2.11.2016 | 2 h | Use caset |
 | 2.11.2016 | 1 h | Toinen tapaaminen toimeksiantajan kanssa ja esisopimusken allekirjoitus |
-|9.11.2016| 3.5h|	Jiran ja Confluencen käyttöönotto, sopimuksen hyväksytys Narsulla, projektin esittely pasille, use casejen valmistelu, atlassianin education planien tutkiminen|
+|9.11.2016| 3.5h|Jiran ja Confluencen käyttöönotto, sopimuksen hyväksytys Narsulla, projektin esittely pasille, use casejen valmistelu, atlassianin education planien tutkiminen|
 |16.11.2016|1 h| GitHubista oleellisten dokumenttien kopiointi myös Confluenceen, Ajanseurannan fiksailu, lisäys confluenceen, tietojen päivitys wikiin |
+|kokonaistunnit|10 h|
