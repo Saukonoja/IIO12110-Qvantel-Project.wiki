@@ -47,3 +47,15 @@ Testaus automatisoidaan ajastukselle
 ## Sprint 7
 
 Tehdään siitä timanttia
+
+
+## Backlog
+Sääntökone generoi alennuksia
+Sääntökone generoi mainoksia
+Sääntökone generoi lähes kaiken sisällön
+Sisällön kieli vaihtuu clientin sijainnin mukaan
+Sisältö generoidaan clientin IP:n mukaan
+Sivu generoi kantaan dataa tietyllä sivulla vietetystä ajasta, klikkailuista, hakutottumuksista, tietyn hintaisista, 
+
+
+
