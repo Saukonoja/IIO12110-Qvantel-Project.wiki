@@ -14,7 +14,7 @@ julkinen
 # Johdatus
 
 ## Esittely
-Asiakkaamme Qvantel Business Solutions Oy antoi meille tehtäväksi rakentaa verkkopohjainen sovellus, joka pystyy tutkimaan verkkosivulla vierailevan käyttäjän käyttäytymistä verkkosivulla. Sovellus pystyy analysoimalla käyttäjän syötteitä luomaan erilaisia tapahtumia. Tämä voi tarkoittaa esimerkiksi alennusten antamista tuotteesta jota käyttäjä on katsellut jo jonkin aikaa. Sovellukselle pitää myös olla tehty testausautomaatio, joka varmistaa että sovellus toimii oikein kaiken aikaa. Ryhmämme ajatus projektista oli että helpoin tapa lähestyä kyseistä tilakonetta ja sen toimintaa olisi tehdä verkkokauppa.
+Asiakkaamme Qvantel Business Solutions Oy antoi meille tehtäväksi rakentaa verkkopohjainen sovellus, joka pystyy tutkimaan verkkosivulla vierailevan käyttäjän käyttäytymistä verkkosivulla. Sovellus pystyy analysoimalla käyttäjän syötteitä luomaan erilaisia tapahtumia. Tämä voi tarkoittaa esimerkiksi alennusten antamista tuotteesta jota käyttäjä on katsellut jo jonkin aikaa. Sovellukselle pitää myös olla tehty testausautomaatio, joka varmistaa että sovellus toimii oikein kaiken aikaa. Ryhmämme ajatus projektista oli että helpoin tapa lähestyä kyseistä sääntökonetta ja sen toimintaa olisi tehdä verkkokauppa.
 
 Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitus aloittaa sovelluksen koodaaminen olisi kevätlukukauden alkaessa. Siihen asti projekti sisältää lähinnä dokumentaatioiden tekoa, sekä eri teknologioihin perehtymistä. Projektin pitäisi olla valmiina maaliskuun alussa. 
 
@@ -33,7 +33,7 @@ Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitu
 * Sovellus rakennetaan asiakkaan hyväksymälle pilvialustalle
 * Käyttöjärjestelmänä kaikissa palvelimissa toimii Ubuntu 16.04
 * Cassandra tietokantojen minimi muistivaatimuksena 4Gb
-* 2 eri Cassandra kantaa kahdella eri palvelimella palvelunlaadun takaamiseksi
+* 2 eri Cassandra tietokantaa kahdella eri palvelimella palvelunlaadun takaamiseksi
 * Erillinen palvelin jossa pyörivät Drupal CMS , Robot Framework sekä Jenkins, 2/4Gb RAMIA
 
 ## Saavutettavuus, Ylläpidettävyys ja Turvallisuus
@@ -48,12 +48,12 @@ Sovelluksen kuormitus on vähäistä. Vain silloin kuin sovellusta testataan rob
 ## Toiminnaliset vaatimukset
 * Sivusto on saavutettavissa
 * Sisäänkirjautuminen toimii
-* Käyttäjä huomaa tilakoneen luomat tapahtumat
+* Käyttäjä huomaa sääntökoneen luomat tapahtumat
 * käyttäjä pystyy käyttämään verkkokauppaa sujuvasti
 
 
 ## Ei toiminnalliset vaatimukset
-* Sivuston tulee sisältää toimiva tilakone, joka laukaisee tapahtumia viitaten tietokannasta saatuihin käyttäjän tietoihin.
+* Sivuston tulee sisältää toimiva sääntökone, joka laukaisee tapahtumia viitaten tietokannasta saatuihin käyttäjän tietoihin.
 * Tietokannat pysyvät jatkuvasti päällä
 * Palvelimien suorituskyky on vakaa
 * Ohjelman toimivuus varmistetaan robot framework testausautomaatiolla, ja testit menevät läpi
