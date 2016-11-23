@@ -30,7 +30,8 @@ Projekti alkoi 5.10 jolloin ensimmäisen kerran tapasimme asiakkaan, ja tarkoitu
 * Robot Framework
 
 ## Laitevaatimukset
-* Sovellus rakennetaan pilvialustalle
+* Sovellus rakennetaan halvimmalle mahdolliselle pilvialustalle
+* Käyttöjärjestelmänä kaikissa palvelimissa toimii Ubuntu 16.04
 * Cassandra tietokantojen minimi muistivaatimuksena 4Gb
 * 2 eri Cassandra kantaa kahdella eri palvelimella palvelunlaadun takaamiseksi
 * Erillinen palvelin jossa pyörivät Drupal CMS , Robot Framework sekä Jenkins, 2/4Gb RAMIA
