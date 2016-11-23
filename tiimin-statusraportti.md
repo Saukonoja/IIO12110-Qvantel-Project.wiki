@@ -40,6 +40,8 @@ ei
 | Projektisuunnitelma | | | | |
 | [Esivaatimusmäärittely] (Esivaatimusmäärittely) | | | | |
 | [Vaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Vaatimusm%C3%A4%C3%A4rittely) | | | | |
+| [Viestintäsuunnitelma] (Viestintäsuunnitelma) | | | | |
+| [Riskienhallintasuunnitelma] (Riskienhallintasuunnitelma) | | | | |
 | Testaussuunnitelma | | | | |
 | Julkaisusuunnitelma | | | | |
 | Lähdekoodi | | | | |
