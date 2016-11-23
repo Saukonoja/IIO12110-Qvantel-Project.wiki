@@ -16,7 +16,7 @@ Projektin tavoitteena on toteuttaa CMS pohjainen web-sivu, joka käyttää sisä
 
 ## 1.3 Rajaus ja liittymät
 
-CMS palveluksi rajataan Drupal, NoSQL kannaksi Cassandra. Palvelu on oltava julkaistavissa pilveen.
+CMS palveluksi rajataan Drupal, NoSQL kannaksi Cassandra. Testausyökaluksi rajataan Robot framework. Mahdollisesti käytetään myös Jenkins palvelua. Palvelu on oltava julkaistavissa pilveen.
 
 ## 1.4 Oikeudet
 
