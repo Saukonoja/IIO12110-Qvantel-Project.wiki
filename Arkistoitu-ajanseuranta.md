@@ -38,14 +38,14 @@ Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyt
 | 12.10.2016 | 1,5 h | Esisopimus, alustava vaatimusmäärittely, user stooreja, tilojen katsastus |
 | 2.11.2016 | 2 h | Projektisopimus |
 | 2.11.2016 | 1 h | Toinen tapaaminen toimeksiantajan kanssa ja esisopimusken allekirjoitus |
-| 9.11.2016 | 3 h | Projektisuunnitelma |
+| 9.11.2016 | 2,5 h | Projektisuunnitelma |
 | 9.11.2016 | 0,5 h | Status wikin päivittely |
 | 16.11.2016 | 2 h | Projektisuunnitelma |
 | 23.11.2016 | 1 h | Drupal kokeilu |
 | 23.11.2016 | 1 h | Pilvipalveluiden vertailu |
 | 23.11.2016 | 2 h | Julkaisusuunnitelma |
 | 23.11.2016 | 2 h | Projektisuunnitelma |
-|kokonaistunnit|17 h|
+|kokonaistunnit|16,5 h|
 
 
 
