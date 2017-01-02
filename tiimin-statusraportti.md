@@ -1,12 +1,24 @@
 # Tiimin yleistilanne 
 
-Päivitetty ke 23.11.2016 klo 16.07
+### vko 48-51
+
+Päivitetty ma 2.1.2017 klo 14:43
 
 ## Edistymisiä
-Projektisuunnitelma, vaatimusmäärittely ja alustava julkaisusuunnitelma saatu valmiiksi. Kilpailutettu pilvipalveluiden tarjoajia ja lontaktoitu asiakasta liittyen rahoitukseen ja seuraavan tapaamisen ajankohtaan. Tavattu Pasi ja Narsu ja saatu palautetta. Jiraa ja Confluencea viety eteenpäin. Tehty alustavia tutkimuksia Drupalin asentamisesta. 
+
+Saatiin rahoitusratkaistuksi, eli tiimi voi ostaa aws:ltä tarvitsemansa resurssit. Atlassianin palveluista rahoitettiin Jira ja Jiraan lisäksi testauslisäosa TestFlo. 
+
+AWS:ltä vuokratut koneet ovat pystyssä ja asennettu Ubuntuina. Koneille on asennettu Cassandra, Drupal ja Robot Framework.
+
+Drupalille paikannettu alustavasti sopiva valmis sääntökone.
+
+Jiraa on alettu ottamaan käyttöön. Qvantelin kontaktia tavattu Jiran käytön pohjalta koulutuksenomaisesti.    
 
 ## Ongelmia
-Atlassian palveluiden maksutapa luottokortilla, ei toimi verified by visa. 
+
+Robot frameworkin asennuksessa vikaa, testiajot eivät toimi. 
+
+Cassandran tuki Drupalille vanhentunutta. Vaatii mahdollisesti omatekoisen rajapinnan. 
 
 ## Esteitä
 ei
@@ -14,10 +26,10 @@ ei
 
 |Tekijä|In progress|Pvm|
 |---|---|---|
-|Janne Hakala|Pilvipalveluiden kilpailutus, tapaaminen pasin kanssa, julkaisusuunnitelma, projektisuunnitelma, drupalin testiasentelua|23.11|
-|Mikko Huuhka|Vaatimusmäärittely, pilvipalveluiden kilpailutus, tapaaminen pasin kanssa, julkaisusuunnitelma, projektisuunnitelma|23.11|
-|Timo Saukonoja|Projektisuunnitelma, Drupalin testiasentelua, vaatimusmäärittely, pilvipalveluiden kilpailutus, tapaaminen pasin kanssa, julkaisusuunnitelma|23.11|
-|Aleksi Tommila| Jiran ja Confluencen täyttö, projektisuunnitelma, vaatimusmäärittely, pilvipalveluiden kilpailutus, tapaaminen pasin kanssa, asiakkaan kontaktointi, julkaisusuunnitelma|23.11| 
+|Janne Hakala|Cassandra rajapinta Drupaliin|2.1.2017|
+|Mikko Huuhka|Robot Frameworkin Korjaus|2.1.2017|
+|Timo Saukonoja|Cassandra rajapinta Drupaliin|2.1.2017|
+|Aleksi Tommila|Jiran täydentäminen TestFlota käyttäen, projektirungon ja sprinttien luonti|2.1.2017| 
 
 # Katselmoinnit
 
@@ -36,23 +48,36 @@ ei
 | Salassapitosopimus | Ei tarvita | | | |
 | Esiprojektisopimus| Ei julkinen | | | |
 | Projektisopimus|Ei julkinen | | | |
-| Projektisuunnitelma |työn alla | | | |
+| Projektisuunnitelma |valmis/elävä | | | |
 | [Esivaatimusmäärittely] (Esivaatimusmäärittely) | valmis| | | |
-| [Vaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Vaatimusm%C3%A4%C3%A4rittely) |työn alla | | | |
+| [Vaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Vaatimusm%C3%A4%C3%A4rittely) |valmis/elävä| | | |
 | [Viestintäsuunnitelma] (Viestintäsuunnitelma) |valmis | | | |
 | [Riskienhallintasuunnitelma] (Riskienhallintasuunnitelma) |valmis | | | |
-| Testaussuunnitelma | | | | |
-| Lähdekoodi | | | | |
-| Tekninen dokumentaatio | | | | |
-| Käyttöohje | | | | |
-| Oppimispäiväkirja | | | | |
+| Testaussuunnitelma |ei aloitettu| | | |
+| Lähdekoodi |ei tuotettu| | | |
+| Tekninen dokumentaatio |ei aloitettu| | | |
+| Käyttöohje |ei aloitettu| | | |
+| Oppimispäiväkirja |työn alla| | | |
 
 
 ## Vanhat
 
+### vko 47
+
+Päivitetty ke 23.11.2016 klo 16.07
+
+## Edistymisiä
+Projektisuunnitelma, vaatimusmäärittely ja alustava julkaisusuunnitelma saatu valmiiksi. Kilpailutettu pilvipalveluiden tarjoajia ja lontaktoitu asiakasta liittyen rahoitukseen ja seuraavan tapaamisen ajankohtaan. Tavattu Pasi ja Narsu ja saatu palautetta. Jiraa ja Confluencea viety eteenpäin. Tehty alustavia tutkimuksia Drupalin asentamisesta. 
+
+## Ongelmia
+Atlassian palveluiden maksutapa luottokortilla, ei toimi verified by visa. 
+
+## Esteitä
+ei
+
 ### vko 46
 
-Päivitetty ke 21.11.2016 klo 14.00
+Päivitetty ma 21.11.2016 klo 14.00
 
 ## Edistymisiä
 Jiran canban boardia täytetty, dokumentteja lisätty confluenceen.  Riskienhallintasuunnitelma ja viestintäsuunnitelma tehty ja vaatimusmäärittelyä ja projektisuunnitelmaa saatu eteenpäin.
