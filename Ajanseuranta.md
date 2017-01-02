@@ -1,3 +1,3 @@
 Ajanseuranta tehdään Toggl.com palvelua käyttäen. Sivulle liitetään viikottainen raportti suoraan togglesta.
 
-Vko 47: 
+Viikko 1: Lomilla!
