@@ -53,7 +53,7 @@ ei
 | [Vaatimusmäärittely](https://github.com/Saukonoja/IIO12110-Qvantel-Project/wiki/Vaatimusm%C3%A4%C3%A4rittely) |valmis/elävä| | | |
 | [Viestintäsuunnitelma] (Viestintäsuunnitelma) |valmis | | | |
 | [Riskienhallintasuunnitelma] (Riskienhallintasuunnitelma) |valmis | | | |
-| Testaussuunnitelma |ei aloitettu| | | |
+| Testaussuunnitelma | aloitettu| | | |
 | Lähdekoodi |ei tuotettu| | | |
 | Tekninen dokumentaatio |ei aloitettu| | | |
 | Käyttöohje |ei aloitettu| | | |
