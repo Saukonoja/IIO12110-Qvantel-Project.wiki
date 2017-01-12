@@ -15,14 +15,25 @@
 esim:
 
 kieli: venäjä + lokaatio: siperia
+
 näytettävät tuotteet:
+
 -adidas pöksyt
+
 -adidas verkkatakki
+
 -kultakorut
+
 -karvalakki
+
 kieli: venäjä + lokaatio: krimin niemimaa
+
 näytettävät tuotteet:
+
 -karvalakki
+
 -kuulosuojaimet
+
 -luotiliivit
+
 -ak47
