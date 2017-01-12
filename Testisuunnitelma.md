@@ -4,6 +4,7 @@
 Testauksen tavoitteena on saada varmistettua tuotteemme toimivuus
 
 ## Testausstrategia
+Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen toimivuus. Testaukset on automatisoitu hyödyntäen jenkinsiä ja robot frameworkia. Regressiotestaus hoidetaan sprinttien yhteydessä, aina kunkin ominaisuuden tullessa valmiiksi.
 
 ### Automaatiotestaus
 
