@@ -18,7 +18,8 @@ Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen t
 
 ### Test cases
 
-**High priority customer**
+**_High priority customer_**
+
 Tuotteessa pitäisi olla ominaisuus, jonka perusteella voidaan määrittää käyttäjästä high priority customer sivuston klikkauksien määrästä. Testataan ominaisuus niin, että robot framework selaa sivustoa niin kauan kunnes high priority customerin content tulee esiin. Pass jos content tulee esiin, fail jos ei.
 
 ### Automaatiotestaus
