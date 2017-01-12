@@ -16,6 +16,11 @@ Testauksen tavoitteena on saada varmistettua tuotteemme toimivuus
 ## Testausstrategia
 Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen toimivuus. Testaukset on automatisoitu hyödyntäen jenkinsiä ja robot frameworkia. Regressiotestaus hoidetaan sprinttien yhteydessä, aina kunkin ominaisuuden tullessa valmiiksi.
 
+### Test cases
+
+**High priority customer**
+Tuotteessa pitäisi olla ominaisuus, jonka perusteella voidaan määrittää käyttäjästä high priority customer sivuston klikkauksien määrästä. Testataan ominaisuus niin, että robot framework selaa sivustoa niin kauan kunnes high priority customerin content tulee esiin. Pass jos content tulee esiin, fail jos ei.
+
 ### Automaatiotestaus
 Automaatiotestaus 
 
@@ -25,9 +30,9 @@ Jokaisen sprintin yhteydessä, ominaisuuden tullessa valmiiksi testataan ohjelma
 ## Testiaikataulu
 Testit suoritetaan jokaisen sprintin yhteydessä, aina ominaisuuden valmistuttua kehityksestä. Tavoitteena seurata seuraavaa aikataulua: 
 
-| Sprint | Ominaisuus| Testi |
+| Sprint | Ominaisuus |
 |----|----|----|
-| sprint 1 | High priority customer | klikkaile sivustoja niin kauan kunnes sinusta tulee high priority asiakas |
+| sprint 1 | High priority customer |
 |sprint 1|||
 ||||
 ||||
