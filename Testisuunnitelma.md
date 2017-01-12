@@ -18,8 +18,7 @@ Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen t
 
 ### Test cases
 
-**_High priority customer_**
-
+**High priority customer**
 Tuotteessa pitäisi olla ominaisuus, jonka perusteella voidaan määrittää käyttäjästä high priority customer sivuston klikkauksien määrästä. Testataan ominaisuus niin, että robot framework selaa sivustoa niin kauan kunnes high priority customerin content tulee esiin. Pass jos content tulee esiin, fail jos ei.
 
 ### Automaatiotestaus
@@ -31,9 +30,9 @@ Jokaisen sprintin yhteydessä, ominaisuuden tullessa valmiiksi testataan ohjelma
 ## Testiaikataulu
 Testit suoritetaan jokaisen sprintin yhteydessä, aina ominaisuuden valmistuttua kehityksestä. Tavoitteena seurata seuraavaa aikataulua: 
 
-| Sprint | Ominaisuus |
+| Sprint | Ominaisuus | tulos |
 |----|----|----|
-| sprint 1 | High priority customer |
+| sprint 1 | High priority customer | |
 |sprint 1|||
 ||||
 ||||
