@@ -8,7 +8,7 @@
 
 -Sääntökoneessa otettava huomioon lokaatio (paikkakunta, maakunta, maa), kieli, user agent, sivujen vierailut, sivuilla/tuotekategoriassa vietetty aika 
 
--segmentoidaan sääntökoneella näytettävät tuotteet. Säännöt tutkivat useampia käyttäjän ominaisuuksia ja kohdentavat niiden perusteella tuotteita.
+-segmentoidaan sääntökoneella näytettävät tuotteet. Säännöt tutkivat useampia käyttäjän ominaisuuksia kokonaisuutena ja kohdentavat niiden perusteella tuotteita.
 
 -Sääntökoneen kielelle tai frameworkille ei preferenssiä, saa vapaasti valita, mutta referoidaan Qvantelin omaa frameworkkia ja sääntökonetta vertailun vuoksi. 
 
