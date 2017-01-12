@@ -1,4 +1,11 @@
 # Testisuunnitelma
+
+### Tekijä
+Mikko huuhka
+
+### Versio
+0.1
+
 ## Esittely
 ### Tavoite
 Testauksen tavoitteena on saada varmistettua tuotteemme toimivuus
