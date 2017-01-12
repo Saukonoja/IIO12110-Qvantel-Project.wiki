@@ -3,7 +3,10 @@
 ### Tekijä
 Mikko huuhka
 
-### Versio
+### Materiaalinen luokittelu
+Julkinen
+
+### Dokumentin versio
 0.1
 
 ## Esittely
