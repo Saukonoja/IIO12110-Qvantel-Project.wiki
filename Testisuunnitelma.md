@@ -25,9 +25,9 @@ Jokaisen sprintin yhteydessä, ominaisuuden tullessa valmiiksi testataan ohjelma
 ## Testiaikataulu
 Testit suoritetaan jokaisen sprintin yhteydessä, aina ominaisuuden valmistuttua kehityksestä. Tavoitteena seurata seuraavaa aikataulua: 
 
-|Sprint| Ominaisuus| |
+| Sprint | Ominaisuus| Testi |
 |----|----|----|
-|sprint 1|||
+| sprint 1 | High priority customer | klikkaile sivustoja niin kauan kunnes sinusta tulee high priority asiakas |
 |sprint 1|||
 ||||
 ||||
