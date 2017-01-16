@@ -26,6 +26,18 @@ Alkuperäinen suunnitelma oli käyttää atlassiania dokumentaationhallintaan, m
 
 ### Tehtävät
 
+Testaus
+
+Virheiden raportointi
+
+
+## Näkyvyysalue
+
+### Yleisesti
+tähän kerro kaikesta mitä testataan. ominaisuudet yms.
+
+### Taktiikat
+Kerro tähän miten aiot minkäkin ominaisuuden testata, kerro myös miten aiot pitää tiimin ajantasalla virheiden suhteen yms.
 
 ## Testausstrategia
 Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen toimivuus. Testaukset on automatisoitu hyödyntäen jenkinsiä ja robot frameworkia. Regressiotestaus hoidetaan sprinttien yhteydessä, aina kunkin ominaisuuden tullessa valmiiksi.
