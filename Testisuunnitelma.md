@@ -38,7 +38,9 @@ tähän kerro kaikesta mitä testataan. ominaisuudet yms.
 
 **feature 1. High priority customer**
 _Testityökalu: Robot framework, Selenium2library_
-* 
+* Tapaus : kun uusi käyttäjä klikkailee sivuston sisältöä tarpeeksi, sääntökone määrittää hänet high priority customeriksi.
+* Testaus : testataan sivustoa niin, että robot framework vierailee sivustolla klikkaillen sisältöä
+* Tulos : hyväksytty jos sisältö muuttuu x määrä klikkailujen jälkeen, hylätty jos sisältö pysyy samana.
 
 **feature 2. Kohdennetut tarjoukset**
 _Testityökalu: Robot framework, selenium2library
