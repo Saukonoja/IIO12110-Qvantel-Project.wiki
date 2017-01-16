@@ -48,14 +48,29 @@ _Testityökalu: Robot framework, selenium2library
 * Testaus : Robot framework luo tunnukset webstoreen, ja sen jälkeen testaa pystyykö käyttäjä kirjautumaan ja selaamaan sivustoa
 * Tulos : Hyväksytty jos käyttjä pystyy rekisteröitymään, kirjautumaan sisään ja sen jälkeen selaamaan sisältöä sivustolla
 
-**feature 2. Aputoiminto etsivälle asiakkaalle**
+**feature 3. Aputoiminto etsivälle asiakkaalle**
 _Testityökalu : Robot framework, selenium2library
 * Tapaus : Käyttäjä selaa sivustoa nopeasti etsien jotain. Sääntökone tunnistaa käyttäjän tarvitsevan apua mitaten aikaa kauanko käyttäjä viipyy milläkin sivulla. Jos käyttäjä selaa sivuja nopeasti, tarjoaa sääntökone apua käyttäjälle
 * Testaus : Robot framework selaa sivustoa ilman viivettä, jolloin sääntökoneen on tarkoitus laukaista tapahtuma, joka tarjoaa käyttäjälle tarvitsetko apua sisällön.
-* Tulos : 
-feature 3. Kohdennettu tuotteiden tarjonta lokaation mukaan
-feature 4. Toimintojen kohdistaminen user agentin sisällön pohjalta
+* Tulos :
+ 
+**feature 4. Kohdennettu tuotteiden tarjonta lokaation mukaan**
+_Testityökalu : Robot framework, selenium2library, proxy (https://whoer.net/webproxy)
+* Tapaus : Kun käyttäjä selaa sivustoa lokaatiosta suomi, tarjoaa sivusto käyttäjälle eri sisältöä kuin jos käyttäjä selaisi sivustoa lokaatiosta venäjä.
+* Testaus : Robot framework kuljettaa liikenteen proxyn kautta sivustolle. Sivuston pitäisi tarjota eri sisältöä
+* Tulos : Jos sisältö muuttuu lokaation muuttuessa, testi on hyväksytty.
+
+**feature 4. Toimintojen kohdistaminen user agentin sisällön pohjalta**
+_Testityökalu : Robot framework, Selenium2library
+* Tapaus : Käyttäjä tulee sivustolle desktopin sijaan kännykällä, sivuston sisältö muuttuu 
+* Testaus : Muokataan user agent dataa, sivuston pitäisi tarjota eri sisältöä jos käyttöjärjestelmä muuttuu.
+* Tulos : Jos sisältö muuttuu kun user agent data muuttuu, testi on hyväksytty
+
 feature 5. Kohdennetetut toiminnot valitun kielen perusteella
+_Testityökalu : Robot framework, Selenium2library
+* Tapaus : Käyttäjä on venäläinen, sivuston kieli ja tuotteiden hinta muuttuu.  
+* Testaus : Kun kävijä tulee sivustolle, hän vaihtaa kielen. Robot framework tutkii löytyykö sivuilta Venäjän / Englannin kielisiä sanoja.
+* Tulos : Testi on hyväksytty mikäli sivuston kieli muuttuu.
 
 
 ### Testaustavat
