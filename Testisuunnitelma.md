@@ -16,7 +16,7 @@ Testattava tuote on verkkokauppa, jonka olennainen toimivuus tuotetaan sääntö
 
 ### Tavoitteet
 
-Projektin tavoitteena on tuottaa toimiva ohjelmisto joka on myös testattu 3.3 mennessä. ohjelmistokehitys tapahtuu 3,5 sprintin aikana, joissa kunkin sprintin aikana testataan uusien ominaisuuksien toimivuus.
+Projektin tavoitteena on tuottaa toimiva ohjelmisto joka on myös testattu 3.3 mennessä. ohjelmistokehitys tapahtuu 3,5 sprintin aikana, joiden kesto on 2 viikkoa. Kunkin sprintin aikana testataan uusien ominaisuuksien toimivuus, ja ongelmista informoidaan kehittäjiä.
 
 Projektin projektipäällikkönä toimii Aleksi Tommila, tuotekehittäjinä toimii Timo Saukonoja ja Janne Hakala, ja testauksesta vastaa Mikko Huuhka.
 
@@ -25,6 +25,7 @@ Työajan ulkopuolella oleva (16->) kommunikaatio ryhmän kesken hoidetaan Watsap
 Alkuperäinen suunnitelma oli käyttää atlassiania dokumentaationhallintaan, mutta koska se oli maksullinen, siirryimme käyttämään Githubin wikiä.
 
 ### Tehtävät
+
 
 ## Testausstrategia
 Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen toimivuus. Testaukset on automatisoitu hyödyntäen jenkinsiä ja robot frameworkia. Regressiotestaus hoidetaan sprinttien yhteydessä, aina kunkin ominaisuuden tullessa valmiiksi.
