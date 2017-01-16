@@ -36,11 +36,11 @@ Testeistä tehdään raportointi, joka sisältää kunkin testikerran tiedot pä
 ### Yleisesti
 tähän kerro kaikesta mitä testataan. ominaisuudet yms.
 
-**feature 1. High priority customer**
+**feature 1. Kohdennetut tarjoukset**
 _Testityökalu: Robot framework, Selenium2library_
-* Tapaus : kun uusi käyttäjä klikkailee sivuston sisältöä tarpeeksi, sääntökone määrittää hänet high priority customeriksi.
-* Testaus : testataan sivustoa niin, että robot framework vierailee sivustolla klikkaillen sisältöä
-* Tulos : hyväksytty jos sisältö muuttuu x määrä klikkailujen jälkeen, hylätty jos sisältö pysyy samana.
+* Tapaus : kun uusi käyttäjä tutkii samaa tuotekategoriaa sivustolla tarpeeksi, tarjoaa sääntökone hänelle tarjouksia.
+* Testaus : Robot framework selaa sivustolla tietyn tuotekategorian tuotteita. jokainen tuotekategoria testataan toimivuuden takaamiseksi. Testataan triggeröikö sääntökone käyttäjälle tarjouksen.
+* Tulos : hyväksytty jos sääntökone tarjoaa tarjouksen x määrä tuotekategorian tutkimisen jälkeen, hylätty jos sääntökone ei tarjoa tarjousta.
 
 **feature 2. Kohdennetut tarjoukset**
 _Testityökalu: Robot framework, selenium2library
