@@ -16,6 +16,8 @@ Testattava tuote on verkkokauppa, jonka olennainen toimivuus tuotetaan sääntö
 
 ### Tavoitteet
 
+Projektin tavoitteena on tuottaa toimiva ohjelmisto joka on myös testattu 3.3 mennessä. Tarkempi määritelmä ohjelmistosta löytyy esittelyosiosta.
+
 Projektipäällikkönä toimii Aleksi Tommila, tuotekehittäjinä toimii Timo Saukonoja ja Janne Hakala, ja testauksesta vastaa Mikko Huuhka.
 
 Työajan ulkopuolella oleva (16->) kommunikaatio ryhmän kesken hoidetaan Watsapin avulla, ja asiakkaan kanssa kommunikointi käyttäen Slack sovellusta.
