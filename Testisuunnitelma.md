@@ -34,7 +34,7 @@ Testeistä tehdään raportointi, joka sisältää kunkin testikerran tiedot pä
 ## Näkyvyysalue
 
 ### Yleisesti
-tähän kerro kaikesta mitä testataan. ominaisuudet yms.
+koko sivusto regressiotestataan bugien varalta. jokainen elementti käydään läpi testiajossa. Tämän lisäksi jokainen ominaisuus testataan jotta saadaan selville että sääntökone toimii.
 
 ### Testaustavat
 
