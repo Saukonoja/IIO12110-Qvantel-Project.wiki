@@ -39,14 +39,20 @@ tähän kerro kaikesta mitä testataan. ominaisuudet yms.
 **feature 1. Kohdennetut tarjoukset**
 _Testityökalu: Robot framework, Selenium2library_
 * Tapaus : kun uusi käyttäjä tutkii samaa tuotekategoriaa sivustolla tarpeeksi, tarjoaa sääntökone hänelle tarjouksia.
-* Testaus : Robot framework selaa sivustolla tietyn tuotekategorian tuotteita. jokainen tuotekategoria testataan toimivuuden takaamiseksi. Testataan triggeröikö sääntökone käyttäjälle tarjouksen.
+* Testaus : Robot framework selaa sivustolla tietyn tuotekategorian tuotteita. selaaminen tehdään viiveen avulla, jotta voidaan demota käyttäjän oikeasti selaavan tiettyä sivua. Jokainen tuotekategoria testataan toimivuuden takaamiseksi. Testataan triggeröikö sääntökone käyttäjälle tarjouksen.
 * Tulos : hyväksytty jos sääntökone tarjoaa tarjouksen x määrä tuotekategorian tutkimisen jälkeen, hylätty jos sääntökone ei tarjoa tarjousta.
 
-**feature 2. Kohdennetut tarjoukset**
+**feature 2. Uusi käyttäjä rekisteröityy ja selaa webstorea**
 _Testityökalu: Robot framework, selenium2library
+* Tapaus : Uusi käyttäjä pystyy rekisteröitymään webstoreen, ja pystyy selaamaan sisältöä sen jälkeen 
+* Testaus : Robot framework luo tunnukset webstoreen, ja sen jälkeen testaa pystyykö käyttäjä kirjautumaan ja selaamaan sivustoa
+* Tulos : Hyväksytty jos käyttjä pystyy rekisteröitymään, kirjautumaan sisään ja sen jälkeen selaamaan sisältöä sivustolla
 
-feature 2. Uusi käyttäjä reikisteröityy ja selaa webstorea
-feature 2. Aputoiminto etsivälle asiakkaalle
+**feature 2. Aputoiminto etsivälle asiakkaalle**
+_Testityökalu : Robot framework, selenium2library
+* Tapaus : Käyttäjä selaa sivustoa nopeasti etsien jotain. Sääntökone tunnistaa käyttäjän tarvitsevan apua mitaten aikaa kauanko käyttäjä viipyy milläkin sivulla. Jos käyttäjä selaa sivuja nopeasti, tarjoaa sääntökone apua käyttäjälle
+* Testaus : Robot framework selaa sivustoa ilman viivettä, jolloin sääntökoneen on tarkoitus laukaista tapahtuma, joka tarjoaa käyttäjälle tarvitsetko apua sisällön.
+* Tulos : 
 feature 3. Kohdennettu tuotteiden tarjonta lokaation mukaan
 feature 4. Toimintojen kohdistaminen user agentin sisällön pohjalta
 feature 5. Kohdennetetut toiminnot valitun kielen perusteella
