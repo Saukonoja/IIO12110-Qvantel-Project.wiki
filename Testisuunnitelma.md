@@ -7,7 +7,7 @@ Mikko huuhka
 Julkinen
 
 ### Dokumentin versio
-0.1
+0.31
 
 ## Esittely
 Testattava tuote on verkkokauppa, jonka olennainen toimivuus tuotetaan sääntökoneen avulla. Sääntökone tuottaa materiaalia tiettyjen tapahtumien ollessa totta. Kaikki verkkokaupan sisältö tulee suoraan Cassandra tietokannasta. Verkkosivujen pohjalla toimii Drupal sisällönhallintajärjestelmä.
