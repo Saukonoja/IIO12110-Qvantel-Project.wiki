@@ -10,8 +10,14 @@ Julkinen
 0.1
 
 ## Esittely
-### Tavoite
-Testauksen tavoitteena on saada varmistettua tuotteemme toimivuus
+Testattava tuote on verkkokauppa, jonka olennainen toimivuus tuotetaan sääntökoneen avulla. Sääntökone tuottaa materiaalia tiettyjen tapahtumien ollessa totta. Kaikki verkkokaupan sisältö tulee suoraan Cassandra tietokannasta. Verkkosivujen pohjalla toimii Drupal sisällönhallintajärjestelmä.
+
+## Tavoitteet ja tehtävät
+
+### Tavoitteet
+
+
+### Tehtävät
 
 ## Testausstrategia
 Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen toimivuus. Testaukset on automatisoitu hyödyntäen jenkinsiä ja robot frameworkia. Regressiotestaus hoidetaan sprinttien yhteydessä, aina kunkin ominaisuuden tullessa valmiiksi.
