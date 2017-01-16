@@ -82,11 +82,11 @@ Testit suoritetaan jokaisen sprintin yhteydessä, aina ominaisuuden valmistuttua
 
 | Sprint | Ominaisuus | tulos |
 |----|----|----|
-| sprint 1 | High priority customer | |
-|sprint 1|||
-||||
-||||
-||||
-||||
+| sprint 0 | High priority customer | |
+| sprint 1 | Rekisteröityminen ||
+| Sprint 1 | Aputoiminto etsivälle asiakkaalle ||
+| Sprint 2 | Lokaatiopohjainen tarjonta | |
+| Sprint 2 | User Agent pohjainen tarjonta |  |
+| Sprint 3 | Kielipohjainen tarjonta | |
 
 
