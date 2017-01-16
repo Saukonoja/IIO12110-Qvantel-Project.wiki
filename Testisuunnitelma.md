@@ -28,13 +28,27 @@ Alkuperäinen suunnitelma oli käyttää atlassiania dokumentaationhallintaan, m
 
 Ohjelmistolle tehdään automatisoitu regressiotestaus, joka testaa sovellusta automaattisesti kerran vuorokaudessa, jotta varmistutaan siitä että sovellus toimii oikein kaiken aikaa. Mikäli sovellus hajoaa tai ei mene testeistä läpi, lähettää se sähköpostia tiimille tilanteesta.
 
-Virheiden raportointi
+Testeistä tehdään raportointi, joka sisältää kunkin testikerran tiedot päivämäärästä, tuloksista ja tavoista. 
 
 
 ## Näkyvyysalue
 
 ### Yleisesti
 tähän kerro kaikesta mitä testataan. ominaisuudet yms.
+
+**feature 1. High priority customer**
+_Testityökalu: Robot framework, Selenium2library_
+* 
+
+**feature 2. Kohdennetut tarjoukset**
+_Testityökalu: Robot framework, selenium2library
+
+feature 2. Uusi käyttäjä reikisteröityy ja selaa webstorea
+feature 2. Aputoiminto etsivälle asiakkaalle
+feature 3. Kohdennettu tuotteiden tarjonta lokaation mukaan
+feature 4. Toimintojen kohdistaminen user agentin sisällön pohjalta
+feature 5. Kohdennetetut toiminnot valitun kielen perusteella
+
 
 ### Testaustavat
 Kerro tähän miten aiot minkäkin ominaisuuden testata, kerro myös miten aiot pitää tiimin ajantasalla virheiden suhteen yms.
