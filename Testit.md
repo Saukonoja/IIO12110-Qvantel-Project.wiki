@@ -6,4 +6,4 @@
 
 | Testiskenaario | Test case | Esivaatimukset | Test step| Odotettu tulos | Tulos | Pass / Fail|
 |----|----|----|----|----|----|----|
-| Tarkista |  |  |  |  |  |  |
+| Rekisteröityminen | Kokeile mahdolliset tavat rekisteröityä | -  | * Ohjaa RF sivustolle * Ohjaa RF rekisteröitymissivulle * Anna syötteet Rekisteröitymissarakkeisiin * Paina rekisteröidy  | Käyttäjä onnistuu rekisteröitymään sivustolle  |  |  |
