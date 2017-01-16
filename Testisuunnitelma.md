@@ -26,7 +26,7 @@ Alkuperäinen suunnitelma oli käyttää atlassiania dokumentaationhallintaan, m
 
 ### Tehtävät
 
-Testaus
+Ohjelmistolle tehdään automatisoitu regressiotestaus, joka testaa sovellusta automaattisesti kerran vuorokaudessa, jotta varmistutaan siitä että sovellus toimii oikein kaiken aikaa. Mikäli sovellus hajoaa tai ei mene testeistä läpi, lähettää se sähköpostia tiimille tilanteesta.
 
 Virheiden raportointi
 
@@ -36,7 +36,7 @@ Virheiden raportointi
 ### Yleisesti
 tähän kerro kaikesta mitä testataan. ominaisuudet yms.
 
-### Taktiikat
+### Testaustavat
 Kerro tähän miten aiot minkäkin ominaisuuden testata, kerro myös miten aiot pitää tiimin ajantasalla virheiden suhteen yms.
 
 ## Testausstrategia
