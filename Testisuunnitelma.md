@@ -36,6 +36,8 @@ Testeistä tehdään raportointi, joka sisältää kunkin testikerran tiedot pä
 ### Yleisesti
 tähän kerro kaikesta mitä testataan. ominaisuudet yms.
 
+### Testaustavat
+
 **feature 1. Kohdennetut tarjoukset**
 _Testityökalu: Robot framework, Selenium2library_
 * Tapaus : kun uusi käyttäjä tutkii samaa tuotekategoriaa sivustolla tarpeeksi, tarjoaa sääntökone hänelle tarjouksia.
@@ -73,8 +75,8 @@ _Testityökalu : Robot framework, Selenium2library
 * Tulos : Testi on hyväksytty mikäli sivuston kieli muuttuu.
 
 
-### Testaustavat
-Kerro tähän miten aiot minkäkin ominaisuuden testata, kerro myös miten aiot pitää tiimin ajantasalla virheiden suhteen yms.
+
+
 
 ## Testausstrategia
 Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen toimivuus. Testaukset on automatisoitu hyödyntäen jenkinsiä ja robot frameworkia. Regressiotestaus hoidetaan sprinttien yhteydessä, aina kunkin ominaisuuden tullessa valmiiksi.
