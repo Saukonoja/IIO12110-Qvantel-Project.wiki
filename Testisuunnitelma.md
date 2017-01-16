@@ -89,4 +89,19 @@ Testit suoritetaan jokaisen sprintin yhteydessä, aina ominaisuuden valmistuttua
 | Sprint 2 | User Agent pohjainen tarjonta |  |
 | Sprint 3 | Kielipohjainen tarjonta | |
 
+## Teknologiat
 
+###Projektissa käytetyt teknologiat
+
+* Cassandra tietokanta
+* Drupal CMS
+* Drupalin plugarit
+* Amazon pilvipalvelin
+
+###Testauksessa käytetyt teknologiat
+
+* Jenkins koontipalvelin
+* Robot framework
+* Selenium2library
+* Amazon pilvipalvelin
+* JMeter
