@@ -15,11 +15,12 @@ Testattava tuote on verkkokauppa, jonka olennainen toimivuus tuotetaan sääntö
 ## Tavoitteet ja tehtävät
 
 ### Tavoitteet
-Testauksen tavoitteena on testata tuote mahdollisimman monipuolisesti, ja varmistaa tuotteen toimivuus kun se on valmis asiakkaalle. 
 
 Projektipäällikkönä toimii Aleksi Tommila, tuotekehittäjinä toimii Timo Saukonoja ja Janne Hakala, ja testauksesta vastaa Mikko Huuhka.
 
 Työajan ulkopuolella oleva (16->) kommunikaatio ryhmän kesken hoidetaan Watsapin avulla, ja asiakkaan kanssa kommunikointi käyttäen Slack sovellusta.
+
+Alkuperäinen suunnitelma oli käyttää atlassiania dokumentaationhallintaan, mutta koska se oli maksullinen, siirryimme käyttämään Githubin wikiä.
 
 ### Tehtävät
 
