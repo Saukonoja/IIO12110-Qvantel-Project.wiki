@@ -17,11 +17,24 @@ For this project we used Apache Cassandra 3.6 with php
      )
 
      CREATE TABLE products (
-	   page_id text,
-	   product_id text,
-	   amount int,
-	   image_id int,
-	   price double,
-	   description text,
-	   PRIMARY KEY(page_id, product_id) 
+	    page_id text,
+	    product_id text,
+	    amount int,
+	    image_id int,
+	    price double,
+	    description text,
+	    PRIMARY KEY(page_id, product_id) 
      )
+
+     CREATE TABLE users (
+	    uuid text PRIMARY KEY,
+	    language text,
+	    ip_address text,
+	    time_zone text,
+	    country text,
+	    region text,
+	    city text,
+	    user_agent text,
+	    high_priority boolean
+     )
+
