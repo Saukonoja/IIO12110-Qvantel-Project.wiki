@@ -11,7 +11,7 @@ For this project we used Apache Cassandra 3.6 with php
 ### Creation queries
 
      CREATE TABLE popularity (
-	address text,
-	counter counter,
-	PRIMARY KEY (address)
+	    address text,
+	    counter counter,
+	    PRIMARY KEY (address)
      )
