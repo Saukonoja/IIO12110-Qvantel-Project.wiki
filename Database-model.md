@@ -38,3 +38,17 @@ For this project we used Apache Cassandra 3.6 with php
 	    high_priority boolean
      )
 
+     CREATE TABLE registered_users(
+	    username text PRIMARY KEY,
+	    firstname text,
+	    lastname text,
+	    email text,
+	    language text,
+	    ip_address text,
+	    time_zone text,
+	    country text,
+	    region text,
+	    city text,
+	    user_agent text,
+	    high_priority boolean
+     )
