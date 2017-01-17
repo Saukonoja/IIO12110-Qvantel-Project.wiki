@@ -15,3 +15,13 @@ For this project we used Apache Cassandra 3.6 with php
 	    counter counter,
 	    PRIMARY KEY (address)
      )
+
+     CREATE TABLE products (
+	   page_id text,
+	   product_id text,
+	   amount int,
+      	   image_id text,
+	   price double,
+	   description text,
+	   PRIMARY KEY(page_id, product_id) 
+     )
