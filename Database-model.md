@@ -51,4 +51,19 @@ For this project we used Apache Cassandra 3.6 with php
 	    city text,
 	    user_agent text,
 	    high_priority boolean
-     )
+      )
+
+      CREATE TABLE movements(
+	    uuid uuid,
+	    source_page_id text,
+	    dest_page_id text,
+	    count counter,	
+	    PRIMARY KEY(uuid, source_page_id, dest_page_id)
+      )
+
+      CREATE TABLE visits(
+	    uuid uuid,
+	    page_id text,
+	    count counter,
+	    PRIMARY KEY(uuid, page_id)
+      )
