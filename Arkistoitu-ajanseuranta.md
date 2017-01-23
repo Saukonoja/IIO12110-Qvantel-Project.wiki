@@ -1,3 +1,7 @@
+****** POISSA KÄYTÖSTÄ ******
+
+Aktiivinen ajanseuranta löytyy Ajanseuranta sivulta. Mukana täydellinen historia toggl raportissa. 
+
 # Ajanseuranta
 
 Tarkempi ajanseuranta tehdään [toggl.com](http://www.toggl.com) palvelua käyttäen. Tätä sivua päivitetään togglin pohjalta aika-ajoin. Tunnit ovat suurpiirteisiä pyöristyksiä. Lopulliset tunnit projektin päätteeksi otetaan togglesta.
