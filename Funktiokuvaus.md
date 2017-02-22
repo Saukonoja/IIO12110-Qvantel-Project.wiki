@@ -31,8 +31,34 @@
      function admin_page(){}
      function change_rules_page($form, &$form_state){}
      function change_rules_page_submit($form, &form_state(){}
-
+     function add_product_page($form, &$form_state){}
+     function add_product_page_submit($form, &$form_state){}
+     function update_product_page(){}
+     function select_category(){}
+     function update_product(){}
+     function update_product_details_page($form, &$form_state){}
+     function update_product_details_page_submit($form, &$form_state(){}
+     function delete_product_page(){}
+     function delete_product(){}
 
 ##cassieregister.module
 
+     function cassieregister_menu(){}
+     function cassieregister_block_info(){}
+     function cassieregister_block_view($delta = ''){}
+     function log_out(){}
+     function cassieregister_login_page($form, &$form_state){}
+     function cassieregister_login_page_submit($form, &$form_state){}
+     function cassieregister_registration_page($form, &$form_state){}
+     function cassieregister_registration_page_submit($form, &$form_state){}
+     function change_labels(){}
+
 ##shoppingcart.module
+
+     function shoppingcart_menu(){}
+     function shoppingcart_block_info(){}
+     function shoppingcart_block_view($delta = ''){}
+     function bought_products(){}
+     function cart_page(){}
+     function delete_product_from_cart(){}
+     function checkout(){}
