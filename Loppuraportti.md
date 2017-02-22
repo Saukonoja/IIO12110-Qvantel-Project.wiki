@@ -2,10 +2,14 @@
 * Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.
 * Kerro johdannossa aluksi lyhyesti mihin projektiin tämä dokumentti liittyy, mitä osapuolia projektissa oli mukana (projektin organisaatio) ja mikä on tämän dokumentin tarkoitus ja sisältö
 
+Toteutimme Qvantelin toimeksiannosta heidän määrämillään teknologioilla ja ominaisuuksilla verkkokauppa. Osapuolina toimivat Qvantel toimeksiantajana, JAMK-sidosryhmänä ja projektiryhmä toteuttajana. Tämän dokumentin tarkoitus on kuvata lyhyesti projektin tarkoitus, sen tulokset ja raportoida toteutuksen aikaiset ongelmat, onnistumiset ja oppimiset. 
+
 # 2.	TEHTÄVÄ, TAVOITE, TULOKSET
 
 ## 2.1.	Yhteenveto projektin toteumasta
 * Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin
+
+Toteuttamamme verkkokaupan tuli pyöriä Drupal-sisällönhallintajärjestelmän päällä. Sisällön ja käyttäjädatan säilömiseen oli käytettävä Cassandra-tietokantaa. Palvelu oli oltava ajastetusti regressiotestattava Robot Frameworkkia ja Jenkinsiä käyttäen. Viimeisenä komponenttina verkkokaupan palveluita ja tuotteita tuli kohdentaa käyttäjille sääntökonetta käyttäen.
 
 ## 2.2.	 Projektin onnistuminen (suunnitelma vs. toteutuma)
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
