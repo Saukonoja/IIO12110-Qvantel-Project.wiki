@@ -4,7 +4,7 @@
 
 
      function cassie_init(){}
-     sfsdf
+Tämä funktio alustaa keksin, jota käytetään käyttäjien tietojen tallentamiseen. 
      function cassie_menu(){}
      function cassie_block_info(){}
      function cassie_block_view($delta = ''){}
