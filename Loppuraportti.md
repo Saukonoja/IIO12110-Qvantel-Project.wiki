@@ -11,9 +11,11 @@ Qvantelin perspektiivistä valitut teknologiat ja toimeksianto ohjaavat projekti
 ## 2.1.	Yhteenveto projektin toteumasta
 * Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin
 
-Toteutettavan verkkokaupan tuli pyöriä Drupal-sisällönhallintajärjestelmän päällä. Sisällön ja käyttäjädatan säilömiseen oli käytettävä Cassandra-tietokantaa. Palvelu oli oltava ajastetusti regressiotestattava Robot Frameworkkia ja Jenkinsiä käyttäen. Viimeisenä komponenttina verkkokaupan palveluita ja tuotteita tuli kohdentaa käyttäjille sääntökonetta käyttäen.
+Toteutettavan verkkokaupan tuli pyöriä Drupal-sisällönhallintajärjestelmän päällä. Sisällön ja käyttäjädatan säilömiseen oli käytettävä Cassandra-tietokantaa. Palvelu oli oltava ajastetusti regressiotestattava Robot Frameworkia ja Jenkinsiä käyttäen. Viimeisenä komponenttina verkkokaupan palveluita ja tuotteita tuli kohdentaa käyttäjille sääntökonetta käyttäen.
 
 Suunnitteluvaiheessa rajattiin käytettävät teknologiat, tuotteet ja palvelut, mutta ei tehty kooditason suunnitelmia, eikä kaavioita. Suunnitteluun kulunut aika käytettiin teknologioihin ja palveluihin tutustumiseen. Suunnitellut tuotteet (Drupal, Robot, Jenkins, Cassandra, AWS) olivat kaikki käytössä koko toteutusvaiheen. Pois käytöstä jäi geolocator-palvelu, jolla aiottiin saada selville käyttäjän sijainti laitteen IP-osoitteen perusteella. Tilalle tuli helppokäyttöisempi freegeoip-palvelu. 
+
+Toteutunut järjestelmä, on Drupal-CMS:n päällä pyörivä projektiryhmän itse ohjelmoima drupal-moduuli, joka todentaa verkkokaupan perustoiminnallisuudet. Drupal käyttää omiin rakenteisiinsa ja toimintoihinsa sen pakettiin kuuluvaa mysql-tietokantaa. Itse tuote- ja käyttäjädata tallentuu toimeksiantajan haluamaan cassandra-tietokantaan. 
 
 ## 2.2.	 Projektin onnistuminen (suunnitelma vs. toteutuma)
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
