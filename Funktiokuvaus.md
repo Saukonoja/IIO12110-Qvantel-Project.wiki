@@ -4,6 +4,7 @@
 
 
      function cassie_init(){}
+sfsdf
      function cassie_menu(){}
      function cassie_block_info(){}
      function cassie_block_view($delta = ''){}
