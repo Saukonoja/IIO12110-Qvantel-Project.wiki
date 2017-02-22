@@ -15,7 +15,7 @@ Toteutettavan verkkokaupan tuli pyöriä Drupal-sisällönhallintajärjestelmän
 
 Suunnitteluvaiheessa rajattiin käytettävät teknologiat, tuotteet ja palvelut, mutta ei tehty kooditason suunnitelmia, eikä kaavioita. Suunnitteluun kulunut aika käytettiin teknologioihin ja palveluihin tutustumiseen. Suunnitellut tuotteet (Drupal, Robot, Jenkins, Cassandra, AWS) olivat kaikki käytössä koko toteutusvaiheen. Pois käytöstä jäi geolocator-palvelu, jolla aiottiin saada selville käyttäjän sijainti laitteen IP-osoitteen perusteella. Tilalle tuli helppokäyttöisempi freegeoip-palvelu. 
 
-Toteutunut järjestelmä, on Drupal-CMS:n päällä pyörivä projektiryhmän itse ohjelmoima drupal-moduuli, joka todentaa verkkokaupan perustoiminnallisuudet. Drupal käyttää omiin rakenteisiinsa ja toimintoihinsa sen pakettiin kuuluvaa mysql-tietokantaa. Itse tuote- ja käyttäjädata tallentuu toimeksiantajan haluamaan cassandra-tietokantaan. 
+Toteutunut järjestelmä, on Drupal-CMS:n päällä pyörivä projektiryhmän itse ohjelmoima drupal-moduuli, joka todentaa verkkokaupan perustoiminnallisuudet. Drupal käyttää omiin rakenteisiinsa ja toimintoihinsa sen pakettiin kuuluvaa mysql-tietokantaa. Itse tuote- ja käyttäjädata tallentuu toimeksiantajan haluamaan cassandra-tietokantaan. Käyttäjästä kerätyn datan ja käyttäjän tekemien valintojen perusteella verkkokauppa kohdentaa käyttäjälle erilaisia tuotteita erilaisissa järjestyksissä, sekä kohdentaa erilaisia mainoksia riippuen sijainnista ja käytettävästä laitteesta. Koko kokonaisuutta regressiotestataan ajastetusti Robotframeworkin ja Jenkinsin avulla. 
 
 ## 2.2.	 Projektin onnistuminen (suunnitelma vs. toteutuma)
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
