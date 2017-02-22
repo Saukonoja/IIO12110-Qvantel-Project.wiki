@@ -2,14 +2,18 @@
 * Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.
 * Kerro johdannossa aluksi lyhyesti mihin projektiin tämä dokumentti liittyy, mitä osapuolia projektissa oli mukana (projektin organisaatio) ja mikä on tämän dokumentin tarkoitus ja sisältö
 
-Toteutimme Qvantelin toimeksiannosta heidän määrämillään teknologioilla ja ominaisuuksilla verkkokauppa. Osapuolina toimivat Qvantel toimeksiantajana, JAMK-sidosryhmänä ja projektiryhmä toteuttajana. Tämän dokumentin tarkoitus on kuvata lyhyesti projektin tarkoitus, sen tulokset ja raportoida toteutuksen aikaiset ongelmat, onnistumiset ja oppimiset. 
+Toteutettiin Qvantelin toimeksiannosta heidän määrämillään teknologioilla ja ominaisuuksilla verkkokauppa. Osapuolina toimivat Qvantel toimeksiantajana, JAMK-sidosryhmänä ja projektiryhmä toteuttajana. Tämän dokumentin tarkoitus on kuvata lyhyesti projektin tarkoitus, sen tulokset ja raportoida toteutuksen aikaiset ongelmat, onnistumiset ja oppimiset.
+
+Qvantelin perspektiivistä valitut teknologiat ja toimeksianto ohjaavat projektiryhmää kohti osaamista niistä teknologioista ja palveluista mitä Qvantel itse tuottaa ohjelmistoyrityksenä asiakkailleen. Tällöin projekti toimii eräänlaisena rekrytointikokeena tai tilaisuutena. Tämä tarkoittaa myös sitä, että projektista valmistuva järjestelmä ei mene käyttöön. Paremminkin projektin tuloksena syntyy rekrytointiin kelpaavia osaajia. 
 
 # 2.	TEHTÄVÄ, TAVOITE, TULOKSET
 
 ## 2.1.	Yhteenveto projektin toteumasta
 * Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin
 
-Toteuttamamme verkkokaupan tuli pyöriä Drupal-sisällönhallintajärjestelmän päällä. Sisällön ja käyttäjädatan säilömiseen oli käytettävä Cassandra-tietokantaa. Palvelu oli oltava ajastetusti regressiotestattava Robot Frameworkkia ja Jenkinsiä käyttäen. Viimeisenä komponenttina verkkokaupan palveluita ja tuotteita tuli kohdentaa käyttäjille sääntökonetta käyttäen.
+Toteutettavan verkkokaupan tuli pyöriä Drupal-sisällönhallintajärjestelmän päällä. Sisällön ja käyttäjädatan säilömiseen oli käytettävä Cassandra-tietokantaa. Palvelu oli oltava ajastetusti regressiotestattava Robot Frameworkkia ja Jenkinsiä käyttäen. Viimeisenä komponenttina verkkokaupan palveluita ja tuotteita tuli kohdentaa käyttäjille sääntökonetta käyttäen.
+
+Suunnitteluvaiheessa rajattiin käytettävät teknologiat, tuotteet ja palvelut, mutta ei tehty kooditason suunnitelmia, eikä kaavioita. Suunnitteluun kulunut aika käytettiin teknologioihin ja palveluihin tutustumiseen. Suunnitellut tuotteet (Drupal, Robot, Jenkins, Cassandra, AWS) olivat kaikki käytössä koko toteutusvaiheen. Pois käytöstä jäi geolocator-palvelu, jolla aiottiin saada selville käyttäjän sijainti laitteen IP-osoitteen perusteella. Tilalle tuli helppokäyttöisempi freegeoip-palvelu. 
 
 ## 2.2.	 Projektin onnistuminen (suunnitelma vs. toteutuma)
 * Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
