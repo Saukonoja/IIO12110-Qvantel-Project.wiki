@@ -23,7 +23,7 @@ Toteutunut järjestelmä, on Drupal-CMS:n päällä pyörivä projektiryhmän it
 •	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
 •	projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
 
-Projektitoteutettiin scrumban-metodiikkaa käyttäen. Projekti jaettiin sprintteihin 0-3, pituudeltaan kaksi viikkoa. Toimeksiantajan haluamien featurejen perusteella kirjoitettiin user storyt, jotka projektiryhmä kirjoitti auki tehtäviksi taskeiksi backlogiin. User storyt sommiteltiin sprintteihin toimeksiantajan toivoman prioriteetin mukaisesti. 
+Projekti toteutettiin scrumban-metodiikkaa käyttäen. Projekti jaettiin sprintteihin 0-3, pituudeltaan kaksi viikkoa. Toimeksiantajan haluamien featurejen perusteella kirjoitettiin user storyt, jotka projektiryhmä kirjoitti auki tehtäviksi taskeiksi backlogiin. User storyt sommiteltiin sprintteihin toimeksiantajan toivoman prioriteetin mukaisesti. 
 
 Taskit jaettiin tehtäviksi osaamisen ja valitun aihealueen mukaan. Vastuualueet jaettiin oman mielenkiinnon mukaisesti. Janne otti vastuulleen Drupalin rakenteen ja sitä kautta verkkokaupan ulkoasun toteutuksen. Timolla oli mielenkiinto cassandra-tietokantaan, joten hän hoiti projektin läpi kaikki tietokantaan koskevat funktiot, taulurakenteet sekä datansyötön. Mikko kiehtoi testaus, joten hän hoiti projektin läpi testausympäristön pystytyksen, testien kirjoittamisen, niiden ajamisen ja testiraportoinnin. Aleksi hoiti projektileaderin roolissa projektirakenteen ylläpidon jirassa, eli kirjoitti user storyt ja hallinnoi taskeja ja sprinttien toteutumista, tämän lisäksi hänen vastuullaan oli tilakoneen toteutus.
 
