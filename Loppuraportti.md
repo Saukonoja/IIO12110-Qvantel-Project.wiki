@@ -123,7 +123,7 @@ Valmiiden palveluiden käyttöä ja Qvantelin henkilöstöltä tullutta ohjausta
 
 •	resurssien hyödyntäminen (mitkä ovat teidän resurssinne?)
 
-
+Projektiryhmän resursseina oli Qvantelin rahoitus palveluiden käyttöön, heidän henkilöstöosaamisensa sikäli kun ehtisivät ja heitä olisi tarvittu ohjeistamaan. Käytettävissä olis myös tottakai JAMKin henkilöstöosaaminen. Resursseina oli tietysti myös projektiryhmän jäsenet. Esimerkiksi Timolla oli aikaisempaa osaamista cassandra-tietokannoista. 
 
 •	ohjaus ja sen käyttö (mitä muutakin kuin oma ohjaaja?)
 
