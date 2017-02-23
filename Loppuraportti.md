@@ -23,6 +23,14 @@ Toteutunut järjestelmä, on Drupal-CMS:n päällä pyörivä projektiryhmän it
 •	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
 •	projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
 
+Projektitoteutettiin scrumban-metodiikkaa käyttäen. Projekti jaettiin sprintteihin 0-3, pituudeltaan kaksi viikkoa. Toimeksiantajan haluamien featurejen perusteella kirjoitettiin user storyt, jotka projektiryhmä kirjoitti auki tehtäviksi taskeiksi backlogiin. User storyt sommiteltiin sprintteihin toimeksiantajan toivoman prioriteetin mukaisesti. 
+
+Sprintti 0 oli luonnollisesti ympäristön pystystykseen kokonaisuudessaan. Tämä sisälsi AWS:ltä koneiden vuokraaminen, käytimme 3 kpl ubuntu 16.04 koneita. Pystytimme Cassandra-tietokannan, Drupal CMSn, Robot Frameworkin, Jenkinsin, lisäsimme oman drupal moduulimme ja yhdistimme siihen itse luonnostellun sääntökoneemme.  
+
+Sprintissä 1 luonnosteltiin ensimmäiset featuret, verkkokaupan selausominaisuudet, tuoteryhmät ja tuotteiden näyttäminen cassandra-kannasta ja ensimmäiset kohdennetut mainokset. Sääntökone aloitettiin high-priority asiakkaiden määrittelyllä. 
+
+Sprintissä 2 toteutettiin kielenvaihto venäjään niin drupalille kuin tuotteille, lisättiin ostoskori, tuotteiden lisääminen ja poistaminen UI:sta, sääntökoneen sääntöjen enablointi ja disablointi UI:sta, mainoksien kohdentaminen käyttöjärjestelmän perusteella ja lokaation perusteella, yhdistelmäsegmentointi sääntökoneelle ja tuotteiden esittelyjärjestyksen muutokset sääntökoneen perusteella.    
+
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
 * ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
 
