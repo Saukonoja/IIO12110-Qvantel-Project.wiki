@@ -37,14 +37,26 @@ Sprintti 3 oli pituudeltaan vain puolikas, eli viikon mittainen. Sinä aikana es
 
 Kaikki sprintit toteutuivat aikataulussa. Yksi user-story ei toteutunut ja toimeksiantajaa konsultoimalla, sen prioriteetti tiputettiin "jos on aikaa"-tyyppiseksi. User story jäi lopulta aikataulun ulkopuolelle ja jäi toteuttamatta. Tästä lisää ongelmissa. 
 
-Ulkopuolisia resursseja, joita projektiryhmä hyödynsi toteutuksessa, oli Qvantelin rahoitus AWS:n virtuaalikoneisiin, sekä Jira palveluun Atlassianilta. Tämän lisäksi Qvantel tarjosi henkilöstökonsultaatiota eri osa-alueilta. Joka sprintin päätteeksi pidetyissä palavereissa oli aina läsnä itse toimeksiantajan roolissa toimiva Heikki Paananen, senior test manager, mutta osassa palavereissa olivat antamassa palautetta myös Sami Dadu, business transformation strategist ja Ilkka Ruotanen, product manager. Paikalla kävi myös Qvantelin testitiimistä testaaja neuvomassa Robot Frameworkin käytössä.     
+Ulkopuolisia resursseja, joita projektiryhmä hyödynsi toteutuksessa, oli Qvantelin rahoitus AWS:n virtuaalikoneisiin, sekä Jira palveluun Atlassianilta. Tämän lisäksi Qvantel tarjosi henkilöstökonsultaatiota eri osa-alueilta. Joka sprintin päätteeksi pidetyissä palavereissa oli aina läsnä itse toimeksiantajan roolissa toimiva Heikki Paananen, senior test manager, mutta osassa palavereissa olivat antamassa palautetta myös Sami Dadu, business transformation strategist ja Ilkka Ruotanen, product manager. Paikalla kävi myös Qvantelin testitiimistä testaaja Jani Joensuu neuvomassa Robot Frameworkin käytössä.     
 
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
 * ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
 
 ##3.1.	Ongelmat suunnittelussa
+
+Ongelmia suunnitteluvaiheessa oli lähinnä vain hetkellisesti. Hetkellinen ongelma oli epävarmuus kuka maksaa toimeksiantajan haluamien maksullisten palveluiden käytön. Ongelma kuitenkin ratkesi sillä, että Qvantelin puolelta suostuttiin rahoittamaan projektin kustannukset. 
+
+Myös eri ohjelmien versioiden yhteensopivuus tuotti hetkellisesti ongelmia. Esimerkiksi drupalin moduuleissa rajapinnat cassandra-tietokantaan olivat vanhentuneita ja valmiin sääntökonemoduulin käyttö olisi edellyttänyt drupalin vanhempien versioiden käyttöä. Ongelmat ratkaistiin kuitenkin tekemällä oma cassandra-rajapinta ja sääntökone ja hylättiin valmiit ratkaisut.
+
 ##3.2.	Ongelmat toteutuksessa
+
+Toteutuksen aikana ongelmaksi muodostui lähinnä eräs tietty toimeksiantajan toivoma feature, jonka tuli seurata webstoren käyttäjän selausnopeutta sivulta sivulle webstoren sisällä. Piti siis mitata sivulla vierailun kesto ja nopeiden sivunvaihtojen määrä, jolloin tietyn määrän jälkeen nopeita sivun vaihtoja käyttäjälle laukaistaisiin aputoiminto. Tästä onnistuttiin tekemään toimiva prototyyppi JAMKin labranetin student palvelimelle, mutta sen implementointi drupaliin aiheutti ensin päänvaivaa. Lopulta kun se saatiin ajamaan drupalin päällä, kävi ilmi ettei kyseinen lähestymistapa toimi drupalin kanssa drupalin rakenteesta johtuen. Ratkaisu ei siis toiminut luotettavasti. Toimeksiantajaa konsultoitiin ja kyseinen user story tiputettiin prioriteetissa "jos on aikaa"-tasolle. Lopulta ko. user story jäi aikataulun ulkopuolelle ja vaihtoehtoinen ratkaisu jäi toteuttamatta.
+
+Toinen mainittava ongelma oli testausympäristössä testien ajamaan saaminen. Ongelmaa ratkottiin pitkään omin voimin ja myös JAMKin henkilöstön avulla. Ongelma ratkesi lopulta ympäristön uudelleenasennuksella palvelimen root-käyttäjälle. Ongelman ydin oli ilmeisesti käyttöoikeuksissa. 
+
 ##3.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
+
+Riskianalyysissä määritellyistä riskeistä toteutui ainoastaan yksi, eli projektitiimin jäsenen sairastuminen. Se ei kuitenkaan lopulta aiheuttanut viivästymistä tai edes resurssien uudelleen ohjaamista. Sairastunut henkilö suoriutui tehtävistänsä sairastumisesta huolimatta hyvin.
 
 # 4.	YHTEENVETO
 ## 4.1.	Keskeiset opit
