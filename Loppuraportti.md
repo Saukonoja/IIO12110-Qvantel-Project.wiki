@@ -79,6 +79,12 @@ Nopean selauksen user-storyn taskeja toteuttaessani jouduin paneutumaan ajaxin, 
 
 Kaikista eniten opin projektipäällikön roolissa projektin rakenteen ylläpitämisestä ja toteuttamismetodeista. Paneuduin Agilen teoriaan, etenkin scrumiin, kanbaniin ja scrumbaniin. Projektin ohella tehtiin yritysvierailuja, jossa pääsin kyselemään heidän toteutusmalleistaan esim Firstbeatilta ja Tiedolta. Sain myös erinomaista näkemystä Qvantelin tavasta toteuttaa ohjelmistoprojekteja. Syystä, että he toteuttavat projektinsa myös scrumbanilla, he halusivat meidän toteuttavan tämän projektin myös sitä käyttäen. Jiran projektirakenne oli siis 4 kahden viikon sprinttiä kanbanin backlogia ja user-storyjä käyttäen. Sain arvokasta kokemusta userstoryjen kirjoittamisesta toimeksiantajan kuvailemien haluttujen featurejen pohjalta ja jälleen user-storyjen purkamisesta teknisiksi taskeiksi. Taskit tuli taas pisteyttää, johon yhdessä palaverissa käytettiinkin planning pokeria, joka olikin erinoimaista kokemusta työmäärien arvioinnista. Taskien kuvaaminen, mitoittaminen ja delegointi oli mielenkiintoista ja kaiken kaikkiaan koko tästä kokemuksesta heräsi mielenkiinto pyrkiä kohti uralla kohti product ownerin, scrum masterin, product managerin tai projektipäällikön rooleja.
 
+Omasta mielestäni projektista opitut best practices ovat kaikien paikallaolo ja etätyön välttäminen jos mahdollista. Kommunikointi on nopeaa, vaivatonta ja viiveetöntä kaikkien ollessa samassa tilassa. Motivaatio työskentelyyn on omalta kohdaltani parempi ryhmän parissa työskennellessä. 
+
+Testausta kannattaa olla paljon ja se kannattaa olla regressiivistä. Testauksen pohjalta huomattiin paljon bugeja, joita ei normikäytössä olisi mitä todennäköisimmin huomattu. Testiympäristö kannattaa olla myös erillinen tuotantoympäristöstä. Teimme testausta myös suoraan tuotantopalvelimelle, joka aiheutti paikoin melkoista kaaosta kehityksessä. 
+
+Asiakkaan kanssa kannattaa pitää sprintin päätteeksi aina palaveri valmiiksi tulleen sprintin tuloksista ja alkavan sprintin tavoitteista. Sprintteihin kannattaa mitoittaa 1-2 user storya kertaa tiimin kehittäjien määrä. User storyjen pisteytys tulisi olla samaa kokoluokkaa ja isoja storyja kannattaa pilkkoa pienempiin. Asiakkaaseen kannattaa olla myös auki jokin kanava. Itse käytimme slackiä, joka tuntui toimivan hyvin. Kannattaa käyttää sitä, mikä on asiakkaalle itselleen kätevin.
+
 ## 4.2.	Itsearviointi
 * Arvioikaa seuraavia:
 
