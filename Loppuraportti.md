@@ -115,11 +115,11 @@ Ryhmä toteutti omana työnään drupalin ja cassandra-kannan välisen rajapinna
 
 Kokonaisuudessaan projektissa tehty työ vaati ekstensiivistä php, cassandra-query, ja robot fw testaus-syntaksin osaamista. Ympäristöjen pystyttäminen ja käyttäminen vaati hyvää tuntemusta linux-järjestelmistä ja toiminnasta. Paikoin vaadittiin myös javascript ja ajax osaamista. Aivan uutena asiana mukaan tuli Jira, joka ei vaatinut teknistä osaamista, mutta vaati orientaatiota ja teoriaa projektinkulun seurannasta ja Agile-toteutusmalleista, etenkin scrumbanista.
 
-
+Koska yhtä lukuunottamatta kaikki toimeksiantajan haluamat featuret tuli toteutettua ja aikataulun mukaisesti käyttäen toimeksiantajan haluamaa scrumban mallia ja siihen tehtyä suunnitelmaa, arvioisimme ryhmän suoriutumisen erinomaiseksi. 
 
 •	toisten työ (esim. tukiryhmätoiminta)
 
-Valmiiden palveluiden käyttöä ja Qvantelin henkilöstöltä tullutta ohjausta ja palautetta lukuunottamatta projektiin ei tullut tuki- tai sidosryhmistä muuta, kuin virheenkorjausapua testiympäristön asennuksen kanssa. 
+Valmiiden palveluiden käyttöä ja Qvantelin henkilöstöltä tullutta ohjausta ja palautetta lukuunottamatta projektiin ei tullut tuki- tai sidosryhmistä muuta kuin virheenkorjausapua testiympäristön asennuksen kanssa. 
 
 •	resurssien hyödyntäminen (mitkä ovat teidän resurssinne?)
 
