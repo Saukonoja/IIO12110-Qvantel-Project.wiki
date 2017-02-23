@@ -67,6 +67,14 @@ Mikko Huuhka:
 
 Janne Hakala:
 
+Oppimiani asioita olivat erityisesti Drupal sekä PHP osaamisen syventäminen, koska käytännössä koko projektin ajan tein pelkästään asioita, jotka tapahtuvat Drupalin kautta ja tulevat näkyviin loppukäyttäjälle selaimeen. 
+Mielestäni saavutin hyvin asettamani tavoitteet tälle kurssille. Vaikeimpia haasteita ja kauhua herättäviä asioita olivat Drupalin haltuun ottaminen ja sen hallitseminen, koska käytännössä Drupal oli yksinomaan minun vastuullani ja minun tuli osata käyttää sitä kaikista parhaiten, jotta kaikki halutut ominaisuudet saadaan toteutettua. 
+Vielä ennen vuoden vaihdetta yritin oppia Drupalista asioita YouTube –videoiden avulla, mutta ne olivat niin yleispäteviä, että ainut oikea vaihtoehto oli alkaa opiskella Drupalin virallista dokumentaatiota siitä, miten tietyt toiminnot tulee tehdä Drupaliin. Niin kuin jokaisessa uudessa asiassa on omat niksinsä, niin myös Drupalissa on poikkeuksena se, että Drupalin omia ratkaisuja on valtavat määrät. Enkä tarkoita, että ne olisivat huonosti alun perin tehtyjä, vaan sitä että niiden sisäistäminen oli erittäin haastavaa, koska minulla ei ollut ennalta mistään vastaavasta kokemusta.
+Kuten sanonta kuuluu: ”tekemällä oppii”, niin se päti myös tässä projektissa. Ei näitä asioita voi oppia muuta kuin itse naputtelemalla ja tekemällä virheitä tarpeeksi monta kertaa. Oma kehityskulkuni tämän koulun aikana on ollut koko ajan noususuhdanteinen ja näkisin, että tämä projekti oli valtavana ponnahduslautana suoraan työelämään, koska juuri samojen asioiden kanssa painitaan oikeissakin töissä. Projektin myötä käsitykseni projektityöskentelystä on parantunut ja osaan paremmin tehdä töitä ryhmän mukana sekä ottaa huomioon muiden heikkoudet sekä vahvuudet. Uskon olevani hyvä tiimipelaaja ja edistän positiivisesti ryhmän toimintaa. Autan ryhmääni halutun lopputuloksen saavuttamiseen sekä omalla työpanoksellani että olemalla aktiivisesti mukana sekä heittelemällä omia parannusehdotuksia ja ideoita ilmoille.
+Mielestäni projektityöskentely omalta kohdaltani onnistui parhaiten olemalla läsnä. Kokeilimme muutamia kertoja etäpäiviä, mutta näkisin että työteho kärsi tästä liikaa. Olemalla samassa tilassa toteuttamassa projektia on muut ryhmän jäsenet lähellä ja heiltä voi nopeasti pyytää apua tai kysyä, miten tämä ominaisuus haluttiin toteuttaa?
+ Kaiken kaikkiaan mielestäni projekti onnistua aluksi suunnitellulla tavalla ja mitään suuria riskejä ei missään vaiheessa projektia ilmaantunut. Kaikki projektiryhmän jäsenet hoitivat omat vastuualueensa kunnialla loppuun saakka ja uskon voivani sanoa kaikkien osapuolten puolesta, että lopputulos on halutun lainen.
+
+
 Timo Saukonoja:
 
 Aleksi Tommila:
