@@ -90,16 +90,57 @@ Asiakkaan kanssa kannattaa pitää sprintin päätteeksi aina palaveri valmiiksi
 
 ### 4.2.1.	Ryhmätyö
 •	projektipäällikkyys (ei henkilöön kohdistuvaa, vaan yleisemmällä tasolla)
+
+Ne yliajouhkaukset oli vaan leikkiä! ^o^' t:projektiliidu
+
 •	erilaisuuden hyödyntäminen
+
+Ryhmätyössä otettiin vastuiden jakamisessa huomioon kaikkien omat mielenkiinnon kohteet. Vastuiden jako suijui käytännössä hyvin helposti, kaikilla oli eri kiinnostuksen kohteet joihin projektin eri osa-alueet jakautuivat tasaisesti. Projektin läpi alussa tehty jako tuntui luontevalta, eikä siihen ollut tarvetta puuttua projektin kuluessa.
+
 •	ongelmanratkaisu (ei pelkästään teknisten ongelmien ratkaisemista, viestintä ym.)
+
+Ongelmat viestinnässä välitettiin tekemällä yhdeksänkymmentäprosenttisesti töitä samassa tilassa ja kontaktoimalla toimeksiantajaa isommista ongelmista. Toimeksiantajaan kanssa pidettiin palaveri jokaisen sprintin päätteksi, jossa katselmoitiin viimeisen sprintin aikana tehdyt tuotokset ja suunniteltiin seuraavan sprintin tavoitteet. Loput kymmenen prosenttia kommunikaatiosta tehtiin slack- ja whatsapp-viestimiä käyttäen. Kommunikaatio oli projektin läpi ongelmatonta ja toimivaa.
+
+Teknisiä ongelmia ratkaistiin ryhmänä ja paikoin myös käyttämällä JAMKista löytyvää ulkoista osaamista. Ryhmä onnistui kuitenkin käytännössä omin voimin ratkaisemaan kaikki koodiongelmat. Yhtä user storyä lukuunottamatta kaikki featuret tuli toteutettua omatoimisesti. Toimeksiantaja määritteli poisjääneen featuren minimaaliseksi prioriteetiksi, eikä kokenut sen olevan projektin mittakaavassa ongelma.
+
+Kaikenkaikkiaan ongelmanratkaisu ryhmän kesken oli suoraviivaista ja tehokasta.
+
 •	työnjako ja tehtävien hallinta
+
+Työt jaettiin vastuualuiden mukaisesti. Timolle cassandra-kanta ja sitä koskevat funktiot. Jannelle drupalin niksit ja UI:n toteutus. Mikolle testausympäristön pystytys, testien kirjoittaminen ja ajaminen ja Aleksille projektin rakenne ja sääntökoneen toteutus. Tehtäviä hallinnoitiin Jiraan listattujen user-storyjen ja taskien avulla. 
+
 •	ryhmän oma työ 
+
+Ryhmä toteutti omana työnään drupalin ja cassandra-kannan välisen rajapinnan, drupalin päälle oman webstoremoduulin php:llä, oman sääntökoneen php:llä, omat tuotanto- ja testiympäristöt AWS:n virtuaalikoneille ja omat testitapaukset & skriptit. 
+
+Kokonaisuudessaan projektissa tehty työ vaati ekstensiivistä php, cassandra-query, ja robot fw testaus-syntaksin osaamista. Ympäristöjen pystyttäminen ja käyttäminen vaati hyvää tuntemusta linux-järjestelmistä ja toiminnasta. Paikoin vaadittiin myös javascript ja ajax osaamista. Aivan uutena asiana mukaan tuli Jira, joka ei vaatinut teknistä osaamista, mutta vaati orientaatiota ja teoriaa projektinkulun seurannasta ja Agile-toteutusmalleista, etenkin scrumbanista.
+
+
+
 •	toisten työ (esim. tukiryhmätoiminta)
+
+Valmiiden palveluiden käyttöä ja Qvantelin henkilöstöltä tullutta ohjausta ja palautetta lukuunottamatta projektiin ei tullut tuki- tai sidosryhmistä muuta, kuin virheenkorjausapua testiympäristön asennuksen kanssa. 
+
 •	resurssien hyödyntäminen (mitkä ovat teidän resurssinne?)
+
+
+
 •	ohjaus ja sen käyttö (mitä muutakin kuin oma ohjaaja?)
+
+
+
 •	ryhmäprosessi (ryhmällä eri kehitysvaiheita (joukko, klikki, ME, tiimi), miten kehittynyt?)
+
+
+
 •	kriisit ja niistä selviäminen 
+
+
+
 •	oman työn kriittinen kehittäminen	
+
+
+
 
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
 •	suunnitelmat
