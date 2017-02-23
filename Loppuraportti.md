@@ -29,7 +29,9 @@ Sprintti 0 oli luonnollisesti ympäristön pystystykseen kokonaisuudessaan. Täm
 
 Sprintissä 1 luonnosteltiin ensimmäiset featuret, verkkokaupan selausominaisuudet, tuoteryhmät ja tuotteiden näyttäminen cassandra-kannasta ja ensimmäiset kohdennetut mainokset. Sääntökone aloitettiin high-priority asiakkaiden määrittelyllä. 
 
-Sprintissä 2 toteutettiin kielenvaihto venäjään niin drupalille kuin tuotteille, lisättiin ostoskori, tuotteiden lisääminen ja poistaminen UI:sta, sääntökoneen sääntöjen enablointi ja disablointi UI:sta, mainoksien kohdentaminen käyttöjärjestelmän perusteella ja lokaation perusteella, yhdistelmäsegmentointi sääntökoneelle ja tuotteiden esittelyjärjestyksen muutokset sääntökoneen perusteella.    
+Sprintissä 2 toteutettiin kielenvaihto venäjään niin drupalille kuin tuotteille, lisättiin ostoskori, tuotteiden lisääminen ja poistaminen UI:sta, sääntökoneen sääntöjen enablointi ja disablointi UI:sta, mainoksien kohdentaminen käyttöjärjestelmän perusteella ja lokaation perusteella, yhdistelmäsegmentointi sääntökoneelle ja tuotteiden esittelyjärjestyksen muutokset sääntökoneen perusteella. 
+
+Sprintti 3 oli pituudeltaan vain puolikas, eli viikon mittainen. Sinä aikana esiteltiin toimeksiantajalle feature-valmis toteutus ja sovittiin toteutettava dokumentaatio. Viikko käytettiin bugikorjauksiin ja teknisen-, sekä loppudokumentaation kirjoittamiseen.    
 
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
 * ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
