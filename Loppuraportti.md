@@ -78,7 +78,7 @@ Projektin myötä käsitykseni projektityöskentelystä on parantunut ja osaan p
 
 Mielestäni projektityöskentely omalta kohdaltani onnistui parhaiten olemalla läsnä. Kokeilimme muutamia kertoja etäpäiviä, mutta näkisin että työteho kärsi tästä liikaa. Olemalla samassa tilassa toteuttamassa projektia on muut ryhmän jäsenet lähellä ja heiltä voi nopeasti pyytää apua tai kysyä, miten tämä ominaisuus haluttiin toteuttaa?
 
-Kaiken kaikkiaan mielestäni projekti onnistua aluksi suunnitellulla tavalla ja mitään suuria riskejä ei missään vaiheessa projektia ilmaantunut. Kaikki projektiryhmän jäsenet hoitivat omat vastuualueensa kunnialla loppuun saakka ja uskon voivani sanoa kaikkien osapuolten puolesta, että lopputulos on halutunlainen.
+Kaiken kaikkiaan mielestäni projekti onnistui aluksi suunnitellulla tavalla ja mitään suuria riskejä ei missään vaiheessa projektia ilmaantunut. Kaikki projektiryhmän jäsenet hoitivat omat vastuualueensa kunnialla loppuun saakka ja uskon voivani sanoa kaikkien osapuolten puolesta, että lopputulos on halutunlainen.
 
 
 ###Timo Saukonoja:
