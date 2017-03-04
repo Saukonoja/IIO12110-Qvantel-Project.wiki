@@ -65,6 +65,15 @@ Riskianalyysissä määritellyistä riskeistä toteutui ainoastaan yksi, eli pro
 
 ###Mikko Huuhka:
 
+Toimin projektissa testaajana. Varsinaista testiosaamista ei hirveästi ollut, mutta syy valintaan oli yksinkertaisesti se että itseäni kiinnostaa tietoturva, ja tässä positiossa olisin luultavasti kaikkein lähinnä sitä samaa ajattelumallia kuin tietoturvahommissa, ja olihan se mahdollista toteuttaa tietoturvatestejä myös, jotka nyt kuitenki jäivät tekemättä. Toimin pääosin Robot frameworkin parissa, jota pyöritettiin jenkins palvelimella. Apunani WebUI testauksessa oli Selenium2Library ja FakerLibrary. Asiakas pyysi meitä toteuttamaan ajastetun testauksen joka toteutettiin hyödyntämällä jenkinsin jobien ajastusta. Mietimme myös että olisimme liittäneet Jiran Jenkinsiin jolloin olisimme suoraan voineet tehdä issueita kun testit failaavat.
+
+Tämä projektityö opetti minulle paljon. Tämä oli minulle ensimmäinen varsinainen projektikurssi, jossa hyödynnettiin ns. projektityökaluja, kuten jira. 
+Pääosin työskentelimme koulun projektitilassa, mutta pidimme myös etäpäiviä joissa tuli huomattua kommunikoinnin helppous kun työskentelimme samassa tilassa. Kommunikointi ja tarvittavat muokkaukset toimivat huomattavasti nopeammin kun olimme samassa tilassa työskentelemässä kuin se että pidimme etäpäiviä ja kommunikoimme esimerkiksi slackin tai watsappin avulla. Huomasin myös miten tärkeää on kunnollinen testaus. Opin myös sen miksi erillinen testiympäristö on tärkeää. Yritimme aluksi toteuttaa testausta "varsinaiseen tuotteeseen", mikä aiheutti melkoisia ongelmia. Eteen tuli ongelmia sen takia koska koodi muuttui kokoajan, ja tuli huomattua että testatessa testit rupesivat failaamaan koska koodi oli muuttunut. Ei voinut olla varma milloin minä olin tehnyt virheen testiscriptiä kirjoittaessa ja milloin syy oli se että koodi oli muuttunut.
+
+Mielestäni haastavaa projektissa oli se, että tietyn ominaisuuden kehitys ja testaus on vaikeaa mahduttaa samalle sprintille. Koska ominaisuuden koodaaminen voi viedä suuren osan sprintin ajasta, voi testausaika jäädä hyvin pienelleen. Robot framework tuotti myös ongelmia. Joskus sen käyttäytyminen oli outoa, koska tietyt testit eivät jostain syystä menneet läpi kuin 80% kerroista, mikä ihmetytti minua. Syy luultavammin testikohteessa.
+
+
+
 ###Janne Hakala:
 
 Oppimiani asioita olivat erityisesti Drupal sekä PHP osaamisen syventäminen, koska käytännössä koko projektin ajan tein pelkästään asioita, jotka tapahtuvat Drupalin kautta ja tulevat näkyviin loppukäyttäjälle selaimeen. 
