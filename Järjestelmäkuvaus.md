@@ -1,5 +1,5 @@
 
-## Drupal:
+## Järjestelmä:
 
 Käytimme projektin toteutukseen valmista CMS –järjestelmää Drupalia ja sen versiota 7. Projektin alustana toimii 2 kpl Amazon Web Servicen EC2 Ubuntu Server 16.04 instanssia. Varsinainen sivusto löytyy 'Drupal' nimiseltä serveriltä ja kopio varsinaisesta sivustosta sekä Jenkins löytyvät 'Jenkins' nimiseltä serveriltä toimien testiympäristönä. Cassandra on asennettu molemmille servereille, joista 'Drupal' serverillä toimii ensisijainen node, jonka tiedot replikoituvat 'Jenkins' serverillä olevaan nodeen.
 
