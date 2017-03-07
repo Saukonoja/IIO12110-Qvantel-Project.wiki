@@ -85,6 +85,22 @@ Asiakas myös toimi mielestäni hienosti, ja tarjosi meille mahdollisimman paljo
 
 ###Timo Saukonoja:
 
+Vastasin projektin aikana tietokannasta, sen suunnittelusta, toteutuksesta ja Cassandran ja Php:n välisestä rajapinnasta. Kokemusta Apache Cassandran käytöstä minulla oli ennen projektia n. 50 tuntia joten alkuun pääseminen sen kanssa ei tuottanut hankaluuksia. 
+
+Cassandran rajapintojen toteutukseen löytyy valmiita kirjastoja usealla eri kielellä ja yleensä niiden käyttö on helppoa, joten minulle tuli suurena yllätyksenä kun saatavilla olevien Php kirjastojen käyttöönotto osoittautui todella hankalaksi. Tämä ongelma oli myös kriittinen siinä mielessä, että Cassandra lukeutui toimeksiantajan vaatimiin teknologioihin. Ongelman ydin oli käyttämämme Datastax Php-Driver kirjaston asennus sillä se tarvitsi useita eri ajureita toimiakseen ja ohjeet olivat hyvin vajaavaiset. Sain kuitenkin rajapinnan toimimaan ja vieläpä Drupalissa asti ja tästä opittiin, että saatavilla olevat ohjeet eivät aina ole step by step ja josksu tietoa joutuu hankkimaan syvemmältä ja useammilta (jopa kahdeksalta) eri sivulta jotta päästään haluttuun lopputulokseen.
+
+Tämä kappale on hieman tekninen, mutta kuvastaa erittäin hyvin mitä uutta oppia tuli tietokannoista. Projektin aikana opiskelin paljon eri saatavilla olleista lähteistä Cassandran tietokannan mallentamisesta, taulujen luomisesta ja siitä miten se tehdään oikein ja mahdollistaen tehokkaan lukemisen ja kirjoituksen kantaan. Tavallisesta SQL kantaa mallinnettaessa puhutaan normalisoinnista eli relaatioita ja avainpareja käyttäen pyritään minimoimaan saman datan tallentaminen useaan kertaan eri paikkoihin ja näin säästämään kovalevytilaa. Suurissa tietokannoissa tämä tarkoittaa monimutkaisia kyselyjä, jotka syövät laskentatehoa. Cassandrassa tämä ajattelu käännetään melkein täysin päälaelleen ja puhutaan denormalisoinnista. Tämä tarkoittaa, että sama data saa esiintyä niin monessa eri taulussa kuin on tarpeen tehokkaan kyselyn luomiseksi. Tämä malli vie huomattavasti SQL:ää enemmän kovalevytilaa, mutta säästää huomattavasti laskentatehoa.
+
+Projektin aikana taulujen rakenne muuttui muutamaan otteeseen kun sivuston sisältö tarkentui ja esimerkiksi segmentointi muuttui, mutta tämä ei sinällään hidastanut tai hankaloittanut taulujen luonti on nopeaa ja kyselyyn laitetaan vain hieman tekstiä lisää. Yksi suurimpia haasteita taulujen suhteen oli perus CRUD rakenteen luominen verkkokaupalle. Cassandra mahdollistaa kyllä rivien päivittämisen, mutta ei rivien sisältämien avainkenttien päivittämistä. Silti tehokkaiden kyselyjen luomiseksi avainkenttinä täytyy käyttää jotain tunnistettavaa meidän tapauksessamme esimerkiksi tuotteissa avaimina kategoria ja tuotteen nimi. CRUD ratkaistiin siis siten, että mikäli avainkenttien tietoja täytyi päivittää koko rivi poistettiin ja tilalle luotiin uusi uusilla tiedoilla.
+
+Hyväksi havaittuja toimintapoja olivat ainakin tiimityöskentely samassa tilassa ja sopiminen funktioiden ja muuttujien nimeämiskäytänteistä. Projektin aikana kokeilimme muutamia etäpäiviä, joista osa jäi tehottomammiksi, mutta muistan ainakin yhden etäpäivän jonka aikana projekti kulki hyvin eteenpäin ja kommunikaatio sujui aika miellyttävästi Slackilla. Mahdollisesti harjoittelemalla ja koordinoimalla etäpäivät paremmin, tehokkuus olisi voinut lähennellä samassa tilassa työskentelyä.
+
+Opintojakso oli mielestäni järjestetty hyvin koulun puolesta. Opettajia oli riittävästi ja tukea sai tarvittaessa. Ainoana parannettavana asiana tulee mieleen tilojen venkslaaminen vuoden vaihteessa, mutta tiedän koulun tämän hetkisen tilan asian suhteen johon nähden tilatkin oli hoidettu mainiosti.
+
+Toimeksiantaja toimi hienosti. Tehtävänanto oli selkeä, jättäen vapautta suunnitteluun. Ohjaus oli johdonmukaista, palaute selkeää ja yrityksen edustajat vaikuttivat aidosti kiinnostuneilta tuotoksestamme.
+
+Kaikinpuolin mukava ja onnistunut projekti. Tällaisia vaan mahdollisimman paljon tuleville opiskelijoille.
+
 ###Aleksi Tommila:
 
 Vastuullani oli  sääntökone, projektipäällikköys, projektinhallinta jiraa käyttäen, sekä lopulta epäonnistunut nopean selauksen seuranta ja aputoiminnon laukaisu. '
