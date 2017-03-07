@@ -172,3 +172,198 @@ Funktio, joka poistaa valitun tuotteen ostoskorista.
 
      function checkout(){}
 Funktio, jolla suoritetaan tuotteiden osto verkkokaupassa.
+
+## Luokat
+
+## Cassie
+
+     public function connect()
+
+Funktiossa määritetään Cassandra noden ip-osoite ja keyspacen nimi. Yhdistetään määritetyillä arvoilla Cassandraan.
+
+     public function updateCounter($address)
+
+Funktio päivittää laskuria joka laskeee eri sivujen käyntimääräät. Parametrina otetaan päivitettävän sivun osoite.
+
+     public function getProducts($page_id)
+
+Funktio palauttaa kaikki tuotteiden päivittämiseen tarvittavat tiedot yhdestä kategoriasta. Parametrina kategorian id.
+
+     public function getProductsRu($page_id, $prio)
+
+Funktio palauttaa oliotaulukon tietyn kategorian kaikista tuotteista venäjän kielisellä descriptionilla. Parametrina kategorian ja selaavan käyttäjä priority arvo (tuotteita näytetään vähemmän priority arvon ollessa eri).
+
+     public function getProductsFi($page_id, $prio)
+
+Funktio palauttaa oliotaulukon tietyn kategorian kaikista tuotteista suomen kielisellä descriptionilla. Parametrina kategorian ja selaavan käyttäjä priority arvo (tuotteita näytetään vähemmän priority arvon ollessa eri).
+
+     public function getCategories()
+
+Funktio palauttaa kaikki eri kategoriat. Käytetään dropdownlisteissä, jotka kysyvät kategoria valintaa.
+
+	 public function insertUsersSegment($uuid, $language, $ip_address, $time_zone, $country, $region, $city, $os)
+
+Funktio asettaa uuden rekisteröitymättömän käyttäjän tiedot tietokantaan. Parametrina id:nä käytettävä uuid, user_agentista ja geoip-apista saatavat tiedot.
+
+     public function getProductInfo($category_id, $product_id)
+
+Funktio palauttaa tietyn tuotteen kaikki loppukäyttäjälle esitettävät tiedot. Parametrina kategoria ja tuotteen nimi.
+
+     public function promoteUser($uuid)
+
+Funktio asettaa rekistreöitymättömän käyttäjän priority arvon false = true.
+
+     public function updateVisits($uuid, $page_id)
+
+Funktio päivittää rekisteröitymättömän käyttäjän vierailuja tietyllä sivulla. Parametrina id ja vieraillun sivun nimi.
+
+     public function selectVisits($uuid)
+
+Funktio palauttaa tietyn rekisteröitymättömän käyttäjän vierailujen määrän. Parametrina id.
+
+     public function selectAd($ad_id)
+
+Funktio palautaa linkin mainoskuvalle. Parametrina mainoksen id.
+
+     public function checkForPromotion($uuid)
+
+Funktio palauttaa summan käyttäjän kaikista vierailuista. Parametrina käyttäjän id.
+
+     public function selectUserPriority($uuid)
+
+Funktio palauttaa käytäjän priority arvon. Parametrina käyttäjän id.
+
+     public function updateLanguage($uuid, $language)
+
+Funktio päivittää rekisteröitymättömän käyttäjän kielitiedon. Parametreina id ja kieli.
+
+     public function registerUser($username, $password, $firstname, $lastname, $email, $age)
+
+Funktio lisää uuden rekisteröityvän käyttäjän tiedot tietokantaan.
+
+     public function insertRegisteredInfo($username, $language, $ip_address, $time_zone, $country, $region, $city)
+
+Funktio päivittää käyttäjän tietoja tietokantaan.
+
+     public function updateRegisteredPriority($username, $high_priority)
+
+Funktio päivittää rekisteröityneen käyttäjän priority arvon tietokantaan.
+
+     public function testRegister($username, $password)
+
+Funktio on tavallista rekisteröitymistä kevymepi käytetään debuggauksessa.
+
+     public function testLogin($username, $password)
+
+Funktio on kevennetty versio käyttäjänimen ja salasanan tarkistuksesta kirjautuessa. Hashaukset puuttuvat. Käytetään debuggauksessa.
+
+     public function cartProduct($uuid, $product_id, $price, $image_link)
+
+Funktio lisää tuotteen reskisteröitymättömän käyttäjän ostoskoriin. Parametreina tiedot tuotteesta.
+
+     public function getCartProducts($uuid)
+
+Funktio palauttaa rekisteröitymättömän käyttäjän ostoskorin sisällön. Parametrinä käyttäjän id.
+
+     public function cartRegisteredProduct($username, $product_id, $price, $image_link)
+
+Funktio lisää tuotteen rekisteröityneen käyttäjän ostoskoriin. Parametreina tiedot tuotteesta.
+
+     public function getRegisteredCartProducts($username)
+
+Funktio palauttaa rekisteröitymättömän käyttäjän ostoskorin sisällön. Parametrinä käyttäjän username.
+
+     public function updateCheckout($uuid, $product_id, $amount, $price, $image_link)
+
+Funktio lisää reskisteröitymättömän ostoskorin sisällön ostettujen tuotteiden tauluun ja tyhjentää ostoskoritaulun.
+
+     public function updateRegisteredCheckout($username, $product_id, $amount, $price, $image_link)
+
+Funktio lisää rekisteröityneen ostoskorin sisällön ostettujen tuotteiden tauluun ja tyhjentää ostoskoritaulun.
+
+     public function removeProduct($uuid, $product_id)
+
+Funktio poistaa tuotteen rekisteröitymättömän käyttäjän ostoskorista.
+
+     public function removeRegisteredProduct($username, $product_id)
+
+Funktio poistaa tuotteen rekisteröityneen käyttäjän käyttäjän ostoskorista.
+
+     public function deleteCheckout($uuid, $product_id)
+
+Funktio tyhjentää rekisteröitymättömän käyttäjän ostoskorin.
+
+     public function deleteRegisteredCheckout($username, $product_id)
+
+Funktio tyhjentää rekisteröityneen käyttäjän ostoskorin.
+
+     public function addProduct($category_id, $product_id, $price, $amount, $description_fi, $description_ru, $image_link, $prio, $country_segment)
+
+Funktio lisää uuden tuotteen tietokantaan.
+
+     public function deleteProduct($category_id, $product_id)
+
+Funktio poistaa tuotteen tietokannasta.
+
+     public function updateProduct($category_id1, $product_id1, $category_id, $product_id, $price, $amount, $description_fi, $description_ru, $image_link, $prio, $country)
+
+Funktio 'päivittää' tuotetta. Todellisuudessa se poistaa vanhan rivin ja luo uuden rivin uusilla tiedoilla.
+
+     public function enableRule($rule_name)
+
+Funktio asettaa sääntökoneen säännön voimaan.
+
+     public function disableRule($rule_name)
+
+Funktio kumoaa sääntökoneen säädön voimassaolon.
+
+     public function getSettings()
+
+Funktio palauttaa sääntökoneen sääntöjen tilan.
+
+     public function getRule($rule_name)
+
+Funktio palauttaa yksittäisen säännön tilan.
+
+     public function getUserCountry($uuid)
+
+Funktio palauttaa rekisteröitymättömän käyttäjän kotimaan.
+
+     public function getUserAgent($uuid)
+
+Funktio palauttaa rekisteröitymättömän käyttäjän user agentin sisällön.
+
+     public function getAmount($uuid)
+
+Funktio palauttaa rekisteröitymättömän käyttäjän ostoskorissa olevien tuotteiden määrän.
+
+     public function getRegisteredAmount($username)
+
+Funktio palauttaa rekisteröityneen käyttäjän ostoskorissa olevien tuotteiden määrän.
+
+     public function checkIfUserExists($username)
+
+Funktio palauttaa annetun parametrin mukaisten käyttäjänimien määrän(0 tai 1).
+
+     public function getPurchases($username)
+
+Funktio palauttaa rekisteröityneen käyttäjän ostetut tuotteet.
+
+     public function getSingleProduct($category_id, $product_id)
+
+Funktio palauttaa yksittäisen tuotteen kaikki tiedot.
+
+
+## RuleEngine
+
+     public function init($visits, $os, $location, $language)
+
+Funktio palauttaa taulukon joka sisältää noudatettavat säännöt.
+
+     public function SegmentTargeting($settings, $visits, $os, $location, $language)
+
+Funktio palauttaa taulukon joka sisältää noudatettavat säännöt.
+
+     public function getSettings()
+
+Funktio palauttaa taulukon joka sisältää sääntöjen voimassaolotiedot.
