@@ -192,6 +192,9 @@ Ryhmä kokee kuitenkin, että projektiryhmän antama palaute ja krtikiikki omast
 
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
 •	suunnitelmat
+
+Projektin suunnitteluvaiheessa syyslukukautena 2016 lähinnä palaveroitiin toimeksiantajan kanssa ja 
+
 •	mitä tehty?
 •	mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
 •	mitä päivitetty ja miksi?
