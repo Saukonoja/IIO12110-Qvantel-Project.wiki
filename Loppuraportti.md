@@ -259,26 +259,72 @@ Arvio: Jiran osalta erinomainen, muun prosessin dokumentaatio mm. muistiot vält
 
 •	projektiprosessin hallinta
 
+Suunniteltiin käytettävän jiraa ja toteutuksessa käytettiin jiraa. Koko scrumbanin sprinttirakenne, user-storyt, taskit ja hyväksyntätestit löytyvät sieltä.
 
+Arvio: erinomainen. 
 
 ### 4.2.3.	Vuorovaikutus
 •	yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
+
+Sidosryhmät olivat Qvantel ja JAMK. Yhteydenpito sidosryhmiin tehtiin slackin kautta ja säännöllisissä palavereiden avulla. Palavereita pidettiin per sprintti Paanasen kanssa ja JAMKin kanssa ohjaajat käväisivät projektitiloissa kyselemässä kuulemisia plus sitten satunnainen projektipäälliköiden palaveri. 
+
+Arvio: vuorovaikutuksessa ei missään vaiheessa mitään ongelmia. Arvio erinomainen.
+
 •	tiedonhankinta (toimeksiantajalta tiedon saaminen)
+
+Palavereissa käytiin läpi käytännössä kaikki suurempi tiedonvälitys. 
+
 •	haastattelut ja niiden valmistelu, toteutus ja tiedon jalostus
+
+??? ei toteutettu mitään varsinaisia haastatteluita. Palaverit olivat avointa dialogia mistä kirjoitettiin ylös vain muistiinpanot. 
+
 •	tiedottaminen
-•	asiakasorganisaatiossa
+
+Tiedottaminen tehtiin släkin kautta kaikille sidosryhmille. Ei ongelmia.
+
 •	erityiskohderyhmät
-•	ammattikorkeakoululle
+
+Ei erityiskohderyhmiä.
+
 •	muut kohteet ja mediat (jos näkynyt esim. lehdissä, messuilla tms.)
+
+Ei muita kohteita eikä medioita.
+
 •	johtoryhmätyöskentely (valmistautuminen, tavoitteiden saavuttaminen, läpivienti)
-•	tehtävän kehittäminen ja rajaukset 
+
+Projektiryhmä ei tunnusta tai hyödyntänyt mitään varsinaista johtoryhmää. Kaikki valmistautuminen, tavoitteihin pyrkimys ja läpivienti suunniteltiin ja tehtiin tasaväkisenä keskusteluna projektiryhmän ja toimeksiantajan kesken.
+
+•	tehtävän kehittäminen ja rajaukset
+
+Projektiin tehtiin minimaalisia rajauksia alkuperäisestä toimeksiannosta teknologioiden toimintaperiaatteen selvittyä ympäristön pystytyksen jälkeen. Todettiin ettei drupalin sisäistä tietokantaa voida kääntää cassandra kantaan rakentamatta koko druaplia alusta kokonaan uudestaan.
+
 •	miten tehty?
+
+Palaverissa keskustellen.
+
 •	kenen esityksestä ja millä tiedoilla?
+
+Projektiryhmän esityksestä ja perehtymällä drupalin toimintaan. 
+
 •	tukiryhmätoiminta (tiedon saaminen, asiantuntijoiden hyödyntäminen)
+
+Slackin kautta ja palavereissa. Nelimarkka ja Qvantelin testaaja olivat avustamassa spesifien ongelmien kanssa.
+
 •	”fiilis” ja sen syyt (jos ”alavireinen”, niin kuinka parannettu?)
+
+Fiilis ollut korkealla etenkin kevätlukukauden alusta asti kun päästiin tekemään dokumentaation sijasta oikeita töitä. Kaikilla oli omat vastuut ja roolit ja jirasta oli helppo ja mukava seudata tavoitteiden toteutumista aikataulussa. Toimeksiantajalta saatiin jatkuvasti hyvää palautetta, kiitosta ja lisää tehtävää. Kaikenkaikkiaan projekti toteutettiin erinomaisessa hengessä ja projektiryhmä toimi kuin hyvin öljytty kone. 
+
 •	toisten työkiireiden huomioiminen yhteydenpidossa (ennakointi, matkat ym.)
+
+Menoista ja aikatauluista ilmoitettiin normaalisti slackin tai whatsappin avulla, palavereissa tai muutoin vain paikalla ollessa. Menot ja kiireet eivät aiheuttaneet ylimääräistä suunnitelmallisuutta, koska niitä ei oikeastaan ollut. 
+
 •	yhteydenpitovälineiden käyttö (mikä on järkevä väline eri tilanteisiin, palaverit kallista ajankäyttöä)
+
+Slack ja whatsapp, muutoin palaverit.
+
 •	vuorovaikutuksen tuloksellisuus (Jory, sähköposti, muut)
+
+???
 
 ### 4.2.4.	Asenne
 •	tehtävään 
