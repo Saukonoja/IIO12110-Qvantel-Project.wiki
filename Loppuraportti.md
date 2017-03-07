@@ -199,14 +199,30 @@ Se mitä ei suunniteltu, on kooditason arkkitehtuuria tai luokkakaavioita. Asian
 
 •	mitä tehty?
 
-Tehtiin projektisuunnitelma ja riskienhallintasuunnitelma
+Tehtiin projektisuunnitelma, riskienhallintasuunnitelma, testaussuunnitelma, ajanseurantadokumentti (myöhemmin vaihdettu toggl-palveluun), alustava vaatimusmäärittely, varsinainen vaatimusmäärittely, esisopimus ja varsinainen sopimus. 
 
 Projektin rakenne suunniteltiin per sprintti Jiraan scrumbania hyödyntäen. Sinne kirjoitettiin user-storyt ja ne purettiin auki taskeiksi. Taskit assignattiin tiiminjäsenille sen mukaan kenen toimialueelle ne kuuluivat parhaiten. 
 
 •	mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
+
+Projektin arjessa valvottiin ja muokattiin lähinnä vain ajanseurantaa ja Jiran scrumbania. User-storyjä tuli lisää, taskeja siirreltiin, assignattiin, merkattiin tehdyksi, siirreltiin sprintistä toiseen, sprinttejä completattiin, kirjattiin ja suoritettiin hyväksyntätestejä. Jira oli siis päivittäin käytössä ja eli jatkuvasti.
+ 
 •	mitä päivitetty ja miksi?
+
+Riskienhallintasuunnitelma päivitettiin kertaalleen. Ajanseurantaa on päivitetty jatkuvasti toggl-palvelussa. Jiraa päivitettiin lähes päivittäin koska projektin hallinta toteutettiin scrumbanina ja taskien elämänkaarta tuli päivittää päivittäin.
+
 •	miten hyvin tehty?
+
+Subjektiivinen käsite miten hyvin dokumentaatio on tehty. Kaikki tarvitut dokumentit on toteutettu ja ainakin toimeksiantaja on ollut tyytyväinen, eikä ohjaajiltakaan ole tullut huonoa palautetta laadusta tai laajuudesta. 
+
 •	resurssien hallinta
+
+Projektille tehtiin repositorio githubiin, jossa on ylläpidetty backuppeja tärkeistä filuista. Kaikki dokumentaatio tehtiin myös kyseisen repositorion wikiin. 
+
+Itse tuotanto sijoitettiin AWS:n virtuaalipalvelimille. Qvantel suorittaa koneiden maksun. 
+
+Qvantelin ja JAMKin henkilöstöresursseihin oltiin yhteydessä slackin kautta ja projektiryhmän kesken whatsappilla. 
+
 •	suunniteltu
 •	valvonta
 •	toteutuminen
