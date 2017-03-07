@@ -1,58 +1,50 @@
 # 1.	JOHDANTO	
-* Loppuraportissa tulee ensisijaisesti vastata kysymyksiin: mitä ja miten tehtiin, miksi tehtiin, missä onnistuttiin, mikä meni pieleen, miksi ja miten ongelmat ratkaistiin ja mitä itse asiassa opittiin.
-* Kerro johdannossa aluksi lyhyesti mihin projektiin tämä dokumentti liittyy, mitä osapuolia projektissa oli mukana (projektin organisaatio) ja mikä on tämän dokumentin tarkoitus ja sisältö
 
 Toteutettiin Qvantelin toimeksiannosta heidän määrämillään teknologioilla ja ominaisuuksilla verkkokauppa. Osapuolina toimivat Qvantel toimeksiantajana, JAMK-sidosryhmänä ja projektiryhmä toteuttajana. Tämän dokumentin tarkoitus on kuvata lyhyesti projektin tarkoitus, sen tulokset ja raportoida toteutuksen aikaiset ongelmat, onnistumiset ja oppimiset.
 
-Qvantelin perspektiivistä valitut teknologiat ja toimeksianto ohjaavat projektiryhmää kohti osaamista niistä teknologioista ja palveluista mitä Qvantel itse tuottaa ohjelmistoyrityksenä asiakkailleen. Tällöin projekti toimii eräänlaisena rekrytointikokeena tai tilaisuutena. Tämä tarkoittaa myös sitä, että projektista valmistuva järjestelmä ei mene käyttöön. Paremminkin projektin tuloksena syntyy rekrytointiin kelpaavia osaajia. 
+Qvantelin perspektiivistä valitut teknologiat ja toimeksianto ohjaavat projektiryhmää kohti osaamista niistä teknologioista ja palveluista, mitä Qvantel itse tuottaa ohjelmistoyrityksenä asiakkailleen. Tällöin projekti toimii eräänlaisena rekrytointikokeena tai tilaisuutena. Tämä tarkoittaa myös sitä, että projektista valmistuva järjestelmä ei mene käyttöön. Paremminkin projektin tuloksena syntyy rekrytointiin kelpaavia osaajia. 
 
 # 2.	TEHTÄVÄ, TAVOITE, TULOKSET
 
 ## 2.1.	Yhteenveto projektin toteumasta
-* Koko projektin toteuma (projektisuunnitelman tavoitteisiin ja tehtäviin peilaten): mitä piti tehdä (eli kertokaa ensin lyhyesti projektin tavoite/tarkoitus), mitä tehtiin (liitteenä voi olla projektin tulosten yhteenveto), miten onnistuttiin
 
-Toteutettavan verkkokaupan tuli pyöriä Drupal-sisällönhallintajärjestelmän päällä. Sisällön ja käyttäjädatan säilömiseen oli käytettävä Cassandra-tietokantaa. Palvelu oli oltava ajastetusti regressiotestattava Robot Frameworkia ja Jenkinsiä käyttäen. Viimeisenä komponenttina verkkokaupan palveluita ja tuotteita tuli kohdentaa käyttäjille sääntökonetta käyttäen. Projektia itseään tuli hallinnoida Atlassianin Jira-palvelua käyttäen.
+Toteutettavan verkkokaupan tuli pyöriä Drupal-sisällönhallintajärjestelmän päällä. Sisällön ja käyttäjädatan säilömiseen oli käytettävä Cassandra -tietokantaa. Palvelu oli oltava ajastetusti regressiotestattava Robot Frameworkia ja Jenkinsiä käyttäen. Viimeisenä komponenttina verkkokaupan palveluita ja tuotteita tuli kohdentaa käyttäjille sääntökonetta käyttäen. Projektia itseään tuli hallinnoida Atlassianin Jira -palvelua käyttäen.
 
 Suunnitteluvaiheessa rajattiin käytettävät teknologiat, tuotteet ja palvelut, mutta ei tehty kooditason suunnitelmia, eikä kaavioita. Suunnitteluun kulunut aika käytettiin teknologioihin ja palveluihin tutustumiseen. Suunnitellut tuotteet (Drupal, Robot, Jenkins, Cassandra, AWS) olivat kaikki käytössä koko toteutusvaiheen. Pois käytöstä jäi geolocator-palvelu, jolla aiottiin saada selville käyttäjän sijainti laitteen IP-osoitteen perusteella. Tilalle tuli helppokäyttöisempi freegeoip-palvelu. 
 
-Toteutunut järjestelmä, on Drupal-CMS:n päällä pyörivä projektiryhmän itse ohjelmoima drupal-moduuli, joka todentaa verkkokaupan perustoiminnallisuudet. Drupal käyttää omiin rakenteisiinsa ja toimintoihinsa sen pakettiin kuuluvaa mysql-tietokantaa. Itse tuote- ja käyttäjädata tallentuu toimeksiantajan haluamaan cassandra-tietokantaan. Käyttäjästä kerätyn datan ja käyttäjän tekemien valintojen perusteella verkkokauppa kohdentaa käyttäjälle erilaisia tuotteita erilaisissa järjestyksissä, sekä kohdentaa erilaisia mainoksia riippuen sijainnista ja käytettävästä laitteesta. Koko kokonaisuutta regressiotestataan ajastetusti Robotframeworkin ja Jenkinsin avulla. 
+Toteutunut järjestelmä, on Drupal -CMS:n päällä pyörivä projektiryhmän itse ohjelmoima drupal -moduuli, joka todentaa verkkokaupan perustoiminnallisuudet. Drupal käyttää omiin rakenteisiinsa ja toimintoihinsa sen pakettiin kuuluvaa MySql-tietokantaa. Itse tuote- ja käyttäjädata tallentuvat toimeksiantajan haluamaan Cassandra-tietokantaan. Käyttäjästä kerätyn datan ja käyttäjän tekemien valintojen perusteella verkkokauppa kohdentaa käyttäjälle erilaisia tuotteita erilaisissa järjestyksissä, sekä kohdentaa erilaisia mainoksia riippuen sijainnista ja käytettävästä laitteesta. Koko kokonaisuutta regressiotestataan ajastetusti Robotframeworkin ja Jenkinsin avulla. 
 
 ## 2.2.	 Projektin onnistuminen (suunnitelma vs. toteutuma)
-* Projektiprosessin osalta raportissa esitellään ainakin seuraavat asiakokonaisuudet:
-•	prosessin rakenne: vaiheet ja tehtävät, niiden toteutusperiaatteet ja aikataulut
-•	projektin sisäiset aikaresurssit: suunnitellut ja toteutuneet vaiheittain ja viikoittain, jakauma tehtävittäin (varsinainen sisältö ja projektin hallinta)
-•	projektin ulkopuoliset resurssit: konsultaatiot, koulutus, katselmoinnit, testaukset jne.
 
 Projekti toteutettiin scrumban-metodiikkaa käyttäen. Projekti jaettiin sprintteihin 0-3, pituudeltaan kaksi viikkoa. Toimeksiantajan haluamien featurejen perusteella kirjoitettiin user storyt, jotka projektiryhmä kirjoitti auki tehtäviksi taskeiksi backlogiin. User storyt sommiteltiin sprintteihin toimeksiantajan toivoman prioriteetin mukaisesti. 
 
-Taskit jaettiin tehtäviksi osaamisen ja valitun aihealueen mukaan. Vastuualueet jaettiin oman mielenkiinnon mukaisesti. Janne otti vastuulleen Drupalin rakenteen ja sitä kautta verkkokaupan ulkoasun toteutuksen. Timolla oli mielenkiinto cassandra-tietokantaan, joten hän hoiti projektin läpi kaikki tietokantaan koskevat funktiot, taulurakenteet sekä datansyötön. Mikko kiehtoi testaus, joten hän hoiti projektin läpi testausympäristön pystytyksen, testien kirjoittamisen, niiden ajamisen ja testiraportoinnin. Aleksi hoiti projektileaderin roolissa projektirakenteen ylläpidon jirassa, eli kirjoitti user storyt ja hallinnoi taskeja ja sprinttien toteutumista, tämän lisäksi hänen vastuullaan oli tilakoneen toteutus.
+Taskit jaettiin tehtäviksi osaamisen ja valitun aihealueen mukaan. Vastuualueet jaettiin oman mielenkiinnon mukaisesti. Janne otti vastuulleen Drupalin rakenteen ja sitä kautta verkkokaupan ulkoasun toteutuksen. Timolla oli mielenkiintoa Cassandra -tietokantaan, joten hän hoiti projektin läpi kaikki tietokantaa koskevat funktiot, taulurakenteet sekä datansyötön. Mikkoa kiehtoi testaus, joten hän hoiti projektin läpi testausympäristön pystytyksen, testien kirjoittamisen, niiden ajamisen ja testiraportoinnin. Aleksi hoiti projektileaderin roolissa projektirakenteen ylläpidon Jirassa, eli kirjoitti user storyt ja hallinnoi taskeja ja sprinttien toteutumista, tämän lisäksi hänen vastuullaan oli tilakoneen toteutus.
 
-Sprintti 0 oli luonnollisesti ympäristön pystystykseen kokonaisuudessaan. Tämä sisälsi AWS:ltä koneiden vuokraaminen, käytimme 3 kpl ubuntu 16.04 koneita. Pystytimme Cassandra-tietokannan, Drupal CMSn, Robot Frameworkin, Jenkinsin, lisäsimme oman drupal moduulimme ja yhdistimme siihen itse luonnostellun sääntökoneemme.  Tämän lisäksi projektin hallintaa varten toimeksiantajan tahdon mukaisesti käytimme Jiraa, johon projektirakenteen pystytys ja hallinnan opettelu tapahtui sprintissä nolla. User storyjen ja taskien hallinta jatkui luonnollisesti kaikissa sprinteissä.
+Sprintti 0 oli luonnollisesti varattu ympäristön pystytykseen kokonaisuudessaan. Tämä sisälsi AWS:ltä koneiden vuokraamisen, käytimme 3 kpl ubuntu 16.04 koneita. Pystytimme Cassandra -tietokannan, Drupal CMSn, Robot Frameworkin, Jenkinsin, lisäsimme oman Drupal -moduulimme ja yhdistimme siihen itse luonnostellun sääntökoneemme.  Tämän lisäksi projektin hallintaa varten toimeksiantajan tahdon mukaisesti käytimme Jiraa, johon projektirakenteen pystytys ja hallinnan opettelu tapahtui sprintissä 0. User storyjen ja taskien hallinta jatkui luonnollisesti kaikissa sprinteissä.
 
-Sprintissä 1 luonnosteltiin ensimmäiset featuret, verkkokaupan selausominaisuudet, tuoteryhmät ja tuotteiden näyttäminen cassandra-kannasta ja ensimmäiset kohdennetut mainokset. Sääntökone aloitettiin high-priority asiakkaiden määrittelyllä. 
+Sprintissä 1 luonnosteltiin ensimmäiset featuret, verkkokaupan selausominaisuudet, tuoteryhmät ja tuotteiden näyttäminen Cassandra -kannasta ja ensimmäiset kohdennetut mainokset. Sääntökone aloitettiin high-priority asiakkaiden määrittelyllä. 
 
-Sprintissä 2 toteutettiin kielenvaihto venäjään niin drupalille kuin tuotteille, lisättiin ostoskori, tuotteiden lisääminen ja poistaminen UI:sta, sääntökoneen sääntöjen enablointi ja disablointi UI:sta, mainoksien kohdentaminen käyttöjärjestelmän perusteella ja lokaation perusteella, yhdistelmäsegmentointi sääntökoneelle ja tuotteiden esittelyjärjestyksen muutokset sääntökoneen perusteella. 
+Sprintissä 2 toteutettiin kielenvaihto venäjään niin drupalille kuin tuotteille, lisättiin ostoskori, tuotteiden lisääminen ja poistaminen UI:sta, sääntökoneen sääntöjen enablointi ja disablointi UI:sta. Toteutimme myös mainoksien kohdentamisen käyttöjärjestelmän ja lokaation perusteella, yhdistelmäsegmentoinnin sääntökoneelle ja tuotteiden esittelyjärjestyksen muutokset sääntökoneen perusteella. 
 
-Sprintti 3 oli pituudeltaan vain puolikas, eli viikon mittainen. Sinä aikana esiteltiin toimeksiantajalle feature-valmis toteutus ja sovittiin toteutettava dokumentaatio. Viikko käytettiin bugikorjauksiin ja teknisen-, sekä loppudokumentaation kirjoittamiseen. 
+Sprintti 3 oli pituudeltaan vain puolikas, eli viikon mittainen. Sinä aikana esiteltiin toimeksiantajalle feature-valmis toteutus ja sovittiin toteutettava dokumentaatio. Viikko käytettiin bugikorjauksiin ja teknisen - ja loppudokumentaation kirjoittamiseen. 
 
-Kaikki sprintit toteutuivat aikataulussa. Yksi user-story ei toteutunut ja toimeksiantajaa konsultoimalla, sen prioriteetti tiputettiin "jos on aikaa"-tyyppiseksi. User story jäi lopulta aikataulun ulkopuolelle ja jäi toteuttamatta. Tästä lisää ongelmissa. 
+Kaikki sprintit toteutuivat aikataulussa. Yksi user-story ei toteutunut ja toimeksiantajaa konsultoimalla, sen prioriteetti tiputettiin "jos on aikaa" -tyyppiseksi. User story jäi lopulta aikataulun ulkopuolelle ja jäi toteuttamatta (tästä lisää ongelmissa). 
 
-Ulkopuolisia resursseja, joita projektiryhmä hyödynsi toteutuksessa, oli Qvantelin rahoitus AWS:n virtuaalikoneisiin, sekä Jira palveluun Atlassianilta. Tämän lisäksi Qvantel tarjosi henkilöstökonsultaatiota eri osa-alueilta. Joka sprintin päätteeksi pidetyissä palavereissa oli aina läsnä itse toimeksiantajan roolissa toimiva Heikki Paananen, senior test manager, mutta osassa palavereissa olivat antamassa palautetta myös Sami Dadu, business transformation strategist ja Ilkka Ruotanen, product manager. Paikalla kävi myös Qvantelin testitiimistä testaaja Jani Joensuu neuvomassa Robot Frameworkin käytössä.     
+Ulkopuolisia resursseja, joita projektiryhmä hyödynsi toteutuksessa, oli Qvantelin rahoitus AWS:n virtuaalikoneisiin, sekä Jira palveluun Atlassianilta. Tämän lisäksi Qvantel tarjosi henkilöstökonsultaatiota eri osa-alueilta. Joka sprintin päätteeksi pidetyissä palavereissa oli aina läsnä itse toimeksiantajan roolissa toimiva Heikki Paananen, Senior Test Manager, mutta osassa palavereissa olivat antamassa palautetta myös Sami Dadu, Business Transformation Strategist ja Ilkka Ruotanen, Product Manager. Paikalla kävi myös Qvantelin testitiimistä testaaja Jani Joensuu neuvomassa Robot Frameworkin käytössä.     
 
 # 3.	ONGELMAT JA NIIDEN RATKAISUT
-* ongelmat projektin suunnittelussa ja toteutuksessa (mistä johtui, miten ratkaistiin, mitä olisi pitänyt tehdä toisin ja miten)
 
 ##3.1.	Ongelmat suunnittelussa
 
-Ongelmia suunnitteluvaiheessa oli lähinnä vain hetkellisesti. Hetkellinen ongelma oli epävarmuus kuka maksaa toimeksiantajan haluamien maksullisten palveluiden käytön. Ongelma kuitenkin ratkesi sillä, että Qvantelin puolelta suostuttiin rahoittamaan projektin kustannukset. 
+Ongelmia suunnitteluvaiheessa oli lähinnä vain hetkellisesti. Hetkellinen ongelma oli epävarmuus siitä, että kuka maksaa toimeksiantajan haluamien maksullisten palveluiden käytön. Ongelma kuitenkin ratkesi sillä, että Qvantelin puolelta suostuttiin rahoittamaan projektin kustannukset. 
 
-Myös eri ohjelmien versioiden yhteensopivuus tuotti hetkellisesti ongelmia. Esimerkiksi drupalin moduuleissa rajapinnat cassandra-tietokantaan olivat vanhentuneita ja valmiin sääntökonemoduulin käyttö olisi edellyttänyt drupalin vanhempien versioiden käyttöä. Ongelmat ratkaistiin kuitenkin tekemällä oma cassandra-rajapinta ja sääntökone ja hylättiin valmiit ratkaisut.
+Myös eri ohjelmien versioiden yhteensopivuus tuotti hetkellisesti ongelmia. Esimerkiksi Drupalin moduuleissa rajapinnat Cassandra -tietokantaan olivat vanhentuneita ja valmiin sääntökonemoduulin käyttö olisi edellyttänyt Drupalin vanhempien versioiden käyttöä. Ongelmat ratkaistiin kuitenkin tekemällä oma Cassandra -rajapinta sekä sääntökone ja hylättiin valmiit ratkaisut.
 
 ##3.2.	Ongelmat toteutuksessa
 
-Toteutuksen aikana ongelmaksi muodostui lähinnä eräs tietty toimeksiantajan toivoma feature, jonka tuli seurata webstoren käyttäjän selausnopeutta sivulta sivulle webstoren sisällä. Piti siis mitata sivulla vierailun kesto ja nopeiden sivunvaihtojen määrä, jolloin tietyn määrän jälkeen nopeita sivun vaihtoja käyttäjälle laukaistaisiin aputoiminto. Tästä onnistuttiin tekemään toimiva prototyyppi JAMKin labranetin student palvelimelle, mutta sen implementointi drupaliin aiheutti ensin päänvaivaa. Lopulta kun se saatiin ajamaan drupalin päällä, kävi ilmi ettei kyseinen lähestymistapa toimi drupalin kanssa drupalin rakenteesta johtuen. Ratkaisu ei siis toiminut luotettavasti. Toimeksiantajaa konsultoitiin ja kyseinen user story tiputettiin prioriteetissa "jos on aikaa"-tasolle. Lopulta ko. user story jäi aikataulun ulkopuolelle ja vaihtoehtoinen ratkaisu jäi toteuttamatta.
+Toteutuksen aikana ongelmaksi muodostui lähinnä eräs tietty toimeksiantajan toivoma feature, jonka tuli seurata webstoren käyttäjän selausnopeutta sivulta sivulle Webstoren sisällä. Piti siis mitata sivulla vierailun kesto ja nopeiden sivunvaihtojen määrä, jolloin tietyn määrän jälkeen nopeita sivun vaihtoja käyttäjälle laukaistaisiin aputoiminto. Tästä onnistuttiin tekemään toimiva prototyyppi JAMKin Labranetin Student -palvelimelle, mutta sen implementointi Drupaliin aiheutti ensin päänvaivaa. Lopulta, kun se saatiin ajamaan Drupalin päällä, kävi ilmi, ettei kyseinen lähestymistapa toimi Drupalin kanssa sen rakenteesta johtuen. Ratkaisu ei siis toiminut luotettavasti. Toimeksiantajaa konsultoitiin ja kyseinen user story tiputettiin prioriteetissa "jos on aikaa" -tasolle. Lopulta ko. user story jäi aikataulun ulkopuolelle ja vaihtoehtoinen ratkaisu jäi toteuttamatta.
 
-Toinen mainittava ongelma oli testausympäristössä testien ajamaan saaminen. Ongelmaa ratkottiin pitkään omin voimin ja myös JAMKin henkilöstön avulla. Ongelma ratkesi lopulta ympäristön uudelleenasennuksella palvelimen root-käyttäjälle. Ongelman ydin oli ilmeisesti käyttöoikeuksissa. 
+Toinen mainittava ongelma oli testausympäristössä testien ajamisen toteuttaminen. Ongelmaa ratkottiin pitkään omin voimin ja myös JAMKin henkilöstön avulla. Ongelma ratkesi lopulta ympäristön uudelleenasennuksella palvelimen root-käyttäjälle, ongelman ydin oli ilmeisesti käyttöoikeuksissa. 
 
 ##3.3.	Muut ongelmat tai toteutuneet riskit ja niiden käsittely
 
@@ -60,22 +52,6 @@ Riskianalyysissä määritellyistä riskeistä toteutui ainoastaan yksi, eli pro
 
 # 4.	YHTEENVETO
 ## 4.1.	Keskeiset opit
-* Opitut asiat esim. henkilöittäin ja/tai vaiheittain
-* Mainitkaa myös hyvin toimineet työskentelytavat, työkalut ja menetelmät (nk. best practises)
-
-###Mikko Huuhka:
-
-Toimin projektissa testaajana. Minun testikokemukseni perustui projektin alkaessa lähinnä siihen mitä olin oppinut projekktitestauskurssilla, mutta syy valintaan oli yksinkertaisesti se että itseäni kiinnostaa tietoturva, ja tässä positiossa olisin luultavasti kaikkein lähinnä sitä samaa ajattelumallia kuin tietoturvahommissa. Asiakkaan pyynnöstä toteutin projektiin regressiotestauksen, jolla testattiin lisättyjen ominaisuuksien toiminta. Mietin kyllä että olisi mukavaa toteuttaa jos jonkinmoista testiä projektiin, mutta tiesin että aikaa ei olisi tarpeeksi. Olisin varsinkin halunnut toteuttaa projektiin myös tietoturvatestejä, mutta koska varsinainen testauspaino oli regressiotestauksessa, ja asiakas ei sellaista erikseen vaatinut, jäi se toteuttamatta.
-
-Toimin pääosin Robot frameworkin parissa, jota pyöritettiin jenkins palvelimella. Apunani WebUI testauksessa oli Selenium2Library ja FakerLibrary. Asiakas pyysi meitä toteuttamaan ajastetun testauksen joka toteutettiin hyödyntämällä jenkinsin jobien ajastusta. Mietimme myös että olisimme liittäneet Jiran Jenkinsiin jolloin olisimme suoraan voineet tehdä issueita kun testit failaavat.
-
-Tämä oli minulle ensimmäinen varsinainen projektikurssi, jossa hyödynnettiin ns. projektityökaluja, kuten JIRA. Mielestäni JIRA on erittäin tehokas työkalu projektin aikataulutukseen ja hallintaan. Aleksi vastasi JIRAN hallinnoinnista, joka mielestäni hoiti asian mallikkaasti. 
-
-Pääosin työskentelimme koulun projektitilassa, mutta pidimme myös etäpäiviä joissa tuli huomattua kommunikoinnin helppous kun työskentelimme samassa tilassa. Kommunikointi ja tarvittavat muokkaukset toimivat huomattavasti nopeammin kun olimme samassa tilassa työskentelemässä kuin se että pidimme etäpäiviä ja kommunikoimme esimerkiksi slackin tai watsappin avulla. Huomasin myös miten tärkeää on kunnollinen testaus. Opin myös sen miksi erillinen testiympäristö on tärkeää. Yritimme aluksi toteuttaa testausta "varsinaiseen tuotteeseen", mikä aiheutti melkoisia ongelmia. Eteen tuli ongelmia sen takia koska koodi muuttui kokoajan, ja tuli huomattua että testatessa testit rupesivat failaamaan koska koodi oli muuttunut. Ei voinut olla varma milloin minä olin tehnyt virheen testiscriptiä kirjoittaessa ja milloin syy oli se että koodi oli muuttunut.
-
-Mielestäni haastavaa projektissa oli se, että tietyn ominaisuuden kehitys ja testaus on vaikeaa mahduttaa samalle sprintille. Koska ominaisuuden koodaaminen voi viedä suuren osan sprintin ajasta, voi testausaika jäädä hyvin pienelleen. Robot framework tuotti myös ongelmia. Joskus sen käyttäytyminen oli outoa, koska tietyt testit eivät jostain syystä menneet läpi kuin 80% kerroista, mikä ihmetytti minua. Syy luultavammin testikohteessa.
-
-Asiakas myös toimi mielestäni hienosti, ja tarjosi meille mahdollisimman paljon apua. Yhteyshenkilö Qvantelilta oli Heikki Paananen. Palaverien yhteydessä yleensä Heikki kysyi usein että tarvitaanko Qvantelin osaamista jossain tietyssä asiassa, Ja sieltä kävikin usein palavereissa muita henkilöitä katsomassa mitä olimme tehneet, ja he avustivat ja antoivat neuvoja miten toteuttaa asioita. Itseäni henkilökohtaisesti tuli Qvantelilta auttamaan testaushommissa Jani Joensuu, Joka oli toiminut Robot Frameworkin parissa. Hän kertoi minulle muutamia hyödyllisiä vinkkejä miten joitain asioita kannattaa tehdä.
 
 ###Janne Hakala:
 
@@ -91,6 +67,20 @@ Projektin myötä käsitykseni projektityöskentelystä on parantunut ja osaan p
 Mielestäni projektityöskentely omalta kohdaltani onnistui parhaiten olemalla läsnä. Kokeilimme muutamia kertoja etäpäiviä, mutta näkisin että työteho kärsi tästä liikaa. Olemalla samassa tilassa toteuttamassa projektia on muut ryhmän jäsenet lähellä ja heiltä voi nopeasti pyytää apua tai kysyä, miten tämä ominaisuus haluttiin toteuttaa?
 
 Kaiken kaikkiaan mielestäni projekti onnistui aluksi suunnitellulla tavalla ja mitään suuria riskejä ei missään vaiheessa projektia ilmaantunut. Kaikki projektiryhmän jäsenet hoitivat omat vastuualueensa kunnialla loppuun saakka ja uskon voivani sanoa kaikkien osapuolten puolesta, että lopputulos on halutunlainen.
+
+###Mikko Huuhka:
+
+Toimin projektissa testaajana. Minun testikokemukseni perustui projektin alkaessa lähinnä siihen mitä olin oppinut projekktitestauskurssilla, mutta syy valintaan oli yksinkertaisesti se että itseäni kiinnostaa tietoturva, ja tässä positiossa olisin luultavasti kaikkein lähinnä sitä samaa ajattelumallia kuin tietoturvahommissa. Asiakkaan pyynnöstä toteutin projektiin regressiotestauksen, jolla testattiin lisättyjen ominaisuuksien toiminta. Mietin kyllä että olisi mukavaa toteuttaa jos jonkinmoista testiä projektiin, mutta tiesin että aikaa ei olisi tarpeeksi. Olisin varsinkin halunnut toteuttaa projektiin myös tietoturvatestejä, mutta koska varsinainen testauspaino oli regressiotestauksessa, ja asiakas ei sellaista erikseen vaatinut, jäi se toteuttamatta.
+
+Toimin pääosin Robot frameworkin parissa, jota pyöritettiin jenkins palvelimella. Apunani WebUI testauksessa oli Selenium2Library ja FakerLibrary. Asiakas pyysi meitä toteuttamaan ajastetun testauksen joka toteutettiin hyödyntämällä jenkinsin jobien ajastusta. Mietimme myös että olisimme liittäneet Jiran Jenkinsiin jolloin olisimme suoraan voineet tehdä issueita kun testit failaavat.
+
+Tämä oli minulle ensimmäinen varsinainen projektikurssi, jossa hyödynnettiin ns. projektityökaluja, kuten JIRA. Mielestäni JIRA on erittäin tehokas työkalu projektin aikataulutukseen ja hallintaan. Aleksi vastasi JIRAN hallinnoinnista, joka mielestäni hoiti asian mallikkaasti. 
+
+Pääosin työskentelimme koulun projektitilassa, mutta pidimme myös etäpäiviä joissa tuli huomattua kommunikoinnin helppous kun työskentelimme samassa tilassa. Kommunikointi ja tarvittavat muokkaukset toimivat huomattavasti nopeammin kun olimme samassa tilassa työskentelemässä kuin se että pidimme etäpäiviä ja kommunikoimme esimerkiksi slackin tai watsappin avulla. Huomasin myös miten tärkeää on kunnollinen testaus. Opin myös sen miksi erillinen testiympäristö on tärkeää. Yritimme aluksi toteuttaa testausta "varsinaiseen tuotteeseen", mikä aiheutti melkoisia ongelmia. Eteen tuli ongelmia sen takia koska koodi muuttui kokoajan, ja tuli huomattua että testatessa testit rupesivat failaamaan koska koodi oli muuttunut. Ei voinut olla varma milloin minä olin tehnyt virheen testiscriptiä kirjoittaessa ja milloin syy oli se että koodi oli muuttunut.
+
+Mielestäni haastavaa projektissa oli se, että tietyn ominaisuuden kehitys ja testaus on vaikeaa mahduttaa samalle sprintille. Koska ominaisuuden koodaaminen voi viedä suuren osan sprintin ajasta, voi testausaika jäädä hyvin pienelleen. Robot framework tuotti myös ongelmia. Joskus sen käyttäytyminen oli outoa, koska tietyt testit eivät jostain syystä menneet läpi kuin 80% kerroista, mikä ihmetytti minua. Syy luultavammin testikohteessa.
+
+Asiakas myös toimi mielestäni hienosti, ja tarjosi meille mahdollisimman paljon apua. Yhteyshenkilö Qvantelilta oli Heikki Paananen. Palaverien yhteydessä yleensä Heikki kysyi usein että tarvitaanko Qvantelin osaamista jossain tietyssä asiassa, Ja sieltä kävikin usein palavereissa muita henkilöitä katsomassa mitä olimme tehneet, ja he avustivat ja antoivat neuvoja miten toteuttaa asioita. Itseäni henkilökohtaisesti tuli Qvantelilta auttamaan testaushommissa Jani Joensuu, Joka oli toiminut Robot Frameworkin parissa. Hän kertoi minulle muutamia hyödyllisiä vinkkejä miten joitain asioita kannattaa tehdä.
 
 
 ###Timo Saukonoja:
@@ -112,16 +102,10 @@ Testausta kannattaa olla paljon ja se kannattaa olla regressiivistä. Testauksen
 Asiakkaan kanssa kannattaa pitää sprintin päätteeksi aina palaveri valmiiksi tulleen sprintin tuloksista ja alkavan sprintin tavoitteista. Sprintteihin kannattaa mitoittaa 1-2 user storya kertaa tiimin kehittäjien määrä. User storyjen pisteytys tulisi olla samaa kokoluokkaa ja isoja storyja kannattaa pilkkoa pienempiin. Asiakkaaseen kannattaa olla myös auki jokin kanava. Itse käytimme slackiä, joka tuntui toimivan hyvin. Kannattaa käyttää sitä, mikä on asiakkaalle itselleen kätevin.
 
 ## 4.2.	Itsearviointi
-* Arvioikaa seuraavia:
 
 ### 4.2.1.	Ryhmätyö
-•	projektipäällikkyys (ei henkilöön kohdistuvaa, vaan yleisemmällä tasolla)
 
-Ne yliajouhkaukset oli vaan leikkiä! ^o^' t:projektiliidu
-
-•	erilaisuuden hyödyntäminen
-
-Ryhmätyössä otettiin vastuiden jakamisessa huomioon kaikkien omat mielenkiinnon kohteet. Vastuiden jako suijui käytännössä hyvin helposti, kaikilla oli eri kiinnostuksen kohteet joihin projektin eri osa-alueet jakautuivat tasaisesti. Projektin läpi alussa tehty jako tuntui luontevalta, eikä siihen ollut tarvetta puuttua projektin kuluessa.
+Ryhmätyössä otettiin vastuiden jakamisessa huomioon kaikkien omat mielenkiinnon kohteet. Vastuiden jako sujui käytännössä hyvin helposti, kaikilla oli eri kiinnostuksen kohteet joihin projektin eri osa-alueet jakautuivat tasaisesti. Projektin alussa tehty jako tuntui luontevalta koko projektin ajan, eikä siihen ollut tarvetta puuttua projektin kuluessa.
 
 Koska kohdistimme projektin eri osa-alueet henkilöiden osaamisen ja kiinnostuksen mukaan, työt hoituivat hyvällä pöhinällä ja kiinnostuksella. Tästä syystä koemme, että erilaisuutta hyödynnettiin erinomaisesti.
 
