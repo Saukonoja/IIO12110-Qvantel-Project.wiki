@@ -61,7 +61,7 @@ Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioit
 
 ## Tietokantakaavio
 
-[Tietokantakaavio](http://i.imgur.com/setQLhh.png))
+[Tietokantakaavio](http://i.imgur.com/setQLhh.png)
 
 ![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
 
