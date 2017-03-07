@@ -173,7 +173,7 @@ Funktio, joka poistaa valitun tuotteen ostoskorista.
      function checkout(){}
 Funktio, jolla suoritetaan tuotteiden osto verkkokaupassa.
 
-## Luokat
+# Luokat
 
 ## Cassie
 
