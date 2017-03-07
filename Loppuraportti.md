@@ -327,24 +327,51 @@ Slack ja whatsapp, muutoin palaverit.
 ???
 
 ### 4.2.4.	Asenne
-•	tehtävään 
+•	tehtävään
+
+Projektiryhmä lähti innokkaalla asenteella hommaan mukaan. Jo ensimmäisessä palaverissa tuli ilme kyse on perehdytyksestä Qvantelin toimintaan ja projektin tarkoitus on toimia kohti projektiryhmäläisten rekrytointia Qvantelille. Tämä oli erinomainen motivaationlähde, joka ei hiipunut matkan varrella.
+ 
 •	oppimiseen 
+
+Asenne oppimista kohti on käytännössä täysin sama asia kuin asenne kohti tehtävää, sillä tehtävän toteuttaminen tottakai edellytti teknologioiden ja palveluiden opiskelua. Ihan samalla lämmöllä tehtiin suunnittelut ja opiskelut kuin itse toteutus.
+
 •	ongelmiin
+
+Ongelmia ei oikeastaan esiintynyt.
+
 •	ote projektista sen eri vaiheissa
+
+Paras pöhinä oli kevätlukukauden alussa kun päästiin pystyttämään ympäristöjä. Suunnitteluvaiheessa fiilis oli korkealla toki, mutta suunnitteluun ja opiskeluun saatiin poltettua paljon vähemmän tunteja kuin itse toteutukseen. 
+
 •	palautehakuisuus
+
+Palautetta haettiin ja saatiin joka sprintin päätteeksi pidetyissä palavereissa toimeksiantajan kanssa. Palaute piti moraalia korkealla koska se oli poikkeuksetta rakentavaa ja positiivista. 
 
 ### 4.2.5.	Tulos
 Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
 •	mitkä ovat projektin tulokset? 
+
+Projektin tuloksena on Drupalin päällä pyörivä, Cassandra-tietokantaan asiakas - ja tuotetietoja tallentava, tilakoneella sisältöä ohjaava, Robot Frameworkilla ja Jenkinsillä automaatiotestattava verkkokauppa. 
+
 •	kuinka hyviä tuotokset ovat?
+
+Toimeksiantajan palautteen perusteella erinomaisia!
+
 •	onko projektilla ”aineettomia” tuloksia? (esim. asennemuutos)
+
+Neljä kappaletta valmistuvia opiskelijoita, joilla on käsitys qvantelin projektinhallinnasta ja toimialasta, jotka ovat sitä myötä erinomaisia kandidaatteja rekrytoinnille Qvantelin kehitystiimiin. 
+
 •	tulosten arvo organisaatiolle ja muille tahoille
+
+Toimeksiantajan inputin perusteella, tarkoitus oli valmentaa projektiryhmää kohti rekrytointia. Se on saavutettu. Näkisin että projektiryhmä on onnistuneesti tuottanut arvoa Qvantelille ja varmasti hyvällä tuotoksellaan myös JAMKille. 
+
 •	jatkotoimenpiteet
+
+Rekrytoituminen Qvantelille.
 
 ## 4.3.	Arvosanaehdotukset
 * Mikä on mielestänne arvosana, jonka ansaitsemme em. kriteerien perusteella?
 * Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan (tai työhön vähäisesti osallistunut huonomman)
 
-# LÄHTEET
+Tiimin konsensus on, että koska kaikki kantoivat vastuunsa omista osa-alueistaan ja tunneistaan ja koska lopullinen tuotos on juuri se mitä suunniteltiin ja mitä toimeksiantaja toivoi, ryhmän jokainen jäsen on ansainnut arvosanan 5. Projektia ei olisi paljon paremmin voinut toteuttaa.
 
-# LIITTEET
