@@ -30,7 +30,7 @@ Toteutimme kolme eri luokkaa:
 
 Cassie.class.php
 
-Tämä luokka luo rajapinnan Cassandra –tietokannan ja Drupalin välille. Tässä luokassa on kaikki tarvittavat tietokantakyselyt ja funktiot tiedon molemminpuolisen liikkumisen varmistamiseksi. 
+Tämä luokka toimii rajapintana Cassandra –tietokannan ja Drupalin välillä. Tässä luokassa on kaikki tarvittavat tietokantakyselyt ja funktiot tiedon molemminpuolisen liikkumisen varmistamiseksi. 
 
 
 
@@ -38,7 +38,7 @@ Tämä luokka luo rajapinnan Cassandra –tietokannan ja Drupalin välille. Täs
 
 RuleEngine.class.php
 
-Tämä luokka on sääntökone, joka vastaa erilaisten sääntöjen toteutumisesta sovelluksessamme. Se päättää eri tilanteissa, että minkälainen mainos esimerkiksi näytetään sivustoa käyttävälle käyttäjälle. Kohdensimme mainontaa sääntökoneen avulla myös perustuen käyttäjän maantieteelliseen sijaintiin perustuen. 
+Tämä luokka on sääntökone, joka vastaa erilaisten sääntöjen toteutumisesta sovelluksessamme. Se esimerkiksi päättää eri tilanteissa, että minkälainen mainos näytetään sivustoa käyttävälle käyttäjälle. Kohdensimme mainontaa sääntökoneen avulla myös perustuen käyttäjän maantieteelliseen sijaintiin perustuen. 
 
 Product.class.php
 
