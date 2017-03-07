@@ -193,9 +193,16 @@ Ryhmä kokee kuitenkin, että projektiryhmän antama palaute ja krtikiikki omast
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
 •	suunnitelmat
 
-Projektin suunnitteluvaiheessa syyslukukautena 2016 lähinnä palaveroitiin toimeksiantajan kanssa ja 
+Projektin suunnitteluvaiheessa syyslukukautena 2016 lähinnä palaveroitiin toimeksiantajan kanssa ja yritettiin ymmärtää totetuettavan järjestelmän kokonaiskuvaa. Mitä sen tulee tehdä, millä tekniikoilla, millä palveluilla, kuka maksaa, mitä vaihtoehtoja on, miten palvelut toimivat keskenänsä, mitä saadaan valmiiksi, mitä pitää tehdä itse jne. Tehtiin budjetointia ja selviettiin yhteensopivia versioita tarvituista palveluista. 
+
+Se mitä ei suunniteltu, on kooditason arkkitehtuuria tai luokkakaavioita. Asiantuntijuus toimeksiantajan haluamista palveluista oli aivan liian heikkoa suunnitteluvaiheessa, että olisimme voineet suunnitella koodia. Emme edes osanneet siinä vaiheessa vielä hahmottaa millaista koodia, millä kielellä ja mitä pitäisi koodata. Nämä oli kaikki asioita, jotka tulivat selväksi vasta ympäristön pystytyksen jälkeen, kun voitiin tökkiä sen toiminnallisuutta käytännössä.
 
 •	mitä tehty?
+
+Tehtiin projektisuunnitelma ja riskienhallintasuunnitelma
+
+Projektin rakenne suunniteltiin per sprintti Jiraan scrumbania hyödyntäen. Sinne kirjoitettiin user-storyt ja ne purettiin auki taskeiksi. Taskit assignattiin tiiminjäsenille sen mukaan kenen toimialueelle ne kuuluivat parhaiten. 
+
 •	mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
 •	mitä päivitetty ja miksi?
 •	miten hyvin tehty?
