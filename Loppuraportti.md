@@ -109,253 +109,251 @@ Ryhmätyössä otettiin vastuiden jakamisessa huomioon kaikkien omat mielenkiinn
 
 Koska kohdistimme projektin eri osa-alueet henkilöiden osaamisen ja kiinnostuksen mukaan, työt hoituivat hyvällä pöhinällä ja kiinnostuksella. Tästä syystä koemme, että erilaisuutta hyödynnettiin erinomaisesti.
 
-•	ongelmanratkaisu (ei pelkästään teknisten ongelmien ratkaisemista, viestintä ym.)
+#### Ongelmanratkaisu
 
-Ongelmat viestinnässä välitettiin tekemällä yhdeksänkymmentäprosenttisesti töitä samassa tilassa ja kontaktoimalla toimeksiantajaa isommista ongelmista. Toimeksiantajaan kanssa pidettiin palaveri jokaisen sprintin päätteksi, jossa katselmoitiin viimeisen sprintin aikana tehdyt tuotokset ja suunniteltiin seuraavan sprintin tavoitteet. Loput kymmenen prosenttia kommunikaatiosta tehtiin slack- ja whatsapp-viestimiä käyttäen. Kommunikaatio oli projektin läpi ongelmatonta ja toimivaa.
+Ongelmat viestinnässä vältettiin tekemällä yhdeksänkymmentäprosenttisesti töitä samassa tilassa ja kontaktoimalla toimeksiantajaa isommista ongelmista. Toimeksiantajan kanssa pidettiin palaveri jokaisen sprintin päätteksi, jossa katselmoitiin viimeisen sprintin aikana tehdyt tuotokset ja suunniteltiin seuraavan sprintin tavoitteet. Loput kymmenen prosenttia kommunikaatiosta tehtiin Slack ja WhatsApp palveluita käyttäen. Kommunikaatio oli projektin läpi ongelmatonta ja toimivaa.
 
 Teknisiä ongelmia ratkaistiin ryhmänä ja paikoin myös käyttämällä JAMKista löytyvää ulkoista osaamista. Ryhmä onnistui kuitenkin käytännössä omin voimin ratkaisemaan kaikki koodiongelmat. Yhtä user storyä lukuunottamatta kaikki featuret tuli toteutettua omatoimisesti. Toimeksiantaja määritteli poisjääneen featuren minimaaliseksi prioriteetiksi, eikä kokenut sen olevan projektin mittakaavassa ongelma.
 
-Kaikenkaikkiaan ongelmanratkaisu ryhmän kesken oli suoraviivaista ja tehokasta. Kaikki ongelmat saatiin ratkaistua tavalla tai toisella ja 95-prosenttisesti ryhmän sisällä. Loputtulos miellyttää sekä projektiryhmää, että toimeksiantajaa. 
+Kaikenkaikkiaan ongelmanratkaisu ryhmän kesken oli suoraviivaista ja tehokasta. Kaikki ongelmat saatiin ratkaistua tavalla tai toisella ja 95-prosenttisesti ryhmän sisällä. Lopputulos miellyttää sekä projektiryhmää että toimeksiantajaa. 
 
 Ryhmän ongelmanratkaisukyvyn arvioisimme erinomaiseksi.
 
-•	työnjako ja tehtävien hallinta
+#### Työnjako ja tehtävien hallinta
 
-Työt jaettiin vastuualuiden mukaisesti. Timolle cassandra-kanta ja sitä koskevat funktiot. Jannelle drupalin niksit ja UI:n toteutus. Mikolle testausympäristön pystytys, testien kirjoittaminen ja ajaminen ja Aleksille projektin rakenne (Jira) ja sääntökoneen toteutus. Tehtäviä hallinnoitiin Jiraan listattujen user-storyjen ja taskien avulla. 
+Työt jaettiin vastuualuiden mukaisesti. Timolle Cassandra -kanta ja sitä koskevat funktiot. Jannelle Drupalin niksit ja UI:n toteutus. Mikolle testausympäristön pystytys, testien kirjoittaminen ja ajaminen ja Aleksille projektin rakenne (Jira) ja sääntökoneen toteutus. Tehtäviä hallinnoitiin Jiraan listattujen user storyjen ja taskien avulla. 
 
 Työnjako tehtiin projektin alussa, eikä siihen tarvinnut puuttua projektin kulun aikana. Kaikki projektiryhmäläiset kantoivat vastuunsa omista osa-alueistaan erinomaisesti. Tämän lisäksi työmäärät jakautuivat melko tasaisesti koko ryhmälle. Kaikenkaikkiaan projektin koko oli sopiva nelihenkiselle ryhmälle. Kertaalleen koimme, että meillä on sprintissä tilaa, joten pyysimme toimeksiantajalta lisää tehtävää. 
 
-Osa-alueiden sisällä työt toteutettiin Jiraan kirjattujen user-storyistä johdettujen taskien avulla. User-storyt kirjoitettiin toimeksiantajan haluamien featureiden pohjalta, joista sitten pilkottiin eri taskit. Taskit assignattiin sen mukaan kenen osa-alueelle ne kuuluivat. Taskejä hallinnoitiin scrumban-periaatteella, eli taski oli aina joko backlogissa odottamassa, in-progress, in-testing tai done statuksella.
+Osa-alueiden sisällä työt toteutettiin Jiraan kirjattujen user storyistä johdettujen taskien avulla. User storyt kirjoitettiin toimeksiantajan haluamien featureiden pohjalta, joista sitten pilkottiin eri taskit. Taskit assignattiin sen mukaan kenen osa-alueelle ne kuuluivat. Taskejä hallinnoitiin Scrumban-periaatteella, eli taski oli aina joko Backlogissa odottamassa, In-Progress, In-Testing tai Done statuksella.
 
 Ryhmä arvioi kokonaisuudessaan työnjaon ja tehtävienhallinnan projektin kuluessa erinomaiseksi.  
 
-•	ryhmän oma työ 
+#### Ryhmän oma työ 
 
-Ryhmä toteutti omana työnään drupalin ja cassandra-kannan välisen rajapinnan, drupalin päälle oman webstoremoduulin php:llä, oman sääntökoneen php:llä, omat tuotanto- ja testiympäristöt AWS:n virtuaalikoneille ja omat testitapaukset & skriptit. 
+Ryhmä toteutti omana työnään Drupalin ja Cassandra-kannan välisen rajapinnan, Drupalin päälle oman webstoremoduulin PHP:llä sekä sääntökoneen, omat tuotanto- ja testiympäristöt AWS:n virtuaalikoneille ja omat testitapaukset & skriptit. 
 
-Kokonaisuudessaan projektissa tehty työ vaati ekstensiivistä php, cassandra-query, ja robot fw testaus-syntaksin osaamista. Ympäristöjen pystyttäminen ja käyttäminen vaati hyvää tuntemusta linux-järjestelmistä ja toiminnasta. Paikoin vaadittiin myös javascript ja ajax osaamista. Aivan uutena asiana mukaan tuli Jira, joka ei vaatinut teknistä osaamista, mutta vaati orientaatiota ja teoriaa projektinkulun seurannasta ja Agile-toteutusmalleista, etenkin scrumbanista.
+Kokonaisuudessaan projektissa tehty työ vaati ekstensiivistä PHP, Cassandra -query, ja RobotFramework testaussyntaksin osaamista. Ympäristöjen pystyttäminen ja käyttäminen vaati hyvää tuntemusta Linux -järjestelmistä ja toiminnasta. Paikoin vaadittiin myös JavaScript ja Ajax osaamista. Aivan uutena asiana mukaan tuli Jira, joka ei vaatinut teknistä osaamista, mutta vaati orientaatiota ja teoriaa projektinkulun seurannasta ja Agile -toteutusmalleista, etenkin Scrumbanista.
 
-Koska yhtä lukuunottamatta kaikki toimeksiantajan haluamat featuret tuli toteutettua ja aikataulun mukaisesti käyttäen toimeksiantajan haluamaa scrumban mallia ja siihen tehtyä suunnitelmaa, arvioisimme ryhmän suoriutumisen erinomaiseksi. 
+Kaiken kaikkiaan yhtä lukuunottamatta kaikki toimeksiantajan haluamat featuret tuli toteutettua aikataulun mukaisesti käyttäen toimeksiantajan haluamaa Scrumban mallia ja siihen tehtyä suunnitelmaa, arvioisimme ryhmän suoriutumisen erinomaiseksi. 
 
-•	toisten työ (esim. tukiryhmätoiminta)
+#### Tukiryhmätoiminta
 
 Valmiiden palveluiden käyttöä ja Qvantelin henkilöstöltä tullutta ohjausta ja palautetta lukuunottamatta projektiin ei tullut tuki- tai sidosryhmistä muuta kuin virheenkorjausapua testiympäristön asennuksen kanssa. 
 
-•	resurssien hyödyntäminen (mitkä ovat teidän resurssinne?)
+#### Resurssien hyödyntäminen
 
-Projektiryhmän resursseina oli Qvantelin rahoitus palveluiden käyttöön, sekä heidän henkilöstöosaamisensa. Käytettävissä oli myös tottakai JAMKin henkilöstöosaaminen. Projektiryhmän jäsenet olivat itsessään resursseja. Esimerkiksi Timolla oli aikaisempaa osaamista cassandra-tietokannoista ja koko ryhmälle oli PHP tuttu. Testausympäristöjä ja testitapauksia oli pystytetty juuri ennen projektin alkua eri opintojaksoilla joten siitäkin oli kokemusta koko ryhmällä. 
+Projektiryhmän resursseina olivat Qvantelin rahoitus palveluiden käyttöön sekä heidän henkilöstöosaamisensa. Käytettävissä oli myös tottakai JAMKin henkilöstöosaaminen. Projektiryhmän jäsenet olivat itsessään resursseja. Esimerkiksi Timolla oli aikaisempaa osaamista Cassandra -tietokannasta ja koko ryhmälle oli PHP tuttu. Testausympäristöjä ja testitapauksia oli pystytetty juuri ennen projektin alkua eri opintojaksoilla, joten siitäkin oli kokemusta koko ryhmällä. 
 
 Arvio: projektiryhmä hyödynsi erinomaisesti omaa osaamistaan, Qvantelin tarjoamia rahallisia - ja henkilöstöresursseja sekä JAMKin henkilöstöresursseja.  
 
-•	ohjaus ja sen käyttö (mitä muutakin kuin oma ohjaaja?)
+#### Ohjaus ja sen käyttö
 
-Ohjaajina toimivat JAMKin puolesta Pasi Manninen, Marko "narsu" Rintamäki, Paavo Nelimarkka ja Jouni Huotari. narsu ja Jouni toimivat enablereina projektiryhmälle, eli kyselivät ongelmista ja esteistä ja tarjosivat apua sikäli kun sitä tarvittaisiin. Pasi toimi kellomiehenä vahtimalla projektiryhmän tuntimääriä ja piiskaamalla tiimiä ruotuun. Paavo kutsuttiin avuksi testiympäristöjen pystytyksessä avustamaan. 
+Ohjaajina toimivat JAMKin puolesta Pasi Manninen, Marko "narsu" Rintamäki, Paavo Nelimarkka ja Jouni Huotari. Narsu ja Jouni toimivat enablereina projektiryhmälle, eli kyselivät ongelmista ja esteistä ja tarjosivat apua sikäli, kun sitä tarvittaisiin. Pasi toimi kellomiehenä vahtimalla projektiryhmän tuntimääriä ja piiskaamalla tiimiä ruotuun. Paavo kutsuttiin avuksi testiympäristöjen pystytyksessä. 
 
 Qvantelin puolelta toimeksiantajana ja projektiryhmän toimintaa ohjaavana kontaktina toimi Heikki Paananen. Osassa palavereissa oli läsnä myös Qvantelin henkilöstöstä Sami Dadu ja Ilkka Ruotanen antamassa palautetta ja ohjausta.
 
-Muualta ohjausta ei projektiryhmä hyödyntänyt, lähinnä koska sitä ei tarvittu. Ryhmä toimi autonomisesti toimeksiantajan ohjeistuksella. Koska myöskään isompia ongelmia ei tullut toimeksiannon tai itse projektiryhmäläisten kesken, ohjaukseen ei tarvinnut tukeutua. 
+Muualta ohjausta ei projektiryhmä hyödyntänyt, lähinnä koska sitä ei tarvittu. Ryhmä toimi autonomisesti toimeksiantajan ohjeistuksella. Koska myöskään isompia ongelmia ei tullut toimeksiannon tai itse projektiryhmäläisten kesken, niin ohjaukseen ei tarvinnut tukeutua. 
 
-Arvio: ??? Ohjausta saatiin jatkuvasti Heikilta ja siihen reagoitiin välittömästi. JAMKin puolelta sitä haettiin kun sitä tarvittiin, mutta sitä ei lopulta tarvittu juurikaan. 
+Arvio: Ohjausta saatiin jatkuvasti Heikiltä ja siihen reagoitiin välittömästi. JAMKin puolelta sitä haettiin, kun sitä tarvittiin, mutta sen tarve oli lopulta vähäinen. 
 
-•	ryhmäprosessi (ryhmällä eri kehitysvaiheita (joukko, klikki, ME, tiimi), miten kehittynyt?)
+#### Ryhmäprosessi
 
-Ryhmä koostui neljästä henkilöstä, joista 2 ja 2 tunsivat toisensa. Toiset olivat ohjelmistotekniikan s1 - ja toiset s2-ryhmästä. Alussa emme tunteneet sisarryhmäläisiämme, mutta se ei vaikeuttanut projektin alullepanoa. Kommunikaatio toimi vaikkemme vielä tunteneet. Hyvin nopeasti projektin suunnitteluvaiheessa tulimme toisellemme tutuiksi ja vuoden alussa teimme töitä jo hyvin ryhmänä. Ryhmä ei tunnista mitään varsinaista klikki tai me-vaihetta, mutta toisilleen oudoista tuli hyvin nopeasti tehokas tiimi, joka pystyi avoimesti ja interaktiivisesti dialogiin toteutuksesta, suunnasta ja ongelmista.
+Ryhmä koostui neljästä henkilöstä, joista 2 ja 2 tunsivat toisensa. Toiset olivat ohjelmistotekniikan S1 - ja toiset S2 -ryhmästä. Alussa emme tunteneet sisarryhmäläisiämme, mutta se ei vaikeuttanut projektin aloittamista. Kommunikaatio toimi vaikkemme vielä tunteneet. Hyvin nopeasti projektin suunnitteluvaiheessa tulimme toisellemme tutuiksi ja vuoden alussa teimme töitä jo hyvin ryhmänä. Ryhmä ei tunnista mitään varsinaista klikki tai me-vaihetta, mutta toisilleen oudoista tuli hyvin nopeasti tehokas tiimi, joka pystyi avoimesti ja interaktiivisesti dialogiin toteutuksesta, suunnasta ja ongelmista.
 
 Arvio: Kuin vettä vain!  
 
-•	kriisit ja niistä selviäminen 
+#### Kriisit ja niistä selviäminen 
 
-Ryhmä ei törmännyt kriiseihin. Paikoin oli sairaudesta johtuvia poissaoloja, mutta ei mitn mikä olisi estänyt sprinttien toteutumisen ajallansa.
+Ryhmä ei törmännyt kriiseihin. Paikoin oli sairaudesta johtuvia poissaoloja, mutta ei mitään mikä olisi estänyt sprinttien toteutumisen ajallansa.
 
-arvio: hyvä.
+Arvio: Hyvä.
 
-•	oman työn kriittinen kehittäminen	
+#### Oman työn kriittinen kehittäminen	
 
-Työn kriittistä kehittämistä tapahtui ehkä eniten kooditasolla. Ryhmänä katselmoimme paikoin toisten ryhmäläisten koodia tai ratkaisimme koodiongelmia yhdessä. Tässä tapahtui koodiosaamisen kehitystä projektiryhmäläisen antaman palautteen / kritiikin perusteella. Missään nimessä kaikkea koodia ei katselmoitu kaikkien muiden projektiryhmäläisten toimesta, tai edes kenenkään toisen projektiryhmäläisen toimesta. 
+Työn kriittistä kehittämistä tapahtui ehkä eniten kooditasolla. Ryhmänä katselmoimme paikoin toisten ryhmäläisten koodia tai ratkaisimme koodiongelmia yhdessä. Tässä tapahtui koodiosaamisen kehitystä projektiryhmäläisen antaman palautteen / kritiikin perusteella. Missään nimessä kaikkea koodia ei katselmoitu kaikkien muiden projektiryhmäläisten toimesta tai edes kenenkään toisen projektiryhmäläisen toimesta. 
 
-Ryhmä kokee kuitenkin, että projektiryhmän antama palaute ja krtikiikki omasta toiminnasta ja työstä on kehittänyt jokaisen osaamista eteenpäin projektin kulun aikana.
+Ryhmä kokee kuitenkin, että projektiryhmän antama palaute ja kritiikki omasta toiminnasta ja työstä on kehittänyt jokaisen osaamista eteenpäin projektin kulun aikana.
 
-Arvio: hyvä.
+Arvio: Hyvä.
 
 
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
-•	suunnitelmat
 
-Projektin suunnitteluvaiheessa syyslukukautena 2016 lähinnä palaveroitiin toimeksiantajan kanssa ja yritettiin ymmärtää totetuettavan järjestelmän kokonaiskuvaa. Mitä sen tulee tehdä, millä tekniikoilla, millä palveluilla, kuka maksaa, mitä vaihtoehtoja on, miten palvelut toimivat keskenänsä, mitä saadaan valmiiksi, mitä pitää tehdä itse jne. Tehtiin budjetointia ja selviettiin yhteensopivia versioita tarvituista palveluista. 
+#### Suunnitelmat
 
-Se mitä ei suunniteltu, on kooditason arkkitehtuuria tai luokkakaavioita. Asiantuntijuus toimeksiantajan haluamista palveluista oli aivan liian heikkoa suunnitteluvaiheessa, että olisimme voineet suunnitella koodia. Emme edes osanneet siinä vaiheessa vielä hahmottaa millaista koodia, millä kielellä ja mitä pitäisi koodata. Nämä oli kaikki asioita, jotka tulivat selväksi vasta ympäristön pystytyksen jälkeen, kun voitiin tökkiä sen toiminnallisuutta käytännössä.
+Projektin suunnitteluvaiheessa syyslukukautena 2016 lähinnä palaveroitiin toimeksiantajan kanssa ja yritettiin ymmärtää toteutettavan järjestelmän kokonaiskuvaa. Mitä sen tulee tehdä, millä tekniikoilla, millä palveluilla, kuka maksaa, mitä vaihtoehtoja on, miten palvelut toimivat keskenänsä, mitä saadaan valmiiksi, mitä pitää tehdä itse jne. Tehtiin budjetointia ja selvitettiin yhteensopivia versioita tarvituista palveluista. 
+
+Asiat, joita ei suunniteltu olivat kooditason arkkitehtuuri ja luokkakaaviot. Asiantuntijuus toimeksiantajan haluamista palveluista oli aivan liian heikkoa suunnitteluvaiheessa, että olisimme voineet suunnitella koodia. Emme edes osanneet siinä vaiheessa vielä hahmottaa millaista koodia, millä kielellä ja mitä pitäisi koodata. Nämä olivat kaikki asioita, jotka tulivat selväksi vasta ympäristön pystytyksen jälkeen, kun voitiin tökkiä sen toiminnallisuutta käytännössä.
+
+Arvio: Hyvä.
+
+#### Mitä tehty?
+
+Tehtiin projektisuunnitelma, riskienhallintasuunnitelma, testaussuunnitelma, ajanseurantadokumentti (myöhemmin vaihdettu Toggl -palveluun), alustava vaatimusmäärittely, varsinainen vaatimusmäärittely, esisopimus ja varsinainen sopimus. 
+
+Projektin rakenne suunniteltiin sprinteittäin Jiraan Scrumbania hyödyntäen. Sinne kirjoitettiin user storyt ja ne purettiin auki taskeiksi. Taskit assignattiin tiimin jäsenille sen mukaan kenen toimialueelle ne kuuluivat parhaiten. 
 
 Arvio: Erinomainen.
 
-•	mitä tehty?
+#### Mitä käytetty/valvottu
 
-Tehtiin projektisuunnitelma, riskienhallintasuunnitelma, testaussuunnitelma, ajanseurantadokumentti (myöhemmin vaihdettu toggl-palveluun), alustava vaatimusmäärittely, varsinainen vaatimusmäärittely, esisopimus ja varsinainen sopimus. 
-
-Projektin rakenne suunniteltiin per sprintti Jiraan scrumbania hyödyntäen. Sinne kirjoitettiin user-storyt ja ne purettiin auki taskeiksi. Taskit assignattiin tiiminjäsenille sen mukaan kenen toimialueelle ne kuuluivat parhaiten. 
-
-Arvio: Erinomainen.
-
-•	mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
-
-Projektin arjessa valvottiin ja muokattiin lähinnä vain ajanseurantaa ja Jiran scrumbania. User-storyjä tuli lisää, taskeja siirreltiin, assignattiin, merkattiin tehdyksi, siirreltiin sprintistä toiseen, sprinttejä completattiin, kirjattiin ja suoritettiin hyväksyntätestejä. Jira oli siis päivittäin käytössä ja eli jatkuvasti.
+Projektin arjessa valvottiin ja muokattiin lähinnä vain ajanseurantaa ja Jiran scrumbania. User storyjä tuli lisää, taskeja siirreltiin, assignattiin, merkattiin tehdyksi, siirreltiin sprintistä toiseen, sprinttejä completattiin, kirjattiin ja suoritettiin hyväksyntätestejä. Jira oli siis päivittäin käytössä.
 
 Arvio: Erinomainen.
  
-•	mitä päivitetty ja miksi?
+#### Mitä päivitetty ja miksi?
 
-Riskienhallintasuunnitelma päivitettiin kertaalleen. Ajanseurantaa on päivitetty jatkuvasti toggl-palvelussa. Jiraa päivitettiin lähes päivittäin koska projektin hallinta toteutettiin scrumbanina ja taskien elämänkaarta tuli päivittää päivittäin.
+Riskienhallintasuunnitelma päivitettiin kertaalleen. Ajanseurantaa on päivitetty jatkuvasti Toggl -palvelussa. Jiraa päivitettiin lähes päivittäin, koska projektin hallinta toteutettiin Scrumbanina ja taskien elämänkaarta tuli päivittää päivittäin.
 
 Arvio: Jiran osalta erinomainen, muutoin riittävä. 
 
-•	miten hyvin tehty?
+#### Miten hyvin tehty?
 
 Subjektiivinen käsite miten hyvin dokumentaatio on tehty. Kaikki tarvitut dokumentit on toteutettu ja ainakin toimeksiantaja on ollut tyytyväinen, eikä ohjaajiltakaan ole tullut huonoa palautetta laadusta tai laajuudesta. 
 
 Arvio: ohjaajien ja toimeksiantajan palautteen perusteella hyvä.
 
-•	resurssien hallinta
+#### Resurssien hallinta
 
-Projektille tehtiin suunnitteluvaiheessa repositorio githubiin, jossa on sittemmin ylläpidetty backuppeja tärkeistä filuista. Kaikki dokumentaatio tehtiin myös kyseisen repositorion wikiin. 
+Projektille tehtiin suunnitteluvaiheessa repositorio Githubiin, jossa on sittemmin ylläpidetty backuppeja tärkeistä filuista. Kaikki dokumentaatio tehtiin myös kyseisen repositorion Wikiin. 
 
 Itse tuotanto suunniteltiin ja sijoitettiin AWS:n virtuaalipalvelimille. Qvantel suoritti koneiden maksun.  
 
-Qvantelin ja JAMKin henkilöstöresursseihin oltiin yhteydessä slackin kautta ja projektiryhmän kesken whatsappilla. 
+Qvantelin ja JAMKin henkilöstöresursseihin oltiin yhteydessä Slackin kautta ja projektiryhmän kesken WhatsAppilla. 
 
 Arvio: erinomainen.
 
-•	valvonta
+#### Valvonta
 
 Suunnittelussa ei otettu kantaa ohjaajien osallistumiseen ja valvontaan projektin kulun aikana. Ohjaajat toimivat omatoimisesti omien aikataulujensa mukaan. Paanasen kanssa sovimme, että joka sprintin päätteeksi pidettäisiin palaveri, missä katselmoitaisiin kuluneen sprintin saavutukset ja tulevan sprintin tavoitteet.
 
 Arvio: erinomainen.
 
-•	toteutuminen
+#### Toteutuminen
 
 Suunnitelmat ovat kaikki toteutettu käytännössä yksi yhteen. Kaikki toimeksiantajan haluamat teknologiat ja palvelut olivat käytössä ja tehty ympäristö on alkuspeksien mukainen. 
 
 Arvio: erinomainen.
 
-•	projektiprosessin dokumentointi (mm. muistiot eri palavereista)
+#### Projektiprosessin dokumentointi
 
-Muistiot palavereista ovat tiedostoina tallessa ja osin slackissa, mutta niitä ei ole huolellisesti arkistoitu esim githubiin. Muu projektinkulku, mm. tehdyt taskit, user-storyt ja sprintit ovat kaikki nähtävissä Jirasta. 
+Muistiot palavereista ovat tiedostoina tallessa ja osin Slackissa, mutta niitä ei ole huolellisesti arkistoitu esim. Githubiin. Muu projektinkulku mm. tehdyt taskit, user storyt ja sprintit ovat kaikki nähtävissä Jirasta. 
 
 Arvio: Jiran osalta erinomainen, muun prosessin dokumentaatio mm. muistiot välttävä.
 
-•	projektiprosessin hallinta
+#### Projektiprosessin hallinta
 
-Suunniteltiin käytettävän jiraa ja toteutuksessa käytettiin jiraa. Koko scrumbanin sprinttirakenne, user-storyt, taskit ja hyväksyntätestit löytyvät sieltä.
+Suunniteltiin käytettävän Jiraa ja toteutuksessa käytettiin Jiraa. Koko Scrumbanin sprinttirakenne, user storyt, taskit ja hyväksyntätestit löytyvät sieltä.
 
 Arvio: erinomainen. 
 
 ### 4.2.3.	Vuorovaikutus
-•	yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
 
-Sidosryhmät olivat Qvantel ja JAMK. Yhteydenpito sidosryhmiin tehtiin slackin kautta ja säännöllisissä palavereiden avulla. Palavereita pidettiin per sprintti Paanasen kanssa ja JAMKin kanssa ohjaajat käväisivät projektitiloissa kyselemässä kuulemisia plus sitten satunnainen projektipäälliköiden palaveri. 
+#### Yhteydenpito sidosryhmiin
+
+Sidosryhmät olivat Qvantel ja JAMK. Yhteydenpito sidosryhmiin tehtiin Slackin kautta ja säännöllisien palavereiden avulla. Palavereita pidettiin joka sprintti Paanasen kanssa ja JAMKin kanssa ohjaajat käväisivät projektitiloissa kyselemässä kuulumisia, minkä lisäksi satunnaisesti toteutettiin projektipäälliköiden palaveri. 
 
 Arvio: vuorovaikutuksessa ei missään vaiheessa mitään ongelmia. Arvio erinomainen.
 
-•	tiedonhankinta (toimeksiantajalta tiedon saaminen)
+#### Tiedonhankinta (toimeksiantajalta tiedon saaminen)
 
 Palavereissa käytiin läpi käytännössä kaikki suurempi tiedonvälitys. 
 
-•	haastattelut ja niiden valmistelu, toteutus ja tiedon jalostus
+#### Haastattelut ja niiden valmistelu
 
-??? ei toteutettu mitään varsinaisia haastatteluita. Palaverit olivat avointa dialogia mistä kirjoitettiin ylös vain muistiinpanot. 
+Ei toteutettu mitään varsinaisia haastatteluita. Palaverit olivat avointa dialogia, mistä kirjoitettiin ylös vain muistiinpanot. 
 
-•	tiedottaminen
+#### Tiedottaminen
 
-Tiedottaminen tehtiin släkin kautta kaikille sidosryhmille. Ei ongelmia.
+Tiedottaminen tehtiin Slackin kautta kaikille sidosryhmille. Ei ongelmia.
 
-•	erityiskohderyhmät
+#### Erityiskohderyhmät
 
 Ei erityiskohderyhmiä.
 
-•	muut kohteet ja mediat (jos näkynyt esim. lehdissä, messuilla tms.)
+#### Muut kohteet ja mediat
 
 Ei muita kohteita eikä medioita.
 
-•	johtoryhmätyöskentely (valmistautuminen, tavoitteiden saavuttaminen, läpivienti)
+#### Johtoryhmätyöskentely
 
 Projektiryhmä ei tunnusta tai hyödyntänyt mitään varsinaista johtoryhmää. Kaikki valmistautuminen, tavoitteihin pyrkimys ja läpivienti suunniteltiin ja tehtiin tasaväkisenä keskusteluna projektiryhmän ja toimeksiantajan kesken.
 
-•	tehtävän kehittäminen ja rajaukset
+#### Tehtävän kehittäminen ja rajaukset
 
-Projektiin tehtiin minimaalisia rajauksia alkuperäisestä toimeksiannosta teknologioiden toimintaperiaatteen selvittyä ympäristön pystytyksen jälkeen. Todettiin ettei drupalin sisäistä tietokantaa voida kääntää cassandra kantaan rakentamatta koko druaplia alusta kokonaan uudestaan.
+Projektiin tehtiin minimaalisia rajauksia alkuperäisestä toimeksiannosta teknologioiden toimintaperiaatteen selvittyä ympäristön pystytyksen jälkeen. Todettiin ettei Drupalin sisäistä tietokantaa voida kääntää Cassandra -kantaan rakentamatta koko Drupalia kokonaan uudestaan.
 
-•	miten tehty?
+### Miten tehty?
 
 Palaverissa keskustellen.
 
-•	kenen esityksestä ja millä tiedoilla?
+#### Kenen esityksestä ja millä tiedoilla?
 
-Projektiryhmän esityksestä ja perehtymällä drupalin toimintaan. 
+Projektiryhmän esityksestä ja perehtymällä Drupalin toimintaan. 
 
-•	tukiryhmätoiminta (tiedon saaminen, asiantuntijoiden hyödyntäminen)
+#### Tukiryhmätoiminta
 
 Slackin kautta ja palavereissa. Nelimarkka ja Qvantelin testaaja olivat avustamassa spesifien ongelmien kanssa.
 
-•	”fiilis” ja sen syyt (jos ”alavireinen”, niin kuinka parannettu?)
+#### "Fiilis”
 
-Fiilis ollut korkealla etenkin kevätlukukauden alusta asti kun päästiin tekemään dokumentaation sijasta oikeita töitä. Kaikilla oli omat vastuut ja roolit ja jirasta oli helppo ja mukava seudata tavoitteiden toteutumista aikataulussa. Toimeksiantajalta saatiin jatkuvasti hyvää palautetta, kiitosta ja lisää tehtävää. Kaikenkaikkiaan projekti toteutettiin erinomaisessa hengessä ja projektiryhmä toimi kuin hyvin öljytty kone. 
+Fiilis ollut korkealla etenkin kevätlukukauden alusta asti, kun päästiin tekemään dokumentaation sijasta oikeita töitä. Kaikilla oli omat vastuut ja roolit ja Jirasta oli helppo ja mukava seurata tavoitteiden toteutumista aikataulussa. Toimeksiantajalta saatiin jatkuvasti hyvää palautetta, kiitosta ja lisää tehtävää. Kaiken kaikkiaan projekti toteutettiin erinomaisessa hengessä ja projektiryhmä toimi kuin hyvin öljytty kone. 
 
-•	toisten työkiireiden huomioiminen yhteydenpidossa (ennakointi, matkat ym.)
+#### Toisten työkiireiden huomioiminen yhteydenpidossa
 
-Menoista ja aikatauluista ilmoitettiin normaalisti slackin tai whatsappin avulla, palavereissa tai muutoin vain paikalla ollessa. Menot ja kiireet eivät aiheuttaneet ylimääräistä suunnitelmallisuutta, koska niitä ei oikeastaan ollut. 
+Menoista ja aikatauluista ilmoitettiin normaalisti Slackin tai WhatsAppin avulla palavereissa tai muutoin vain paikalla ollessa. Menot ja kiireet eivät aiheuttaneet ylimääräistä suunnitelmallisuutta, koska niitä ei oikeastaan ollut. 
 
-•	yhteydenpitovälineiden käyttö (mikä on järkevä väline eri tilanteisiin, palaverit kallista ajankäyttöä)
+#### Yhteydenpitovälineiden käyttö
 
-Slack ja whatsapp, muutoin palaverit.
+Slack ja WhatsApp, muutoin palaverit.
 
-•	vuorovaikutuksen tuloksellisuus (Jory, sähköposti, muut)
-
-???
 
 ### 4.2.4.	Asenne
-•	tehtävään
 
-Projektiryhmä lähti innokkaalla asenteella hommaan mukaan. Jo ensimmäisessä palaverissa tuli ilme kyse on perehdytyksestä Qvantelin toimintaan ja projektin tarkoitus on toimia kohti projektiryhmäläisten rekrytointia Qvantelille. Tämä oli erinomainen motivaationlähde, joka ei hiipunut matkan varrella.
+#### Tehtävään
+
+Projektiryhmä lähti innokkaalla asenteella hommaan mukaan. Jo ensimmäisessä palaverissa tuli ilmi, että kyse on perehdytyksestä Qvantelin toimintaan ja projektin tarkoitus on toimia kohti projektiryhmäläisten rekrytointia Qvantelille. Tämä oli erinomainen motivaation lähde, joka ei hiipunut matkan varrella.
  
-•	oppimiseen 
+#### Oppimiseen 
 
 Asenne oppimista kohti on käytännössä täysin sama asia kuin asenne kohti tehtävää, sillä tehtävän toteuttaminen tottakai edellytti teknologioiden ja palveluiden opiskelua. Ihan samalla lämmöllä tehtiin suunnittelut ja opiskelut kuin itse toteutus.
 
-•	ongelmiin
+#### Ongelmiin
 
 Ongelmia ei oikeastaan esiintynyt.
 
-•	ote projektista sen eri vaiheissa
+#### Ote projektista sen eri vaiheissa
 
-Paras pöhinä oli kevätlukukauden alussa kun päästiin pystyttämään ympäristöjä. Suunnitteluvaiheessa fiilis oli korkealla toki, mutta suunnitteluun ja opiskeluun saatiin poltettua paljon vähemmän tunteja kuin itse toteutukseen. 
+Paras pöhinä oli kevätlukukauden alussa, kun päästiin pystyttämään ympäristöjä. Suunnitteluvaiheessa fiilis oli korkealla toki, mutta suunnitteluun ja opiskeluun saatiin poltettua paljon vähemmän tunteja kuin itse toteutukseen. 
 
-•	palautehakuisuus
+#### Palautehakuisuus
 
-Palautetta haettiin ja saatiin joka sprintin päätteeksi pidetyissä palavereissa toimeksiantajan kanssa. Palaute piti moraalia korkealla koska se oli poikkeuksetta rakentavaa ja positiivista. 
+Palautetta haettiin ja saatiin, joka sprintin päätteeksi pidetyissä palavereissa toimeksiantajan kanssa. Palaute piti moraalia korkealla, koska se oli poikkeuksetta rakentavaa ja positiivista. 
 
 ### 4.2.5.	Tulos
-Tulosta on kaikki, mitä projekti tavoitteellisesti tarjoaa ryhmän ulkopuolisten hyödyksi
-•	mitkä ovat projektin tulokset? 
 
-Projektin tuloksena on Drupalin päällä pyörivä, Cassandra-tietokantaan asiakas - ja tuotetietoja tallentava, tilakoneella sisältöä ohjaava, Robot Frameworkilla ja Jenkinsillä automaatiotestattava verkkokauppa. 
+#### Mitkä ovat projektin tulokset? 
 
-•	kuinka hyviä tuotokset ovat?
+Projektin tuloksena on Drupalin päällä pyörivä, Cassandra -tietokantaan asiakas - ja tuotetietoja tallentava, tilakoneella sisältöä ohjaava, Robot Frameworkilla ja Jenkinsillä automaatiotestattava verkkokauppa. 
+
+#### Kuinka hyviä tuotokset ovat?
 
 Toimeksiantajan palautteen perusteella erinomaisia!
 
-•	onko projektilla ”aineettomia” tuloksia? (esim. asennemuutos)
+#### Onko projektilla ”aineettomia” tuloksia?
 
-Neljä kappaletta valmistuvia opiskelijoita, joilla on käsitys qvantelin projektinhallinnasta ja toimialasta, jotka ovat sitä myötä erinomaisia kandidaatteja rekrytoinnille Qvantelin kehitystiimiin. 
+Neljä kappaletta valmistuvia opiskelijoita, joilla on käsitys Qvantelin projektinhallinnasta ja toimialasta, jotka ovat sitä myötä erinomaisia kandidaatteja rekrytoinnille Qvantelin kehitystiimiin. 
 
-•	tulosten arvo organisaatiolle ja muille tahoille
+#### Tulosten arvo organisaatiolle ja muille tahoille
 
-Toimeksiantajan inputin perusteella, tarkoitus oli valmentaa projektiryhmää kohti rekrytointia. Se on saavutettu. Näkisin että projektiryhmä on onnistuneesti tuottanut arvoa Qvantelille ja varmasti hyvällä tuotoksellaan myös JAMKille. 
+Toimeksiantajan inputin perusteella, tarkoitus oli valmentaa projektiryhmää kohti rekrytointia ja se on saavutettu. Näkisimme, että projektiryhmä on onnistuneesti tuottanut arvoa Qvantelille ja varmasti hyvällä tuotoksellaan myös JAMKille. 
 
-•	jatkotoimenpiteet
+#### Jatkotoimenpiteet
 
 Rekrytoituminen Qvantelille.
 
 ## 4.3.	Arvosanaehdotukset
-* Mikä on mielestänne arvosana, jonka ansaitsemme em. kriteerien perusteella?
-* Voitte jakaa arvosanaehdotuksen ryhmän sisällä siten, että joku enemmän töitä tehnyt saisi paremman arvosanan (tai työhön vähäisesti osallistunut huonomman)
 
-Tiimin konsensus on, että koska kaikki kantoivat vastuunsa omista osa-alueistaan ja tunneistaan ja koska lopullinen tuotos on juuri se mitä suunniteltiin ja mitä toimeksiantaja toivoi, ryhmän jokainen jäsen on ansainnut arvosanan 5. Projektia ei olisi paljon paremmin voinut toteuttaa.
+Tiimin konsensus on, että koska kaikki kantoivat vastuunsa omista osa-alueistaan sekä tunneistaan ja, koska lopullinen tuotos on juuri se mitä suunniteltiin ja, mitä toimeksiantaja toivoi, niin ryhmän jokainen jäsen on ansainnut arvosanan 5. Projektia ei olisi paljon paremmin voinut toteuttaa.
 
