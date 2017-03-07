@@ -56,7 +56,12 @@ Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioit
 
 [Verkkokuvaus](http://i.imgur.com/waoeuPE.png)
 
-<img src="http://i.imgur.com/waoeuPE.png" width="400">
-
 ![Verkkokuvaus](http://i.imgur.com/waoeuPE.png)
+
+
+## Tietokantakaavio
+
+[Tietokantakaavio](http://i.imgur.com/setQLhh.png))
+
+![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
 
