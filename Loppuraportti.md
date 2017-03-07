@@ -161,7 +161,7 @@ Valmiiden palveluiden käyttöä ja Qvantelin henkilöstöltä tullutta ohjausta
 
 Projektiryhmän resursseina oli Qvantelin rahoitus palveluiden käyttöön, sekä heidän henkilöstöosaamisensa. Käytettävissä oli myös tottakai JAMKin henkilöstöosaaminen. Projektiryhmän jäsenet olivat itsessään resursseja. Esimerkiksi Timolla oli aikaisempaa osaamista cassandra-tietokannoista ja koko ryhmälle oli PHP tuttu. Testausympäristöjä ja testitapauksia oli pystytetty juuri ennen projektin alkua eri opintojaksoilla joten siitäkin oli kokemusta koko ryhmällä. 
 
-Projektiryhmä hyödynsi erinomaisesti omaa osaamistaan, Qvantelin tarjoamia rahallisia - ja henkilöstöresursseja sekä JAMKin henkilöstöresursseja.  
+Arvio: projektiryhmä hyödynsi erinomaisesti omaa osaamistaan, Qvantelin tarjoamia rahallisia - ja henkilöstöresursseja sekä JAMKin henkilöstöresursseja.  
 
 •	ohjaus ja sen käyttö (mitä muutakin kuin oma ohjaaja?)
 
@@ -183,11 +183,15 @@ Arvio: Kuin vettä vain!
 
 Ryhmä ei törmännyt kriiseihin. Paikoin oli sairaudesta johtuvia poissaoloja, mutta ei mitn mikä olisi estänyt sprinttien toteutumisen ajallansa.
 
+arvio: hyvä.
+
 •	oman työn kriittinen kehittäminen	
 
 Työn kriittistä kehittämistä tapahtui ehkä eniten kooditasolla. Ryhmänä katselmoimme paikoin toisten ryhmäläisten koodia tai ratkaisimme koodiongelmia yhdessä. Tässä tapahtui koodiosaamisen kehitystä projektiryhmäläisen antaman palautteen / kritiikin perusteella. Missään nimessä kaikkea koodia ei katselmoitu kaikkien muiden projektiryhmäläisten toimesta, tai edes kenenkään toisen projektiryhmäläisen toimesta. 
 
 Ryhmä kokee kuitenkin, että projektiryhmän antama palaute ja krtikiikki omasta toiminnasta ja työstä on kehittänyt jokaisen osaamista eteenpäin projektin kulun aikana.
+
+Arvio: hyvä.
 
 
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
@@ -197,37 +201,65 @@ Projektin suunnitteluvaiheessa syyslukukautena 2016 lähinnä palaveroitiin toim
 
 Se mitä ei suunniteltu, on kooditason arkkitehtuuria tai luokkakaavioita. Asiantuntijuus toimeksiantajan haluamista palveluista oli aivan liian heikkoa suunnitteluvaiheessa, että olisimme voineet suunnitella koodia. Emme edes osanneet siinä vaiheessa vielä hahmottaa millaista koodia, millä kielellä ja mitä pitäisi koodata. Nämä oli kaikki asioita, jotka tulivat selväksi vasta ympäristön pystytyksen jälkeen, kun voitiin tökkiä sen toiminnallisuutta käytännössä.
 
+Arvio: Erinomainen.
+
 •	mitä tehty?
 
 Tehtiin projektisuunnitelma, riskienhallintasuunnitelma, testaussuunnitelma, ajanseurantadokumentti (myöhemmin vaihdettu toggl-palveluun), alustava vaatimusmäärittely, varsinainen vaatimusmäärittely, esisopimus ja varsinainen sopimus. 
 
 Projektin rakenne suunniteltiin per sprintti Jiraan scrumbania hyödyntäen. Sinne kirjoitettiin user-storyt ja ne purettiin auki taskeiksi. Taskit assignattiin tiiminjäsenille sen mukaan kenen toimialueelle ne kuuluivat parhaiten. 
 
+Arvio: Erinomainen.
+
 •	mitä käytetty/valvottu (miten näkynyt projektin arjessa)?
 
 Projektin arjessa valvottiin ja muokattiin lähinnä vain ajanseurantaa ja Jiran scrumbania. User-storyjä tuli lisää, taskeja siirreltiin, assignattiin, merkattiin tehdyksi, siirreltiin sprintistä toiseen, sprinttejä completattiin, kirjattiin ja suoritettiin hyväksyntätestejä. Jira oli siis päivittäin käytössä ja eli jatkuvasti.
+
+Arvio: Erinomainen.
  
 •	mitä päivitetty ja miksi?
 
 Riskienhallintasuunnitelma päivitettiin kertaalleen. Ajanseurantaa on päivitetty jatkuvasti toggl-palvelussa. Jiraa päivitettiin lähes päivittäin koska projektin hallinta toteutettiin scrumbanina ja taskien elämänkaarta tuli päivittää päivittäin.
 
+Arvio: Jiran osalta erinomainen, muutoin riittävä. 
+
 •	miten hyvin tehty?
 
 Subjektiivinen käsite miten hyvin dokumentaatio on tehty. Kaikki tarvitut dokumentit on toteutettu ja ainakin toimeksiantaja on ollut tyytyväinen, eikä ohjaajiltakaan ole tullut huonoa palautetta laadusta tai laajuudesta. 
 
+Arvio: ohjaajien ja toimeksiantajan palautteen perusteella hyvä.
+
 •	resurssien hallinta
 
-Projektille tehtiin repositorio githubiin, jossa on ylläpidetty backuppeja tärkeistä filuista. Kaikki dokumentaatio tehtiin myös kyseisen repositorion wikiin. 
+Projektille tehtiin suunnitteluvaiheessa repositorio githubiin, jossa on sittemmin ylläpidetty backuppeja tärkeistä filuista. Kaikki dokumentaatio tehtiin myös kyseisen repositorion wikiin. 
 
-Itse tuotanto sijoitettiin AWS:n virtuaalipalvelimille. Qvantel suorittaa koneiden maksun. 
+Itse tuotanto suunniteltiin ja sijoitettiin AWS:n virtuaalipalvelimille. Qvantel suoritti koneiden maksun.  
 
 Qvantelin ja JAMKin henkilöstöresursseihin oltiin yhteydessä slackin kautta ja projektiryhmän kesken whatsappilla. 
 
-•	suunniteltu
+Arvio: erinomainen.
+
 •	valvonta
+
+Suunnittelussa ei otettu kantaa ohjaajien osallistumiseen ja valvontaan projektin kulun aikana. Ohjaajat toimivat omatoimisesti omien aikataulujensa mukaan. Paanasen kanssa sovimme, että joka sprintin päätteeksi pidettäisiin palaveri, missä katselmoitaisiin kuluneen sprintin saavutukset ja tulevan sprintin tavoitteet.
+
+Arvio: erinomainen.
+
 •	toteutuminen
+
+Suunnitelmat ovat kaikki toteutettu käytännössä yksi yhteen. Kaikki toimeksiantajan haluamat teknologiat ja palvelut olivat käytössä ja tehty ympäristö on alkuspeksien mukainen. 
+
+Arvio: erinomainen.
+
 •	projektiprosessin dokumentointi (mm. muistiot eri palavereista)
+
+Muistiot palavereista ovat tiedostoina tallessa ja osin slackissa, mutta niitä ei ole huolellisesti arkistoitu esim githubiin. Muu projektinkulku, mm. tehdyt taskit, user-storyt ja sprintit ovat kaikki nähtävissä Jirasta. 
+
+Arvio: Jiran osalta erinomainen, muun prosessin dokumentaatio mm. muistiot välttävä.
+
 •	projektiprosessin hallinta
+
+
 
 ### 4.2.3.	Vuorovaikutus
 •	yhteydenpito sidosryhmiin (ketkä ovat sidosryhmiä?)
