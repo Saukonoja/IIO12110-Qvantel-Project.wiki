@@ -1,5 +1,4 @@
 
-# Järjestelmäkuvaus
 ## Drupal:
 
 Käytimme projektin toteutukseen valmista CMS –järjestelmää Drupalia ja sen versiota 7.
@@ -52,4 +51,12 @@ Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioit
 [Luokkakaavio](http://i.imgur.com/6pJXre9.png)
 
 ![Luokkakaavio](http://i.imgur.com/6pJXre9.png)
+
+## Verkkokuvaus
+
+[Verkkokuvaus](http://i.imgur.com/waoeuPE.png)
+
+<img src="http://i.imgur.com/waoeuPE.png" width="400">
+
+![Verkkokuvaus](http://i.imgur.com/waoeuPE.png)
 
