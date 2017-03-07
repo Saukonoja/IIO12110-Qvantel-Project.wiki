@@ -44,6 +44,12 @@ Tämä luokka on sääntökone, joka vastaa erilaisten sääntöjen toteutumises
 
 Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioita. Olioiden avulla esimerkiksi tuotteiden järjestäminen oli paljon helpompaa. 
 
+## Flow chart
+
+[Flow chart](http://i.imgur.com/1NCj9gw.png)
+
+![Flow chart](http://i.imgur.com/1NCj9gw.png)
+
 ## Luokkakaavio
 
 [Luokkakaavio](http://i.imgur.com/6pJXre9.png)
