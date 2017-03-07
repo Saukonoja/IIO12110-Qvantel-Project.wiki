@@ -284,7 +284,7 @@ Projektiryhmä ei tunnusta tai hyödyntänyt mitään varsinaista johtoryhmää.
 
 Projektiin tehtiin minimaalisia rajauksia alkuperäisestä toimeksiannosta teknologioiden toimintaperiaatteen selvittyä ympäristön pystytyksen jälkeen. Todettiin ettei Drupalin sisäistä tietokantaa voida kääntää Cassandra -kantaan rakentamatta koko Drupalia kokonaan uudestaan.
 
-### Miten tehty?
+#### Miten tehty?
 
 Palaverissa keskustellen.
 
