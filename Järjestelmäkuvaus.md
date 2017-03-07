@@ -1,18 +1,20 @@
-Drupal:
+
+# Järjestelmäkuvaus
+## Drupal:
 
 Käytimme projektin toteutukseen valmista CMS –järjestelmää Drupalia ja sen versiota 7.
 Asensimme Drupalin sekä Cassandra -tietokannan toimimaan Amazon Web Servicen pilvessä
 Ubuntu 16.04 koneella. 
 
-Moduulit:
+## Moduulit:
 
 Drupalin sisäänrakennetuista moduuleista käytimme kielen kääntämiseen ”Locale” –moduulia, sekä ”Content translation” –moduulia. Näiden avulla saimme käännettyä Drupalin oman sisällön venäjän ja suomen kielille. Lisäksi Drupalin ”Menu –itemien” kääntäminen ei onnistunut kuin käyttämällä valmista ”Internationalization” –moduulia, josta myös tarvitsimme ”Menu translation” –moduulin.
 
-Omat moduulit:
+## Omat moduulit:
 
 Toteutimme kolme eri moduulia itse: 
 
-cassie.module
+### cassie.module
 
 Cassie –moduuli vastaa rajapinnasta Cassandra –tietokannan kanssa. Se käyttää Cassie.class.php:n funktioita tiedon hakemiseen kannasta. Moduuli vastaa pääasiassa kaikista näkyvimmistä toiminnoista sivustolla. Esimerkiksi tuotteiden hakeminen tietokannasta ja niiden esittäminen käyttäjälle. 
 
@@ -20,15 +22,15 @@ cassieregister.module
 
 Cassieregister vastaa käyttäjän rekisteröimisestä Cassandra –tietokantaan sekä autentikoi käyttäjän kirjautumisen. 
 
-shoppingcart.module
+### shoppingcart.module
 
 Shoppingcart –moduuli toteuttaa yksinkertaisen ostoskorin sivustollamme, johon käyttäjä voi lisätä tuotteita ja ostaa niitä, hän myös voi nähdä historian ostamistaan tuotteista. 
 
-Luokat:
+## Luokat:
 
 Toteutimme kolme eri luokkaa:
 
-Cassie.class.php
+### Cassie.class.php
 
 Tämä luokka toimii rajapintana Cassandra –tietokannan ja Drupalin välillä. Tässä luokassa on kaikki tarvittavat tietokantakyselyt ja funktiot tiedon molemminpuolisen liikkumisen varmistamiseksi. 
 
@@ -36,11 +38,16 @@ Tämä luokka toimii rajapintana Cassandra –tietokannan ja Drupalin välillä.
 
 
 
-RuleEngine.class.php
+### RuleEngine.class.php
 
 Tämä luokka on sääntökone, joka vastaa erilaisten sääntöjen toteutumisesta sovelluksessamme. Se esimerkiksi päättää eri tilanteissa, että minkälainen mainos näytetään sivustoa käyttävälle käyttäjälle. Kohdensimme mainontaa sääntökoneen avulla myös perustuen käyttäjän maantieteelliseen sijaintiin perustuen. 
 
-Product.class.php
+### Product.class.php
 
 
 Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioita. Olioiden avulla esimerkiksi tuotteiden järjestäminen oli paljon helpompaa. 
+
+## Luokkakaavio
+
+[Luokkakaavio](http://i.imgur.com/6pJXre9.png)
+
