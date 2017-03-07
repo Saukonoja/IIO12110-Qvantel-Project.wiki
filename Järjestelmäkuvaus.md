@@ -18,7 +18,7 @@ Toteutimme kolme eri moduulia itse:
 
 Cassie –moduuli vastaa rajapinnasta Cassandra –tietokannan kanssa. Se käyttää Cassie.class.php:n funktioita tiedon hakemiseen kannasta. Moduuli vastaa pääasiassa kaikista näkyvimmistä toiminnoista sivustolla. Esimerkiksi tuotteiden hakeminen tietokannasta ja niiden esittäminen käyttäjälle. 
 
-cassieregister.module
+### cassieregister.module
 
 Cassieregister vastaa käyttäjän rekisteröimisestä Cassandra –tietokantaan sekä autentikoi käyttäjän kirjautumisen. 
 
@@ -50,4 +50,6 @@ Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioit
 ## Luokkakaavio
 
 [Luokkakaavio](http://i.imgur.com/6pJXre9.png)
+
+![Luokkakaavio](http://i.imgur.com/6pJXre9.png)
 
