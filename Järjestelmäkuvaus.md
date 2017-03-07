@@ -1,13 +1,13 @@
 
-## Järjestelmä:
+## Järjestelmä
 
 Käytimme projektin toteutukseen valmista CMS –järjestelmää Drupalia ja sen versiota 7. Projektin alustana toimii 2 kpl Amazon Web Servicen EC2 Ubuntu Server 16.04 instanssia. Varsinainen sivusto löytyy 'Drupal' nimiseltä serveriltä ja kopio varsinaisesta sivustosta sekä Jenkins löytyvät 'Jenkins' nimiseltä serveriltä toimien testiympäristönä. Cassandra on asennettu molemmille servereille, joista 'Drupal' serverillä toimii ensisijainen node, jonka tiedot replikoituvat 'Jenkins' serverillä olevaan nodeen.
 
-## Moduulit:
+## Moduulit
 
 Drupalin sisäänrakennetuista moduuleista käytimme kielen kääntämiseen ”Locale” –moduulia, sekä ”Content translation” –moduulia. Näiden avulla saimme käännettyä Drupalin oman sisällön venäjän ja suomen kielille. Drupalin ”Menu –itemien” kääntäminen ei onnistunut kuin käyttämällä valmista ”Internationalization” –moduulia, josta myös tarvitsimme ”Menu translation” –moduulin.
 
-## Omat moduulit:
+## Omat moduulit
 
 Toteutimme kolme eri moduulia itse: 
 
