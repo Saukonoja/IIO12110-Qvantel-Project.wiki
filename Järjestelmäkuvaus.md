@@ -61,6 +61,8 @@ Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioit
 
 ## Tietokantakaavio
 
+[Tietokannasta tarkemmin](Database model)
+
 [Tietokantakaavio](http://i.imgur.com/setQLhh.png)
 
 ![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
