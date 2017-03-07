@@ -175,7 +175,7 @@ Funktio, jolla suoritetaan tuotteiden osto verkkokaupassa.
 
 # Luokat
 
-## Cassie
+## Cassie.class.php
 
      public function connect()
 
@@ -354,7 +354,7 @@ Funktio palauttaa rekisteröityneen käyttäjän ostetut tuotteet.
 Funktio palauttaa yksittäisen tuotteen kaikki tiedot.
 
 
-## RuleEngine
+## RuleEngine.class.php
 
      public function init($visits, $os, $location, $language)
 
