@@ -123,17 +123,27 @@ Ne yliajouhkaukset oli vaan leikkiä! ^o^' t:projektiliidu
 
 Ryhmätyössä otettiin vastuiden jakamisessa huomioon kaikkien omat mielenkiinnon kohteet. Vastuiden jako suijui käytännössä hyvin helposti, kaikilla oli eri kiinnostuksen kohteet joihin projektin eri osa-alueet jakautuivat tasaisesti. Projektin läpi alussa tehty jako tuntui luontevalta, eikä siihen ollut tarvetta puuttua projektin kuluessa.
 
+Koska kohdistimme projektin eri osa-alueet henkilöiden osaamisen ja kiinnostuksen mukaan, työt hoituivat hyvällä pöhinällä ja kiinnostuksella. Tästä syystä koemme, että erilaisuutta hyödynnettiin erinomaisesti.
+
 •	ongelmanratkaisu (ei pelkästään teknisten ongelmien ratkaisemista, viestintä ym.)
 
 Ongelmat viestinnässä välitettiin tekemällä yhdeksänkymmentäprosenttisesti töitä samassa tilassa ja kontaktoimalla toimeksiantajaa isommista ongelmista. Toimeksiantajaan kanssa pidettiin palaveri jokaisen sprintin päätteksi, jossa katselmoitiin viimeisen sprintin aikana tehdyt tuotokset ja suunniteltiin seuraavan sprintin tavoitteet. Loput kymmenen prosenttia kommunikaatiosta tehtiin slack- ja whatsapp-viestimiä käyttäen. Kommunikaatio oli projektin läpi ongelmatonta ja toimivaa.
 
 Teknisiä ongelmia ratkaistiin ryhmänä ja paikoin myös käyttämällä JAMKista löytyvää ulkoista osaamista. Ryhmä onnistui kuitenkin käytännössä omin voimin ratkaisemaan kaikki koodiongelmat. Yhtä user storyä lukuunottamatta kaikki featuret tuli toteutettua omatoimisesti. Toimeksiantaja määritteli poisjääneen featuren minimaaliseksi prioriteetiksi, eikä kokenut sen olevan projektin mittakaavassa ongelma.
 
-Kaikenkaikkiaan ongelmanratkaisu ryhmän kesken oli suoraviivaista ja tehokasta.
+Kaikenkaikkiaan ongelmanratkaisu ryhmän kesken oli suoraviivaista ja tehokasta. Kaikki ongelmat saatiin ratkaistua tavalla tai toisella ja 95-prosenttisesti ryhmän sisällä. Loputtulos miellyttää sekä projektiryhmää, että toimeksiantajaa. 
+
+Ryhmän ongelmanratkaisukyvyn arvioisimme erinomaiseksi.
 
 •	työnjako ja tehtävien hallinta
 
-Työt jaettiin vastuualuiden mukaisesti. Timolle cassandra-kanta ja sitä koskevat funktiot. Jannelle drupalin niksit ja UI:n toteutus. Mikolle testausympäristön pystytys, testien kirjoittaminen ja ajaminen ja Aleksille projektin rakenne ja sääntökoneen toteutus. Tehtäviä hallinnoitiin Jiraan listattujen user-storyjen ja taskien avulla. 
+Työt jaettiin vastuualuiden mukaisesti. Timolle cassandra-kanta ja sitä koskevat funktiot. Jannelle drupalin niksit ja UI:n toteutus. Mikolle testausympäristön pystytys, testien kirjoittaminen ja ajaminen ja Aleksille projektin rakenne (Jira) ja sääntökoneen toteutus. Tehtäviä hallinnoitiin Jiraan listattujen user-storyjen ja taskien avulla. 
+
+Työnjako tehtiin projektin alussa, eikä siihen tarvinnut puuttua projektin kulun aikana. Kaikki projektiryhmäläiset kantoivat vastuunsa omista osa-alueistaan erinomaisesti. Tämän lisäksi työmäärät jakautuivat melko tasaisesti koko ryhmälle. Kaikenkaikkiaan projektin koko oli sopiva nelihenkiselle ryhmälle. Kertaalleen koimme, että meillä on sprintissä tilaa, joten pyysimme toimeksiantajalta lisää tehtävää. 
+
+Osa-alueiden sisällä työt toteutettiin Jiraan kirjattujen user-storyistä johdettujen taskien avulla. User-storyt kirjoitettiin toimeksiantajan haluamien featureiden pohjalta, joista sitten pilkottiin eri taskit. Taskit assignattiin sen mukaan kenen osa-alueelle ne kuuluivat. Taskejä hallinnoitiin scrumban-periaatteella, eli taski oli aina joko backlogissa odottamassa, in-progress, in-testing tai done statuksella.
+
+Ryhmä arvioi kokonaisuudessaan työnjaon ja tehtävienhallinnan projektin kuluessa erinomaiseksi.  
 
 •	ryhmän oma työ 
 
@@ -149,25 +159,35 @@ Valmiiden palveluiden käyttöä ja Qvantelin henkilöstöltä tullutta ohjausta
 
 •	resurssien hyödyntäminen (mitkä ovat teidän resurssinne?)
 
-Projektiryhmän resursseina oli Qvantelin rahoitus palveluiden käyttöön, heidän henkilöstöosaamisensa sikäli kun ehtisivät ja heitä olisi tarvittu ohjeistamaan. Käytettävissä olis myös tottakai JAMKin henkilöstöosaaminen. Resursseina oli tietysti myös projektiryhmän jäsenet. Esimerkiksi Timolla oli aikaisempaa osaamista cassandra-tietokannoista ja koko ryhmälle oli PHP tuttu. Testausympäristöjä ja testitapauksia oli pystytetty juuri ennen projektin alkua eri opintojaksoilla joten siitäkin oli kokemusta koko ryhmällä. 
+Projektiryhmän resursseina oli Qvantelin rahoitus palveluiden käyttöön, sekä heidän henkilöstöosaamisensa. Käytettävissä oli myös tottakai JAMKin henkilöstöosaaminen. Projektiryhmän jäsenet olivat itsessään resursseja. Esimerkiksi Timolla oli aikaisempaa osaamista cassandra-tietokannoista ja koko ryhmälle oli PHP tuttu. Testausympäristöjä ja testitapauksia oli pystytetty juuri ennen projektin alkua eri opintojaksoilla joten siitäkin oli kokemusta koko ryhmällä. 
 
-Projektiryhmä hyödynsi erinomaisesti omaa osaamistaan, sekä Qvantelin tarjoamia rahallisia ja henkilöstöresursseja, sekä JAMKin henkilöstöresursseja.  
+Projektiryhmä hyödynsi erinomaisesti omaa osaamistaan, Qvantelin tarjoamia rahallisia - ja henkilöstöresursseja sekä JAMKin henkilöstöresursseja.  
 
 •	ohjaus ja sen käyttö (mitä muutakin kuin oma ohjaaja?)
 
+Ohjaajina toimivat JAMKin puolesta Pasi Manninen, Marko "narsu" Rintamäki, Paavo Nelimarkka ja Jouni Huotari. narsu ja Jouni toimivat enablereina projektiryhmälle, eli kyselivät ongelmista ja esteistä ja tarjosivat apua sikäli kun sitä tarvittaisiin. Pasi toimi kellomiehenä vahtimalla projektiryhmän tuntimääriä ja piiskaamalla tiimiä ruotuun. Paavo kutsuttiin avuksi testiympäristöjen pystytyksessä avustamaan. 
 
+Qvantelin puolelta toimeksiantajana ja projektiryhmän toimintaa ohjaavana kontaktina toimi Heikki Paananen. Osassa palavereissa oli läsnä myös Qvantelin henkilöstöstä Sami Dadu ja Ilkka Ruotanen antamassa palautetta ja ohjausta.
+
+Muualta ohjausta ei projektiryhmä hyödyntänyt, lähinnä koska sitä ei tarvittu. Ryhmä toimi autonomisesti toimeksiantajan ohjeistuksella. Koska myöskään isompia ongelmia ei tullut toimeksiannon tai itse projektiryhmäläisten kesken, ohjaukseen ei tarvinnut tukeutua. 
+
+Arvio: ??? Ohjausta saatiin jatkuvasti Heikilta ja siihen reagoitiin välittömästi. JAMKin puolelta sitä haettiin kun sitä tarvittiin, mutta sitä ei lopulta tarvittu juurikaan. 
 
 •	ryhmäprosessi (ryhmällä eri kehitysvaiheita (joukko, klikki, ME, tiimi), miten kehittynyt?)
 
+Ryhmä koostui neljästä henkilöstä, joista 2 ja 2 tunsivat toisensa. Toiset olivat ohjelmistotekniikan s1 - ja toiset s2-ryhmästä. Alussa emme tunteneet sisarryhmäläisiämme, mutta se ei vaikeuttanut projektin alullepanoa. Kommunikaatio toimi vaikkemme vielä tunteneet. Hyvin nopeasti projektin suunnitteluvaiheessa tulimme toisellemme tutuiksi ja vuoden alussa teimme töitä jo hyvin ryhmänä. Ryhmä ei tunnista mitään varsinaista klikki tai me-vaihetta, mutta toisilleen oudoista tuli hyvin nopeasti tehokas tiimi, joka pystyi avoimesti ja interaktiivisesti dialogiin toteutuksesta, suunnasta ja ongelmista.
 
+Arvio: Kuin vettä vain!  
 
 •	kriisit ja niistä selviäminen 
 
-
+Ryhmä ei törmännyt kriiseihin. Paikoin oli sairaudesta johtuvia poissaoloja, mutta ei mitn mikä olisi estänyt sprinttien toteutumisen ajallansa.
 
 •	oman työn kriittinen kehittäminen	
 
+Työn kriittistä kehittämistä tapahtui ehkä eniten kooditasolla. Ryhmänä katselmoimme paikoin toisten ryhmäläisten koodia tai ratkaisimme koodiongelmia yhdessä. Tässä tapahtui koodiosaamisen kehitystä projektiryhmäläisen antaman palautteen / kritiikin perusteella. Missään nimessä kaikkea koodia ei katselmoitu kaikkien muiden projektiryhmäläisten toimesta, tai edes kenenkään toisen projektiryhmäläisen toimesta. 
 
+Ryhmä kokee kuitenkin, että projektiryhmän antama palaute ja krtikiikki omasta toiminnasta ja työstä on kehittänyt jokaisen osaamista eteenpäin projektin kulun aikana.
 
 
 ### 4.2.2.	Suunnitelmallisuus (projektityöskentely) 
