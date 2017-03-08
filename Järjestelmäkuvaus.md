@@ -109,3 +109,4 @@ Jobiin sisältyy kolme vaihetta:
 3. Kun drupalin kansio on päivitetty viimeisimmällä versiolla, Kirjautuu robot framework jälleen admin käyttäjäksi testiympäristöön, ja laittaa aiemmin sammutetut moduulit takaisin päälle.
 
 Alla Flowchart kyseisestä operaatiosta:
+![Test enviroment build job](https://github.com/H8816/IIO12110-Qvantel-Project-Tests/blob/master/Test%20enviroment.png)
