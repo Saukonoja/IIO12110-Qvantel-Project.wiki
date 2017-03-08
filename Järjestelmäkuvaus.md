@@ -71,3 +71,40 @@ Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioit
 
 ![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
 
+
+## Testiympäristön järjestelmäkuvaus
+
+### Amazon AWS, Ubuntu 16.04
+Käytimme projektiin timon AWS tiliä. Testikoneena pyöri Ubuntun 16.04 järjestelmä, joka on tehokas tämän projektin tarvittavaan testikäyttöön. 
+
+### Jenkins
+Tarvitsimme projektiin jonkinnäköisen järjestelmän jolla voisimme automatisoida esimerkiksi testauksen toimimaan automaattisesti. Tähän tarkoitukseen mielestämme jenkins oli loistava, koska jenkinsiin oli tarjolla valtavasti tarvittavia lisäosia, muunmuassa robot framework plugin. Lisäosalla voitiin automatisoida raporttien luonti testituloksista selvästi luettavaan muotoon. Lisäksi käytimme jenkinsiä automatisoimaan testiympäristön päivityksen viimeisimpään versioon.
+
+### Robot framework
+Automatisointityökalu, jolla testit on toteutettu. Tarvittavia lisäkirjastoja joita testauksessa tarvittiin oli Selenium2Library ja FakerLibrary. Selenium2Library oli etevä työkalu sovelluksen UI testaukseen. FakerLibrary toimi testauksessa random datan syöttöön. Muunmuassa sisäänkirjautumis ja rekisteröimistestauksessa käytettiin FakerLibraryä.
+
+### Geckodriver
+Koska sovellusta testattiin selaimella, tarvittiin järjestelmään jokin jonka avulla selain voidaan "virtualisoida". Geckodriver luo järjestelmään palvelimen, joka kommunikoi selauspyyntöjen kanssa. Todellisuudessa testit siis keskustelevat geckodriverin kanssa, joka luo sisältöä verkosta.
+
+
+## Testit
+
+Testeissä on käytetty kirjastojen valmiita avainsanoja, joiden avulla sovellusta pystyttiin testaamaan. Linkit robot frameworkin avainsanoihin, sekä ulkoisiin kirjastoihin löytyy alta:
+
+Robot framework: http://robotframework.org/robotframework/latest/libraries/BuiltIn.html
+Selenium2Library: http://robotframework.org/Selenium2Library/Selenium2Library.html
+FakerLibrary: https://guykisel.github.io/robotframework-faker/
+
+
+## Automatisoitu testiympäristön päivitys
+
+Testiympäristön päivitys automatisoitiin käyttämällä hyväksi githubia, jenkinsiä ja robot frameworkia. Jenkins automatisoitiin tarkistamaan githubin repositorio muutoksien varalta. Kun repositorioon tulee muutoksia, jenkins käynnistää Test Enviroment Build jobin. 
+
+Jobiin sisältyy kolme vaihetta:
+1. Robot framework siirtyy osoitteeseen 54.89.144.228 jossa testiympäristö sijaitsee. Tämän jälkeen kirjautuu admin käyttäjäksi ja siirtyy moduulit valikkoon, jossa ottaa tarvittavat moduulit pois päältä.
+
+2. Jenkins käynnistää Ubuntun shellscriptin, joka lataa githubista viimeisimmän sovelluksen version, joka sitten ladataan drupalin moduulit kansioon.
+
+3. Kun drupalin kansio on päivitetty viimeisimmällä versiolla, Kirjautuu robot framework jälleen admin käyttäjäksi testiympäristöön, ja laittaa aiemmin sammutetut moduulit takaisin päälle.
+
+Alla Flowchart kyseisestä operaatiosta:
