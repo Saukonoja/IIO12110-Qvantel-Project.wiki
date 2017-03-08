@@ -110,3 +110,7 @@ Jobiin sisältyy kolme vaihetta:
 
 Alla Flowchart kyseisestä operaatiosta:
 ![Test enviroment build job](https://github.com/H8816/IIO12110-Qvantel-Project-Tests/blob/master/Test%20enviroment.png)
+
+## Automatisoitu testaus
+
+Jenkinsiin on tehty job vuorokausi testausta varten. Jenkinsin job suorittaa testiscriptin kerran vuorokaudessa, kello 07.00.
