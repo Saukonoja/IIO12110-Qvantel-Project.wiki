@@ -101,7 +101,8 @@ FakerLibrary: https://guykisel.github.io/robotframework-faker/
 Testiympäristön päivitys automatisoitiin käyttämällä hyväksi githubia, jenkinsiä ja robot frameworkia. Jenkins automatisoitiin tarkistamaan githubin repositorio muutoksien varalta. Kun repositorioon tulee muutoksia, jenkins käynnistää Test Enviroment Build jobin. 
 
 Jobiin sisältyy kolme vaihetta:
-1. Robot framework siirtyy osoitteeseen 54.89.144.228 jossa testiympäristö sijaitsee. Tämän jälkeen kirjautuu admin käyttäjäksi ja siirtyy moduulit valikkoon, jossa ottaa tarvittavat moduulit pois päältä.
+
+ 1. Robot framework siirtyy osoitteeseen 54.89.144.228 jossa testiympäristö sijaitsee. Tämän jälkeen kirjautuu admin käyttäjäksi ja siirtyy moduulit valikkoon, jossa ottaa tarvittavat moduulit pois päältä.
 
 2. Jenkins käynnistää Ubuntun shellscriptin, joka lataa githubista viimeisimmän sovelluksen version, joka sitten ladataan drupalin moduulit kansioon.
 
