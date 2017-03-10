@@ -26,15 +26,15 @@ Alkuperäinen suunnitelma oli käyttää atlassianin dokumentaationhallintaa, mu
 
 ### Tehtävät
 
-Ohjelmistolle tehdään automatisoitu regressiotestaus, joka testaa sovellusta automaattisesti kerran vuorokaudessa, jotta varmistutaan siitä että sovellus toimii oikein kaiken aikaa. Mikäli sovellus hajoaa tai ei mene testeistä läpi, lähettää se sähköpostia tiimille tilanteesta.
+Ohjelmistolle tehdään automatisoitu regressiotestaus, joka testaa sovellusta automaattisesti kerran vuorokaudessa, jotta varmistutaan siitä että sovellus toimii oikein kaiken aikaa. Mikäli sovellus hajoaa tai ei mene testeistä läpi, katsotaan ongelma läpi, ja toimitaan tarvittavasti.
 
-Testeistä tehdään raportointi, joka sisältää kunkin testikerran tiedot päivämäärästä, tuloksista ja tavoista. 
+Testeistä tehdään loppuraportti, jossa ilmenee test stepein ilmoitetut testit, aikataulu sekä löydetyt bugit.
 
 
 ## Näkyvyysalue
 
 ### Yleisesti
-koko sivusto regressiotestataan bugien varalta. jokainen elementti käydään läpi testiajossa. Tämän lisäksi jokainen ominaisuus testataan jotta saadaan selville että sääntökone toimii.
+Sivustoa testataan sen omassa testiympäristössä, jotta voidaan varmistaa ettei kehitys häiritse testaamistä millään lailla. Testit toteutetaan käyttäen Robot frameworkia, ja sen tarvittavia lisäkirjastoja. 
 
 ### Testaustavat
 
@@ -78,16 +78,21 @@ _Testityökalu : Robot framework, Selenium2library_
 Projektissa käytetään automatisoitua testausta, jolla varmistetaan tuotteen toimivuus. Testaukset on automatisoitu hyödyntäen jenkinsiä ja robot frameworkia. Regressiotestaus hoidetaan sprinttien yhteydessä, aina kunkin ominaisuuden tullessa valmiiksi.
 
 ## Testiaikataulu
-Testit suoritetaan jokaisen sprintin yhteydessä, aina ominaisuuden valmistuttua kehityksestä. Tavoitteena seurata seuraavaa aikataulua: 
+Testit toteutetaan kehityksen yhteydessä. Kun jokin ominaisuus saadaan valmiiksi, lisätään uusi koodi githubiin josta se automaattisesti päivittyy testiympäristöön. Alla on listattu mitä ominaisuuksia on tarkoitus lisätä kullakin sprintillä:
 
-| Sprint | Ominaisuus | tulos |
+| Sprint | Ominaisuus | testaus |
 |----|----|----|
-| sprint 0 | High priority customer | |
-| sprint 1 | Rekisteröityminen ||
-| Sprint 1 | Aputoiminto etsivälle asiakkaalle ||
-| Sprint 2 | Lokaatiopohjainen tarjonta | |
-| Sprint 2 | User Agent pohjainen tarjonta |  |
-| Sprint 3 | Kielipohjainen tarjonta | |
+| sprint 0 | Ympäristön pystytys | Toteutunut |
+| sprint 1 | High priority tarjonta | Toteutunut |
+| sprint 1 | Kohdennetut mainokset | Toteutunut |
+| sprint 1 | Rekisteröityminen | Toteutunut |
+| Sprint 1 | Aputoiminto nopealle selaukselle | ei toteutunut |
+| sprint 2 | Kielenvaihto | Toteutunut |
+| Sprint 2 | Ostoskori | Toteutunut |
+| Sprint 2 | Lokaatiopohjainen tarjonta | Toteutunut |
+| Sprint 2 | User Agent pohjainen tarjonta | Toteutunut |
+| Sprint 2 | Kielipohjainen tarjonta | Toteutunut |
+| Sprint 2 | Rulemodule admin käyttäjälle | Toteutunut |
 
 ## Teknologiat
 
