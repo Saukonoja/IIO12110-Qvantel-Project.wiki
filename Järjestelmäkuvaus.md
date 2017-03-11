@@ -63,6 +63,10 @@ Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioit
 ![Verkkokuvaus](http://i.imgur.com/waoeuPE.png)
 
 
+## Funktiokuvaus
+
+[Funktiokuvaus](Funktiokuvaus)
+
 ## Tietokantakaavio
 
 [Tietokannasta tarkemmin](Database model)
