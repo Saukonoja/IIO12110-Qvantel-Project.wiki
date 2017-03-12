@@ -115,6 +115,7 @@ Jobiin sisältyy kolme vaihetta:
 2. Jenkins käynnistää Ubuntun shellscriptin, joka lataa githubista viimeisimmän sovelluksen version, joka sitten ladataan drupalin moduulit kansioon.
 
 3. Kun drupalin kansio on päivitetty viimeisimmällä versiolla, Kirjautuu robot framework jälleen admin käyttäjäksi testiympäristöön, ja laittaa aiemmin sammutetut moduulit takaisin päälle. Alla Flowchart kyseisestä operaatiosta:
+
 ![Test enviroment build job](https://github.com/H8816/IIO12110-Qvantel-Project-Tests/blob/master/Test%20enviroment.png)
 
 ## Automatisoitu testaus
