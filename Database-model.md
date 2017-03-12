@@ -33,9 +33,9 @@ For our site we used one keyspace 'drupal' and 11 tables listed below.
 
 '**registered_users_purchases**' contains all purchases made by **registered** users.
 
-[Tietokantakaavio](http://i.imgur.com/setQLhh.png)
+[Database chart](http://i.imgur.com/setQLhh.png)
 
-![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
+![Database chart](http://i.imgur.com/setQLhh.png)
 
 
 ### Creation queries
