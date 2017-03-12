@@ -152,3 +152,6 @@ For our site we used one keyspace 'drupal' and 11 tables listed below.
             PRIMARY KEY (username, timeuuid, product_id)
       ) WITH CLUSTERING ORDER BY (timeuuid ASC, product_id ASC)
 
+[Tietokantakaavio](http://i.imgur.com/setQLhh.png)
+
+![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
