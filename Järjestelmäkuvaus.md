@@ -76,6 +76,10 @@ Tämä luokka on tuoteluokka, jonka avulla luodaan tietokannasta tuote –olioit
 ![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
 
 
+## Testisuunnitelma 
+
+[Testisuunnitelma](Testisuunnitelma)
+
 ## Testiympäristön järjestelmäkuvaus
 
 ### Amazon AWS, Ubuntu 16.04
