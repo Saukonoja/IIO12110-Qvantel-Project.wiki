@@ -11,27 +11,31 @@ Our database solution was designed to run with three Cassandra nodes, the primar
 ### Tables
 For our site we used one keyspace 'drupal' and 11 tables listed below.
 
-'products' contains all the information about the products on our site.
+'**products**' contains all the information about the products on our site.
 
-'segment_users' contains all the information about **unregistered** users.
+'**segment_users**' contains all the information about **unregistered** users.
 
-'registered_segment_users' contains all the information about **registered** users.
+'**registered_segment_users**' contains all the information about **registered** users.
 
-'visits' contains a number of visits by user.
+'**visits**' contains a number of visits by user.
 
-'ads' contains info needed to display ads.
+'**ads**' contains info needed to display ads.
 
-'popularity' contains data about our sites pages popularity(how many visits per page)-
+'**popularity**' contains data about our sites pages popularity(how many visits per page)-
 
-'rule_settings' contains settings data for rule_engine.
+'**rule_settings**' contains settings data for rule_engine.
 
-'users_cart' contains carted products of **unregistered** users.
+'**users_cart**' contains carted products of **unregistered** users.
 
-'registered_users_cart' contains carted products of **registered** users.
+'**registered_users_cart**' contains carted products of **registered** users.
 
-'users_purchases' contains all purchases made by **unregistered** users.
+'**users_purchases**' contains all purchases made by **unregistered** users.
 
-'registered_users_purchases' contains all purchases made by **registered** users.
+'**registered_users_purchases**' contains all purchases made by **registered** users.
+
+[Tietokantakaavio](http://i.imgur.com/setQLhh.png)
+
+![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
 
 
 ### Creation queries
@@ -152,6 +156,3 @@ For our site we used one keyspace 'drupal' and 11 tables listed below.
             PRIMARY KEY (username, timeuuid, product_id)
       ) WITH CLUSTERING ORDER BY (timeuuid ASC, product_id ASC)
 
-[Tietokantakaavio](http://i.imgur.com/setQLhh.png)
-
-![Tietokantakaavio](http://i.imgur.com/setQLhh.png)
